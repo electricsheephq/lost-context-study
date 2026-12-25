@@ -11,6 +11,6 @@ share of reports, stall            earlier 23 (80/354) later 18 (69/375) change 
 share of reports, failed           earlier 18 (64/354) later 17 (64/375) change -1 [-6,4]
 share of reports, malformed        earlier 5 (19/354) later 6 (22/375) change +0 [-3,4]
 open now, by kind {'content': '55/174', 'stall': '39/149', 'failed': '27/128', 'malformed': '12/41'}
-closed with a merged fix linked {'content': 0, 'stall': 0, 'failed': 0, 'malformed': 0}
+closed with a merged fix linked {'content': '32/174', 'stall': '29/149', 'failed': '22/128', 'malformed': '9/41'}
 reasons [(('rest', 'CLOSED', 'COMPLETED'), 89), (('stall', 'CLOSED', 'COMPLETED'), 74), (('content', 'CLOSED', 'COMPLETED'), 73), (('failed', 'CLOSED', 'COMPLETED'), 65), (('rest', 'OPEN', None), 64), (('rest', 'CLOSED', 'NOT_PLANNED'), 60), (('content', 'OPEN', None), 55), (('stall', 'OPEN', None), 36), (('content', 'CLOSED', 'NOT_PLANNED'), 35), (('stall', 'CLOSED', 'NOT_PLANNED'), 27), (('failed', 'OPEN', None), 26), (('failed', 'CLOSED', 'NOT_PLANNED'), 24), (('rest', 'CLOSED', 'DUPLICATE'), 21), (('malformed', 'CLOSED', 'COMPLETED'), 16), (('malformed', 'CLOSED', 'NOT_PLANNED'), 13), (('failed', 'CLOSED', 'DUPLICATE'), 12), (('content', 'CLOSED', 'DUPLICATE'), 11), (('malformed', 'OPEN', None), 11), (('stall', 'CLOSED', 'DUPLICATE'), 9), (('stall', 'OPEN', 'REOPENED'), 3), (('rest', 'OPEN', 'REOPENED'), 3), (('malformed', 'OPEN', 'REOPENED'), 1), (('failed', 'OPEN', 'REOPENED'), 1)]
 frame per half-year [('2024b', 2), ('2025a', 123), ('2025b', 835), ('2026a', 4687), ('2026b', 4468)]

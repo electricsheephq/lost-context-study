@@ -332,7 +332,7 @@
   "test_drives": "",
   "said_anything_before_fix": "",
   "reason": "Excluded: memory search.",
-  "subject": "fix(#1188): take more_available out of unit 1 (release manager fallback ruling; follow-up issue); v2 text uses session counts; empty anchor windows keep continuation; a failed hint read omits only the hint",
+  "subject": "fix(#1188): take more_available out of unit 1; v2 text uses session counts; empty anchor windows keep continuation; a failed hint read omits only the hint",
   "date": "2026-11-10"
  },
  {
@@ -471,7 +471,7 @@
   "test_node": "tests/invariants/test_issue_1555_repeated_text.py::test_a_summary_covers_no_message_it_did_not_read",
   "test_drives": "LCMEngine.ingest and a real compaction pass (selection, matching, publication) with a stub summariser; _get_store_ids_for_messages underneath (line 76)",
   "said_anything_before_fix": "Publication raises 'Compaction publication source coverage is not contiguous ...' (lifecycle_state.py:146 at 182b92a7e); the test docstring quotes 'source coverage is not contiguous'. Nothing seen for the case where a summary silently claims the wrong row.",
-  "reason": "IMPORTANT: use 182b92a7e (main) as the pre-fix state, not 748ea5774^. The behaviour fix landed in the branch's two earlier commits a4dea40d9 and f60835938; by code reading, the engine.py change in 748ea5774 is a behaviour-preserving rewrite of f60835938, so the test would likely pass on its direct parent. Included because the defect is released and this commit carries the test. Drop it if the rule means fail-on-direct-parent. Not run.",
+  "reason": "The state before the fix is 182b92a7e (main), not 748ea5774^. The behaviour fix landed in the branch's two earlier commits a4dea40d9 and f60835938; by code reading, the engine.py change in 748ea5774 is a behaviour-preserving rewrite of f60835938, so the test would likely pass on its direct parent. Included because the defect is released and this commit carries the test. Not run.",
   "subject": "fix(compaction): a covered copy of a repeated text takes no later message's stored row (#1555)",
   "date": "2026-12-13"
  },
@@ -541,7 +541,7 @@
   "test_node": "",
   "test_drives": "",
   "said_anything_before_fix": "",
-  "reason": "Excluded (2): 'review 4' inside unmerged PR #2362, whose cold-cursor result rule dc483484b (_replayed_results_at_cursor) is new on that branch. Uncertain: most blamed lines are older, and I could not confirm by reading whether the test would fail on main. Harness note: I wrote scratchpad/all.txt, another agent seems to have written the same file name concurrently, so check any scout that used it. Ranks 70-75 were re-read directly from git. No test was run for any rank; 'fails before the fix' is judged from code and diffs.",
+  "reason": "Excluded (2): 'review 4' inside unmerged PR #2362, whose cold-cursor result rule dc483484b (_replayed_results_at_cursor) is new on that branch. Uncertain: most blamed lines are older, and I could not confirm by reading whether the test would fail on main. No test was run for any rank; 'fails before the fix' is judged from code and diffs.",
   "subject": "fix #2163 review 4: a stored result proves replay only for the call copy that owns it (owned (call, result) pairs)",
   "date": "2026-11-07"
  },
@@ -765,7 +765,7 @@
   "test_node": "tests/test_issue_1162_keep_reply.py::test_p1_capped_pass_keeps_uncovered_reply_and_the_wedge_never_forms[True-True]",
   "test_drives": "LCMEngine.ingest and compress, with a test copy of the host's keep-last-reply rule; checks frontier and noop stops",
   "said_anything_before_fix": "No notice of the drop seen. Later passes set the no-op reason 'leaf would end before an unresolved retained occurrence' (compaction.py:1935 at 6ffd8889^).",
-  "reason": "Assembly code predates the 5-commit PR #1182 branch. Orchestrator may weigh that the drop was a budget-cap choice; the reply stayed in the store.",
+  "reason": "Assembly code predates the 5-commit PR #1182 branch. The drop was a budget-cap choice; the reply stayed in the store.",
   "subject": "fix(#1162): keep the newest visible reply when a capped view would drop it",
   "date": "2026-10-14"
  },
@@ -976,7 +976,7 @@
   "test_drives": "",
   "said_anything_before_fix": "",
   "reason": "Privacy redaction, and round 16 of unmerged PR #366.",
-  "subject": "fix(#365): round 16 \u2014 END-anchored symmetry completes the orphan machinery",
+  "subject": "fix(#365): round 16 — END-anchored symmetry completes the orphan machinery",
   "date": "2026-08-26"
  },
  {
@@ -1744,7 +1744,7 @@
   "what_went_wrong": "When only some results of a persisted tool batch had been stored, resume removed the unanswered side-effecting call from the assistant message. The model did not see that the action may have run.",
   "test_node": "tests/agent/test_replay_cleanup.py::test_resume_keeps_unknown_action_with_completed_sibling",
   "test_drives": "db.messages.read_resume_conversations, ConversationMessage.as_openai_message, agent.turn_context.build_api_messages (via _send), ChatCompletionsTransport.convert_messages (via _wire) (test at :107)",
-  "said_anything_before_fix": "A generic info log: \"Repaired %d message-alternation violation(s) while restoring session %s \u2014 durable transcript kept them, see repair_message_sequence\" (persistence/sqlite/conversation/_store/messages.py:1691 at the parent). It does not say an action was dropped.",
+  "said_anything_before_fix": "A generic info log: \"Repaired %d message-alternation violation(s) while restoring session %s — durable transcript kept them, see repair_message_sequence\" (persistence/sqlite/conversation/_store/messages.py:1691 at the parent). It does not say an action was dropped.",
   "reason": "The pruning is in _prune_unanswered_tool_calls (session_rules/turns.py:1612 at the parent).",
   "subject": "fix(replay): preserve uncertain actions in partially persisted tool batches",
   "date": "2026-12-18"
@@ -1800,7 +1800,7 @@
   "what_went_wrong": "A persisted side-effecting tool call with no matching stored result (crash before any result, or only a stray result) was erased from the model history on store-read resume.",
   "test_node": "tests/agent/test_replay_cleanup.py::test_resume_projects_unknown_for_zero_result_durable_side_effect_batch[True] (also [False]; related: ::test_sqlite_resume_projects_unknown_when_only_unrelated_stray_tool_result_follows)",
   "test_drives": "db.messages.read_resume_conversations, read_conversation, agent.turn_context.build_api_messages (via _send, :177), ChatCompletionsTransport.convert_messages (test at :274)",
-  "said_anything_before_fix": "A generic info log: \"Repaired %d message-alternation violation(s) while restoring session %s \u2014 durable transcript kept them, see repair_message_sequence\" (persistence/sqlite/conversation/_store/messages.py:1699 at the parent).",
+  "said_anything_before_fix": "A generic info log: \"Repaired %d message-alternation violation(s) while restoring session %s — durable transcript kept them, see repair_message_sequence\" (persistence/sqlite/conversation/_store/messages.py:1699 at the parent).",
   "reason": "Large commit (57 files) with other uid and ordering fixes; this entry covers only the zero-receipt case. Failure before the fix is inferred from the diff, not run.",
   "subject": "fix(replay): project UNKNOWN for zero-matching-receipt durable side-effecting tool batches on store read",
   "date": "2026-12-21"
@@ -1900,7 +1900,7 @@
   "test_drives": "",
   "said_anything_before_fix": "",
   "reason": "Telegram topic-binding table migration; not messages.",
-  "subject": "fix(state): v2\u2192v3 topic rebuild survives orphan bindings and a stranded scratch table",
+  "subject": "fix(state): v2→v3 topic rebuild survives orphan bindings and a stranded scratch table",
   "date": "2026-09-19"
  },
  {

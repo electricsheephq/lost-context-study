@@ -11723,7 +11723,7 @@
 "on_disk": "not_stated",
 "consequence": "not_stated",
 "rule": "none",
-"why": "Switching editor workspaces clears conversation context without warning; storage state not described. Hidden embedded text ignored."
+"why": "Switching editor workspaces clears conversation context without warning; storage state not described."
 },
 "F1067": {
 "id": "F1067",

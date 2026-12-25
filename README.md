@@ -1,16 +1,23 @@
-# Lost context rarely raises an error: data and code
+# Who tells you when an agent loses its context? Data and code
 
-Labels, protocol and scripts for a field study of 1,500 public bug reports about AI agent harnesses (the programs that run coding agents), and a small runtime check that accounts for every stored message when a prompt is rebuilt.
+Labels, protocol and scripts for a field study of 1,500 public GitHub issues about AI agent harnesses (the programs that run coding agents), and a small runtime check that accounts for every stored message when a prompt is rebuilt. The paper is not out yet; its link will go here.
 
-**The question:** when an agent's harness loses, repeats or fails to compact its context, is anybody told?
+**The question.** A long conversation does not fit into a model's context window, so the harness shortens it (*compaction*). When that goes wrong, is anybody told?
 
-| Somebody was shown an error | Compaction tried and failed | Compaction never ran or did not help | Content missing or repeated |
+Share of reports in which somebody was shown an error:
+
+| | Compaction tried and failed (128 reports) | Compaction never ran or did not help (149) | Content missing or repeated (174) |
 |---|---|---|---|
-| by anyone | 78% | 36% | 14% |
-| by the harness | 41% | 14% | 10% |
-| by the model provider | 37% | 21% | 4% |
+| any error | 78% | 36% | 14% |
+| raised by the harness, for example "compaction failed" | 41% | 14% | 10% |
+| raised by the model provider, for example "prompt is too long" | 37% | 21% | 4% |
 
-First sample: 1,100 reports from eleven repositories, 729 of them about a failure of context management; equal weight per repository. A test on 400 reports from four more repositories was predicted beforehand and gave the same order (70%, 42%, 17%).
+How to read it:
+
+- First sample: 1,100 issues from eleven repositories, 729 of them about a failure of context management. The table covers 451 of these; the other 278 are other kinds of failure. Each repository has equal weight.
+- **Most of the difference between the second and third column comes from the provider's errors.** For errors the harness raises itself, the gap is 4 points and its 95% interval includes zero.
+- Reports that do not say whether there was an error count as "no error". Among those that do say, the first row reads 89%, 60% and 22%.
+- Second sample: 400 issues from four more repositories, 222 of them about such a failure. The order was predicted beforehand and held: 70%, 42%, 17%.
 
 ## Recompute the numbers
 
@@ -18,35 +25,46 @@ First sample: 1,100 reports from eleven repositories, 729 of them about a failur
 ./reproduce.sh
 ```
 
-Python 3.12 or later, no packages, no network, about ten seconds.
+Python 3.12 or later, no packages, no network, about ten seconds. The first block it prints, lines "any error", "harness raised it" and "provider raised it", is the table above.
 
 ## What is here
 
 | Path | What it is |
 |---|---|
-| `data/first/reports.csv`, `data/new/reports.csv` | One row per report: issue link, final labels, whether a quote backed them, a one-line reason. Start here |
-| `data/*/labels-first-labeller.json`, `labels-second-labeller.json` | What each labeller said before disputes were settled |
-| `data/first/labels-gemini-150.json`, `labels-gemini-carbon.json` | Labels by a second company's models, made without seeing ours |
-| `data/*/frame/` | Every issue number that matched the search terms (the samples were drawn from these) |
-| `data/*/key.json`, `data/*/out/` | The same labels in the form the scripts read |
-| `PROTOCOL.md` | The rules, with every change, its time and whether results were known |
+| `data/first/reports.csv`, `data/new/reports.csv` | One row per issue, with its link and final labels. Start here |
+| `data/*/labels-first-labeller.json`, `labels-second-labeller.json` | Labels before disputes were settled. First: Claude Opus 5.6. Second: Claude Sonnet 5.6 |
+| `data/first/labels-gemini-150.json`, `labels-gemini-carbon.json` | Labels by another company's models (Gemini 4), made without seeing ours: 150 issues, and the 451 of the table |
+| `data/*/key.json` | Repository, number, dates, state and linked merged pull requests of each issue |
+| `data/*/frame/` | Every issue number that matched the search terms. The samples were drawn from these |
+| `data/*/out/` | The final labels in the form the scripts read. `reproduce.sh` also writes its results here |
+| `PROTOCOL.md` | The rules and the meaning of every label, with each change, its time and whether results were known |
 | `prompts/` | The instructions the labelling models received |
-| `check/accounting.py` | The check. `watch_lcmx.py` and `watch_hermes.py` connect it to two systems; `test_accounting.py` needs pytest |
-| `CHECK-PLAN.md`, `results/README-check.md` | The plan of the check's tests, and where their numbers come from |
-| `results/` | Saved outputs, the reading of ten projects' source code, the fixed bugs that were used |
-| `tools/` | Scripts. The ones in `reproduce.sh` run from this repository alone |
+| `check/` | The check (`accounting.py`), the code that connects it to two systems (`watch_lcmx.py`, `watch_hermes.py`) and its tests (`test_accounting.py`, needs pytest) |
+| `CHECK-PLAN.md` | The plan of the check's tests, with changes |
+| `results/` | Saved outputs, see `results/README.md` |
+| `tools/` | Scripts of the field study |
+
+### Columns of reports.csv
+
+- `eligible`: whether the issue is about a failure of context management. If not, the label cells are blank. `not_applicable` means something else: the label makes no sense for this kind of failure.
+- `failure_class`, `stall_mechanism`: the three columns of the table are `attempt_failed`; `never_started`, `hung`, `looped` or `freed_too_little`; and the classes `gone`, `dropped_by_summary`, `hidden` or `repeated`.
+- `notice`: what the user was told. The table counts `error_shown` only if `notice_quote_found` is `found`.
+- `failure_quote_found`, `notice_quote_found`, `on_disk_quote_found`: whether a passage of the issue was found that supports the label. The other labels were not checked this way.
+- `reason`: the **first labeller's** one-line reason. Where the final label differs, it may argue for another one.
 
 ## What is not here
 
-- **The text of the issues.** It belongs to the people who wrote it. The links lead to it. `results/content-kinds.json` holds quotes of at most about 25 words.
-- **A way to rerun every step.** `collect.py`, `sample.py`, `analyse.py`, `told.py`, `mech.py`, `carbon_labels.py`, `new_result.py`, `fig_who.py` and the bug runs in `check/` need the issue text, other intermediate files or checkouts of the systems. They are here to be read. Paths that start with `WORK` were folders on our machine.
+- **The text of the issues.** It belongs to the people who wrote it. The links lead to it. `results/content-kinds.json` holds quotes of at most 25 words.
+- **A way to rerun every step.** Some scripts need the issue text, other intermediate files or checkouts of the systems, and are here to be read: `collect.py`, `sample.py`, `analyse.py`, `told.py`, `mech.py`, `carbon_labels.py` and `new_result.py` in `tools/`, and in `check/` everything except `accounting.py`, `cost.py` and `test_accounting.py`. Paths that start with `WORK` were folders on our machine.
+- **Our private repository.** `PROTOCOL.md` and `CHECK-PLAN.md` name a few scripts, tables and commit ids that exist only there.
 
 ## Know before you use it
 
-- **No person has checked the labels.** They come from language models: Claude Opus 5.6 and Claude Sonnet 5.6, with a tie-breaker, and Gemini 4 as a cross-check. If you label some of the reports yourself, please open an issue with your result, above all if it differs.
+- **No person has checked the labels.** They come from language models. If you label some of the issues yourself, please open an issue here with your result, above all if it differs.
 - **Reports are not failure rates.** They depend on who uses a project and who files.
 - **We make one of the systems studied** (LCM-X), contribute to another (lossless-claw) and build plug-ins for a third (Hermes Agent).
-- **If a label about your project is wrong,** open an issue with its number and we will correct it.
+- **The check is not ready to use as an alarm.** By the rule we had set, it caught 5 of 16 past bugs of LCM-X (3 with the first version of its adapter) and 1 of 7 of Hermes Agent.
+- **If a label about your project is wrong,** open an issue here with its number and we will correct it.
 
 ## When things were written down
 
@@ -56,9 +74,9 @@ The study was developed in a private repository. These are its commit times (UTC
 |---|---|
 | 06:09 | Protocol, before any labelling |
 | 06:39 | Plan of the check, before any of its code |
-| 06:41 | The check, before any bug was looked at |
+| 06:41 | The check, before any bug was run |
 | 07:54 | Rule for reading the second company's labels, before any reply |
-| 08:01 | Prediction for the four new projects, before their reports were collected |
+| 08:01 | Prediction for the four new projects. Collection of their issues started right after it. We had seen how many titles matched, and about 25 titles from one of the four |
 | 08:23 | Rule for reading who raised the error, after two reviews had pointed to the problem and before our own computation |
 
 ## Licence

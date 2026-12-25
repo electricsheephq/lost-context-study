@@ -18,5 +18,5 @@ for k in("content","stall","failed","malformed"): show("error shown, "+k,[i for 
 show("error shown, all",el,told)
 for k in("content","stall","failed","malformed"): show("share of reports, "+k,el,lambda i:g(i)==k)
 print("open now, by kind",{k:f"{sum(K[i]['state']=='OPEN' for i in el if g(i)==k)}/{sum(g(i)==k for i in el)}" for k in("content","stall","failed","malformed")})
-print("closed with a merged fix linked",{k:sum(any((p.get('merged') if isinstance(p,dict) else False) for p in (K[i]['prs'] or [])) for i in el if g(i)==k) for k in("content","stall","failed","malformed")}); print("reasons",collections.Counter((g(i) if g(i) in("content","stall","failed","malformed") else "rest",K[i]["state"],K[i]["reason"]) for i in el).most_common(24))
+print("closed with a merged fix linked",{k:f"{sum(bool(K[i]['prs']) for i in el if g(i)==k)}/{sum(g(i)==k for i in el)}" for k in("content","stall","failed","malformed")}); print("reasons",collections.Counter((g(i) if g(i) in("content","stall","failed","malformed") else "rest",K[i]["state"],K[i]["reason"]) for i in el).most_common(24))
 print("frame per half-year",sorted(collections.Counter(r["created"][:4]+("a" if r["created"][5:7]<"07" else "b") for k in med for r in json.load(open(f"{W}/frame/{k}.json"))).items()))

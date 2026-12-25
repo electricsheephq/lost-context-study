@@ -81,6 +81,16 @@ to know a bug in order to catch it. Any of these is reported as the result.
    loads the engine in a way the watcher does not reach). (e) What the check still says after a fix was judged by two
    readers from the code, results/after-fix-alarms-judged.json.
 5. 2026-12-25. Test C: the stand-in host was corrected three times (a field Hermes drops at reload; the agent is rebuilt
-   after an undo; the engine is told when a compaction is adopted). Seeds 1100 to 1712 were never used before and were
+   after an undo; the engine is told when a compaction is adopted). Seeds 1100 to 1911 (twelve from each hundred, 108 sessions; first written here as 1100 to 1712) were never used before and were
    run once with the adapter frozen (watch_lcmx.py as committed with this change).
 6. 2026-12-25. Level 1 was expected to find less than half of what level 2 finds. It separates 10 of 12. Wrong.
+7. 2026-12-25T09:03Z, after the Hermes bug results. The 32 fault-free Hermes sessions had been run at 07:17 to 07:20Z, before the last edit of the
+   Hermes adapter (07:21Z) and its freeze (07:27Z). They are rerun with the frozen adapter (seeds 1 to 32), and 64 sessions with new seeds
+   (101 to 164) are run once. The new ones are the fair test: every alarm in them is reported, with the number of sessions that raise one,
+   and each distinct cause is judged from the code. As in the LCM-X test, one alarm per 100 checks was the allowance.
+8. 2026-12-25T09:05Z, Hermes bugs, how they were judged and what went wrong. (a) Judged: 7 of 12 (4, 16, 41, 50, 51, 54, 68). Not judged:
+   14 (its test passes before the fix), 19 (its test file cannot be imported with the old code), 21, 24 and 36 (the faulty step
+   never runs on a watched function). This grouping was made after the results were known, by two readers working apart.
+   Over all 12, the counts are the same: 1 caught, 3 with more reports before the fix. (b) Bugs 16 and 24 share one test.
+   (c) The runs were meant to have no network. Five bug runs (4 before and after, 19 after, 68 before and after) fetched a public list of models
+   from a model provider's site. No model was called. The fault-free sessions had the network blocked.

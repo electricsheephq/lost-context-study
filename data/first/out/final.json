@@ -12789,7 +12789,7 @@
 "rule": "none",
 "repo": "gemini-cli",
 "number": 23250,
-"why": "Switching editor workspaces clears conversation context without warning; storage state not described. Hidden embedded text ignored."
+"why": "Switching editor workspaces clears conversation context without warning; storage state not described."
 },
 "F1067": {
 "eligible": "no",

@@ -1,0 +1,333 @@
+[
+ {
+  "rank": 4,
+  "kind": "repeated_in_store",
+  "strict": "after too",
+  "checks": [
+   723,
+   723
+  ],
+  "pairs": 723,
+  "more": [
+   "call_without_result",
+   "result_without_call"
+  ],
+  "less": [],
+  "level1": [
+   "call_without_result",
+   "missing",
+   "out_of_order",
+   "result_without_call"
+  ],
+  "before": [
+   "read:call_without_result",
+   "read:missing",
+   "read:result_without_call"
+  ],
+  "after": [
+   "read:missing"
+  ],
+  "tests": {
+   "before": {
+    "failed": 12,
+    "passed": 6
+   },
+   "after": {
+    "passed": 18
+   }
+  },
+  "errors": {}
+ },
+ {
+  "rank": 14,
+  "kind": "missing_from_prompt",
+  "strict": "quiet",
+  "checks": [
+   2,
+   2
+  ],
+  "pairs": 2,
+  "more": [],
+  "less": [],
+  "level1": [],
+  "before": [],
+  "after": [],
+  "tests": {
+   "before": {
+    "passed": 2
+   },
+   "after": {
+    "passed": 2
+   }
+  },
+  "errors": {},
+  "not judged": "its test passes before the fix"
+ },
+ {
+  "rank": 16,
+  "kind": "repeated_in_prompt",
+  "strict": "caught",
+  "checks": [
+   2,
+   2
+  ],
+  "pairs": 2,
+  "more": [
+   "out_of_order",
+   "shown_twice"
+  ],
+  "less": [],
+  "level1": [
+   "missing",
+   "out_of_order",
+   "shown_twice"
+  ],
+  "before": [
+   "compaction:out_of_order",
+   "compaction:shown_twice"
+  ],
+  "after": [],
+  "tests": {
+   "before": {
+    "failed": 1
+   },
+   "after": {
+    "passed": 1
+   }
+  },
+  "errors": {}
+ },
+ {
+  "rank": 19,
+  "kind": "missing_from_prompt",
+  "strict": "quiet",
+  "checks": [
+   0,
+   1
+  ],
+  "pairs": 0,
+  "more": [],
+  "less": [],
+  "level1": [],
+  "before": [],
+  "after": [],
+  "tests": {
+   "before": {
+    "error": 1
+   },
+   "after": {
+    "passed": 1
+   }
+  },
+  "errors": {},
+  "not judged": "its test file cannot be imported with the old code"
+ },
+ {
+  "rank": 21,
+  "kind": "repeated_in_store",
+  "strict": "quiet",
+  "checks": [
+   0,
+   2
+  ],
+  "pairs": 0,
+  "more": [],
+  "less": [],
+  "level1": [],
+  "before": [],
+  "after": [],
+  "tests": {
+   "before": {
+    "failed": 1
+   },
+   "after": {
+    "passed": 1
+   }
+  },
+  "errors": {},
+  "not judged": "the test stops before any message is doubled"
+ },
+ {
+  "rank": 24,
+  "kind": "repeated_in_prompt",
+  "strict": "no checks",
+  "checks": [
+   0,
+   0
+  ],
+  "pairs": 0,
+  "more": [],
+  "less": [],
+  "level1": [],
+  "before": [],
+  "after": [],
+  "tests": {
+   "before": {
+    "failed": 1
+   },
+   "after": {
+    "passed": 1
+   }
+  },
+  "errors": {},
+  "not judged": "the test calls an inner function that is not watched"
+ },
+ {
+  "rank": 36,
+  "kind": "missing_from_store",
+  "strict": "quiet",
+  "checks": [
+   1,
+   3
+  ],
+  "pairs": 1,
+  "more": [],
+  "less": [],
+  "level1": [],
+  "before": [],
+  "after": [],
+  "tests": {
+   "before": {
+    "failed": 2
+   },
+   "after": {
+    "passed": 2
+   }
+  },
+  "errors": {},
+  "not judged": "the faulty delete never runs on a watched store"
+ },
+ {
+  "rank": 41,
+  "kind": "repeated_in_prompt",
+  "strict": "quiet",
+  "checks": [
+   3,
+   6
+  ],
+  "pairs": 3,
+  "more": [],
+  "less": [],
+  "level1": [],
+  "before": [],
+  "after": [],
+  "tests": {
+   "before": {
+    "failed": 1
+   },
+   "after": {
+    "passed": 1
+   }
+  },
+  "errors": {}
+ },
+ {
+  "rank": 50,
+  "kind": "missing_from_prompt",
+  "strict": "quiet",
+  "checks": [
+   5,
+   6
+  ],
+  "pairs": 5,
+  "more": [],
+  "less": [],
+  "level1": [],
+  "before": [],
+  "after": [],
+  "tests": {
+   "before": {
+    "failed": 1
+   },
+   "after": {
+    "passed": 1
+   }
+  },
+  "errors": {}
+ },
+ {
+  "rank": 51,
+  "kind": "missing_from_store",
+  "strict": "after too",
+  "checks": [
+   208,
+   209
+  ],
+  "pairs": 207,
+  "more": [],
+  "less": [],
+  "level1": [],
+  "before": [
+   "write:never_stored"
+  ],
+  "after": [
+   "write:never_stored"
+  ],
+  "tests": {
+   "before": {
+    "failed": 4,
+    "passed": 4
+   },
+   "after": {
+    "passed": 8
+   }
+  },
+  "errors": {}
+ },
+ {
+  "rank": 54,
+  "kind": "missing_from_prompt",
+  "strict": "after too",
+  "checks": [
+   7,
+   11
+  ],
+  "pairs": 7,
+  "more": [
+   "missing"
+  ],
+  "less": [],
+  "level1": [
+   "missing"
+  ],
+  "before": [
+   "read:missing"
+  ],
+  "after": [
+   "read:call_without_result"
+  ],
+  "tests": {
+   "before": {
+    "failed": 2
+   },
+   "after": {
+    "passed": 2
+   }
+  },
+  "errors": {}
+ },
+ {
+  "rank": 68,
+  "kind": "repeated_in_store",
+  "strict": "quiet",
+  "checks": [
+   23,
+   23
+  ],
+  "pairs": 21,
+  "more": [],
+  "less": [],
+  "level1": [],
+  "before": [],
+  "after": [],
+  "tests": {
+   "before": {
+    "failed": 2
+   },
+   "after": {
+    "passed": 2
+   }
+  },
+  "errors": {}
+ }
+]

@@ -1,6 +1,6 @@
 [
  {
-  "repository": "electricsheephq/lcm-x",
+  "repository": "lcm-x",
   "ids": [
    "F0426",
    "F0923"
@@ -9,7 +9,7 @@
   "shared_bug": "Delegated child: when the pre-compaction store fails for a non-lock reason (disk I/O, disk full), the compaction still runs and the rows it drops are lost."
  },
  {
-  "repository": "electricsheephq/lcm-x",
+  "repository": "lcm-x",
   "ids": [
    "F0116",
    "F1100",
@@ -19,7 +19,7 @@
   "shared_bug": "A count-protected or oversized fresh tail, not aware of tokens or window size, leaves no eligible backlog. Compaction no-ops forever until the provider hard limit."
  },
  {
-  "repository": "electricsheephq/lcm-x",
+  "repository": "lcm-x",
   "ids": [
    "F0167",
    "F0771"
@@ -28,7 +28,7 @@
   "shared_bug": "Duplicate row runs already written to the store by earlier builds after a compaction need the same operator-gated, mark-not-delete repair."
  },
  {
-  "repository": "electricsheephq/lcm-x",
+  "repository": "lcm-x",
   "ids": [
    "F0001",
    "F0535"
@@ -37,7 +37,7 @@
   "shared_bug": "Flaky CI tests: user turns go missing once after compaction plus resume, under load, and do not reproduce locally."
  },
  {
-  "repository": "electricsheephq/lcm-x",
+  "repository": "lcm-x",
   "ids": [
    "F0466",
    "F1034"
@@ -46,7 +46,7 @@
   "shared_bug": "A rotation after a survival fit persists no compaction commit proof, so the child session loses the carried source ranges and cannot map or cover the parent's rows. Later compactions stay stuck."
  },
  {
-  "repository": "electricsheephq/lcm-x",
+  "repository": "lcm-x",
   "ids": [
    "F0285",
    "F0859"
@@ -55,7 +55,7 @@
   "shared_bug": "The gateway's pre-turn (hygiene) compaction outlasts the host's bounded wait and holds the compression lock, so in-turn compression is skipped and the turn goes to the provider uncompressed."
  },
  {
-  "repository": "electricsheephq/lcm-x",
+  "repository": "lcm-x",
   "ids": [
    "F0007",
    "F0065"
@@ -64,7 +64,7 @@
   "shared_bug": "In a sole-user tool loop, a pass that cannot make progress arms a 600 s hold that blocks compaction until the 0.85 survival ceiling."
  },
  {
-  "repository": "electricsheephq/lcm-x",
+  "repository": "lcm-x",
   "ids": [
    "F0940",
    "F0214"
@@ -73,7 +73,7 @@
   "shared_bug": "The leaf's messages are matched to stored rows on their own instead of through the whole-list map, so repeated content binds to the wrong stored copy. Publication is then refused after the paid summary call."
  },
  {
-  "repository": "electricsheephq/lcm-x",
+  "repository": "lcm-x",
   "ids": [
    "F0352",
    "F0079"

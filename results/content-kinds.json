@@ -1,1744 +1,1744 @@
 {
- "reports": {
-  "F0001": {
-   "first": [
-    "O",
-    "Root cause: Unknown."
-   ],
-   "second": [
-    "A",
-    "the final cold-resume delivery pair (user: next prompt and its answer) was missing"
-   ]
-  },
-  "F0002": {
-   "first": [
-    "D",
-    "replacement_history installed for the continuation ... did not contain the task-bearing user turn"
-   ],
-   "second": [
-    "D",
-    "replacement_history installed for the continuation... did not contain the task-bearing user turn"
-   ]
-  },
-  "F0006": {
-   "first": [
-    "J",
-    "re-presented historical skill invocation arguments as if they were current pending input"
-   ],
-   "second": [
-    "J",
-    "re-injected for the investigate-first skill after compaction contained the ARGUMENTS value from the prior day's invocation"
-   ]
-  },
-  "F0018": {
-   "first": [
-    "I",
-    "cause older sessions logs to not be loaded in `getPreviousMessages`"
-   ],
-   "second": [
-    "I",
-    "cause older sessions logs to not be loaded in getPreviousMessages"
-   ]
-  },
-  "F0021": {
-   "first": [
-    "E",
-    "after this automatic compacting occurs, Cline loses important context about what work has already been completed"
-   ],
-   "second": [
-    "E",
-    "Cline loses important context about what work has already been completed"
-   ]
-  },
-  "F0024": {
-   "first": [
-    "L",
-    "cannot adopt those rows outside the fresh tail, and imports them again"
-   ],
-   "second": [
-    "L",
-    "The first non-Codex turn reconciles the visible transcript, cannot adopt those rows... and imports them again."
-   ]
-  },
-  "F0025": {
-   "first": [
-    "L",
-    "the recovery path clones all messages into a new `sessionId` without lineage"
-   ],
-   "second": [
-    "L",
-    "recovery path clones all messages into a new sessionId... B = A's 90 messages + 27 new ones"
-   ]
-  },
-  "F0034": {
-   "first": [
-    "A",
-    "intermediate streaming text messages are silently dropped from the session state when navigating away mid-stream"
-   ],
-   "second": [
-    "A",
-    "intermediate streaming text messages are silently dropped from the session state"
-   ]
-  },
-  "F0039": {
-   "first": [
-    "N",
-    "the transcript stays empty... The stored messages remain intact."
-   ],
-   "second": [
-    "N",
-    "initial message-history error is ignored... The stored messages remain intact."
-   ]
-  },
-  "F0042": {
-   "first": [
-    "K",
-    "stdin content is duplicated into 2 consecutive user messages in the API request"
-   ],
-   "second": [
-    "K",
-    "the stdin content is duplicated into 2 consecutive user messages in the API request"
-   ]
-  },
-  "F0043": {
-   "first": [
-    "N",
-    "Desktop re-reads aloud the last assistant reply; the user-visible transcript gain nothing new to say"
-   ],
-   "second": [
-    "N",
-    "Desktop re-reads aloud the last assistant reply \u2014 a reply already spoken"
-   ]
-  },
-  "F0047": {
-   "first": [
-    "J",
-    "the full uncompressed conversation history is restored from disk rather than the compressed version"
-   ],
-   "second": [
-    "J",
-    "full uncompressed conversation history is restored from disk rather than the compressed version"
-   ]
-  },
-  "F0058": {
-   "first": [
-    "L",
-    "the same `message_id` to be dispatched to the session 2\u20134 times"
-   ],
-   "second": [
-    "L",
-    "same message_id to be dispatched to the session 2\u20134 times"
-   ]
-  },
-  "F0059": {
-   "first": [
-    "D",
-    "The answer to Q2 and the unanswered Q3 were in neither the summary nor the recent messages"
-   ],
-   "second": [
-    "D",
-    "The answer to Q2 and the unanswered Q3 were in neither the summary nor the recent messages"
-   ]
-  },
-  "F0061": {
-   "first": [
-    "C",
-    "When the summary generation returns \"\", the session appends a compaction entry with summary=\"\""
-   ],
-   "second": [
-    "C",
-    "the session appends a compaction entry with summary=\"\"... The empty checkpoint silently replaces the visible history."
-   ]
-  },
-  "F0080": {
-   "first": [
-    "C",
-    "the agent receives \"Summary unavailable due to context limits\" with zero usable context"
-   ],
-   "second": [
-    "C",
-    "agent receives \"Summary unavailable due to context limits\" with zero usable context"
-   ]
-  },
-  "F0091": {
-   "first": [
-    "A",
-    "the agent never registers that the edit was cancelled"
-   ],
-   "second": [
-    "A",
-    "the agent never registers that the edit was cancelled"
-   ]
-  },
-  "F0092": {
-   "first": [
-    "J",
-    "/new creates a fresh session but all compacted LCM summaries are injected into the new session"
-   ],
-   "second": [
-    "J",
-    "/new creates a fresh session but all compacted LCM summaries are injected into the new session"
-   ]
-  },
-  "F0093": {
-   "first": [
-    "A",
-    "terminal crashed and no session was saved in the system"
-   ],
-   "second": [
-    "A",
-    "terminal crashed and no session was saved in the system"
-   ]
-  },
-  "F0099": {
-   "first": [
-    "B",
-    "automatic cleanup that deletes sessions older than cleanupPeriodDays... deleted every old conversation file"
-   ],
-   "second": [
-    "B",
-    "automatic cleanup that deletes sessions older than cleanupPeriodDays... Nothing warned me, asked me to confirm"
-   ]
-  },
-  "F0105": {
-   "first": [
-    "A",
-    "Codex appears to keep working but does not record new session data"
-   ],
-   "second": [
-    "A",
-    "Codex appears to keep working but does not record new session data"
-   ]
-  },
-  "F0117": {
-   "first": [
-    "N",
-    "later messages were missing from mobile Remote Control... local thread inspection retained later conversation records"
-   ],
-   "second": [
-    "N",
-    "later messages were missing from mobile Remote Control... local thread inspection retained later conversation records"
-   ]
-  },
-  "F0124": {
-   "first": [
-    "J",
-    "a later compaction reopens discarded message history and older compaction summaries"
-   ],
-   "second": [
-    "J",
-    "a later compaction reopens discarded message history and older compaction summaries"
-   ]
-  },
-  "F0131": {
-   "first": [
-    "G",
-    "resolveRuntimeContextPromptParts()` therefore strips the reply-context block into `runtimeContext` and returns only the clean user text"
-   ],
-   "second": [
-    "M",
-    "strips the reply-context block into `runtimeContext` and returns only the clean user text"
-   ]
-  },
-  "F0160": {
-   "first": [
-    "I",
-    "Creates a new session (new sessionId) ... All prior context lost"
-   ],
-   "second": [
-    "I",
-    "Creates a new session (new sessionId) ... All prior context lost"
-   ]
-  },
-  "F0166": {
-   "first": [
-    "I",
-    "The session list disappears / goes blank... effectively making it impossible to resume past conversations from sub-profiles"
-   ],
-   "second": [
-    "I",
-    "The sidebar session list goes blank \u2014 effectively making it impossible to resume past conversations"
-   ]
-  },
-  "F0167": {
-   "first": [
-    "L",
-    "wrote duplicate copies of existing rows into `messages`"
-   ],
-   "second": [
-    "L",
-    "compaction commit made LCM-X re-ingest the pre-compaction message list. That wrote duplicate copies of existing rows"
-   ]
-  },
-  "F0177": {
-   "first": [
-    "I",
-    "they either don't show up at all in the recent tasks menu, or ... clicking on them does nothing"
-   ],
-   "second": [
-    "I",
-    "conversation files are often still intact even when the history index is corrupted"
-   ]
-  },
-  "F0178": {
-   "first": [
-    "L",
-    "303 unique messages by content \u2192 2,611 total rows (88% duplicate)"
-   ],
-   "second": [
-    "L",
-    "each attempt re-adopts the durable snapshot and the transcript grows by roughly a copy per attempt"
-   ]
-  },
-  "F0185": {
-   "first": [
-    "M",
-    "assistant message stored in conversation history has `tool_calls` but **no** `reasoning_content`"
-   ],
-   "second": [
-    "M",
-    "assistant message stored in conversation history has `tool_calls` but no `reasoning_content`"
-   ]
-  },
-  "F0202": {
-   "first": [
-    "L",
-    "the first commitTurn(...) call for that accepted turn inserts the same messages again"
-   ],
-   "second": [
-    "L",
-    "commitTurn(...) call for that accepted turn inserts the same messages again"
-   ]
-  },
-  "F0205": {
-   "first": [
-    "A",
-    "the message itself is never added to the conversation history"
-   ],
-   "second": [
-    "A",
-    "the message itself is never added to the conversation history"
-   ]
-  },
-  "F0211": {
-   "first": [
-    "A",
-    "rows of that turn that the host had saved and LCM-X had not yet stored... LCM-X never stores them"
-   ],
-   "second": [
-    "A",
-    "The stranded rows are kept in the host's database... They are absent from LCM-X's store."
-   ]
-  },
-  "F0217": {
-   "first": [
-    "G",
-    "compressor keeps the older in-memory summary and drops the fallback row from the summarizer window"
-   ],
-   "second": [
-    "D",
-    "The fallback row is dropped from the window as if it were already folded into the previous summary."
-   ]
-  },
-  "F0221": {
-   "first": [
-    "N",
-    "older conversation messages remain inaccessible when scrolling upward, while the desktop client can display the older messages"
-   ],
-   "second": [
-    "N",
-    "Current main loads older iPhone conversation pages when scrolling upward, resolving the missing history-loading path"
-   ]
-  },
-  "F0226": {
-   "first": [
-    "F",
-    "The injected compaction summary described unrelated work."
-   ],
-   "second": [
-    "F",
-    "The injected compaction summary described unrelated work."
-   ]
-  },
-  "F0229": {
-   "first": [
-    "L",
-    "the first ingest stores the child's whole host list: the host's hand-off summary row and every copy of the parent's last rows"
-   ],
-   "second": [
-    "L",
-    "17 duplicate rows (16 copies and the hand-off) per such bind"
-   ]
-  },
-  "F0234": {
-   "first": [
-    "G",
-    "restores its todo list from history only when the original call was named `todo`"
-   ],
-   "second": [
-    "G",
-    "restores its todo list from history only when the original call was named `todo`"
-   ]
-  },
-  "F0235": {
-   "first": [
-    "G",
-    "Hermes takes that row for your message, so /undo switches the whole row off"
-   ],
-   "second": [
-    "G",
-    "Hermes takes that row for your message, so /undo switches the whole row off."
-   ]
-  },
-  "F0264": {
-   "first": [
-    "N",
-    "renders the full conversation history in every response instead of showing only the latest reply"
-   ],
-   "second": [
-    "N",
-    "system messages (MEMORY, USER PROFILE blocks) are displayed inline"
-   ]
-  },
-  "F0283": {
-   "first": [
-    "A",
-    "A SessionStart hook that returns additionalContext runs and produces output... but the model never receives the text"
-   ],
-   "second": [
-    "A",
-    "SessionStart hook runs and produces output when source=fork, but the model never receives the text"
-   ]
-  },
-  "F0296": {
-   "first": [
-    "A",
-    "Error saving message to chat history. RangeError: Invalid string length"
-   ],
-   "second": [
-    "A",
-    "Error saving message to chat history. RangeError: Invalid string length"
-   ]
-  },
-  "F0300": {
-   "first": [
-    "D",
-    "The search skips over all assistant turns and lands on the initial user message"
-   ],
-   "second": [
-    "D",
-    "lands on the initial user message, causing... a tiny prefix of the session"
-   ]
-  },
-  "F0310": {
-   "first": [
-    "N",
-    "the user sees... [CONTEXT COMPACTION - REFERENCE ONLY]... all old history below"
-   ],
-   "second": [
-    "N",
-    "the user sees: new response, then CONTEXT COMPACTION - REFERENCE ONLY with all old history"
-   ]
-  },
-  "F0311": {
-   "first": [
-    "L",
-    "bridge redelivered 12 already-processed user messages ... causing the agent to process duplicates"
-   ],
-   "second": [
-    "L",
-    "the message bridge redelivered 12 already-processed user messages ... log shows each message processed as new"
-   ]
-  },
-  "F0312": {
-   "first": [
-    "A",
-    "The tool call is made but the result is not properly recorded"
-   ],
-   "second": [
-    "A",
-    "The tool call is made but the result is not properly recorded"
-   ]
-  },
-  "F0321": {
-   "first": [
-    "D",
-    "compress_start >= compress_end \u2014 there is nothing between the protected head and protected tail to summarize"
-   ],
-   "second": [
-    "D",
-    "nothing between the protected head and protected tail to summarize"
-   ]
-  },
-  "F0322": {
-   "first": [
-    "O",
-    "the app appears to lose or ignore the previous conversation context"
-   ],
-   "second": [
-    "O",
-    "the app appears to lose or ignore the previous conversation context"
-   ]
-  },
-  "F0324": {
-   "first": [
-    "O",
-    "Your most recent messages may not have reached Claude... may be a symptom of native crashes"
-   ],
-   "second": [
-    "O",
-    "Please investigate why the extension host becomes unresponsive in long sessions"
-   ]
-  },
-  "F0335": {
-   "first": [
-    "C",
-    "if the LLM returns an empty response for a compression prompt, the service adds an invalid part ({ text: '' }) to the history"
-   ],
-   "second": [
-    "C",
-    "if the LLM returns an empty response for a compression prompt, the service adds an invalid part"
-   ]
-  },
-  "F0345": {
-   "first": [
-    "N",
-    "opening a long-history session in the Desktop app never finishes: the transcript area keeps showing the \"Loading session\" state"
-   ],
-   "second": [
-    "N",
-    "opening a long-history session in the Desktop app never finishes"
-   ]
-  },
-  "F0347": {
-   "first": [
-    "E",
-    "Session automatically compacted ... The agent basically forgotten everything about the session"
-   ],
-   "second": [
-    "E",
-    "The agent basically forgotten everything about the session."
-   ]
-  },
-  "F0357": {
-   "first": [
-    "I",
-    "could no longer open up my sessions. However, Goose can find the files"
-   ],
-   "second": [
-    "I",
-    "I could no longer open up my sessions. However, Goose can find the files"
-   ]
-  },
-  "F0367": {
-   "first": [
-    "B",
-    "A failed checkpoint restore can still replace the current conversation with the checkpoint's older history"
-   ],
-   "second": [
-    "B",
-    "A failed checkpoint restore can still replace the current conversation with the checkpoint's older history."
-   ]
-  },
-  "F0373": {
-   "first": [
-    "N",
-    "auto-compaction starts suddenly and it essentially removes what was written on the terminal"
-   ],
-   "second": [
-    "N",
-    "auto-compaction starts suddenly and it essentially removes what was written on the terminal"
-   ]
-  },
-  "F0375": {
-   "first": [
-    "J",
-    "Message before summary at index 5 should be agent-invisible"
-   ],
-   "second": [
-    "J",
-    "Message before summary at index 5 should be agent-invisible"
-   ]
-  },
-  "F0384": {
-   "first": [
-    "G",
-    "keeps working from the copy it holds, and nothing in its context says the file has moved on"
-   ],
-   "second": [
-    "G",
-    "it keeps working from the copy it holds, and nothing in its context says the file has moved on"
-   ]
-  },
-  "F0386": {
-   "first": [
-    "K",
-    "next turn receives compact hook context multiple times... repeated developer-context injection"
-   ],
-   "second": [
-    "K",
-    "next user request receives compact hook injection 3 times"
-   ]
-  },
-  "F0397": {
-   "first": [
-    "D",
-    "The retained examples are recent, not representative... `findCutIndex` walks the transcript from the end"
-   ],
-   "second": [
-    "D",
-    "retained block can be as short as that turn... five failures and none of the 378 successes"
-   ]
-  },
-  "F0399": {
-   "first": [
-    "H",
-    "all my current conversation context is lost when automatically switched to 2.5-flash"
-   ],
-   "second": [
-    "H",
-    "all my current conversation context is lost"
-   ]
-  },
-  "F0400": {
-   "first": [
-    "I",
-    "one of them just gets silently dropped from the resume list... the file is still there on disk"
-   ],
-   "second": [
-    "I",
-    "deduplicating by sessionId instead of fileName) causes 8+ hours of work to vanish"
-   ]
-  },
-  "F0403": {
-   "first": [
-    "N",
-    "User's own messages or assistant replies appear twice in the chat"
-   ],
-   "second": [
-    "N",
-    "User's own messages or assistant replies appear twice in the chat"
-   ]
-  },
-  "F0414": {
-   "first": [
-    "L",
-    "Every LATER restart then re-ingests the post-compaction list: 10/20/30 duplicate rows"
-   ],
-   "second": [
-    "L",
-    "Every LATER restart then re-ingests the post-compaction list: 10/20/30 duplicate rows"
-   ]
-  },
-  "F0422": {
-   "first": [
-    "O",
-    "A root cause... has not been established"
-   ],
-   "second": [
-    "O",
-    "A root cause... has not been established."
-   ]
-  },
-  "F0425": {
-   "first": [
-    "I",
-    "prepareTaskResumeStartInput retains task ID but omits transcript"
-   ],
-   "second": [
-    "I",
-    "prepareTaskResumeStartInput retains task ID but omits transcript"
-   ]
-  },
-  "F0426": {
-   "first": [
-    "A",
-    "The rows the compaction drops from the child's view were never stored, and no later store sees them again."
-   ],
-   "second": [
-    "A",
-    "The rows the compaction drops from the child's view were never stored"
-   ]
-  },
-  "F0432": {
-   "first": [
-    "N",
-    "`sessions.db` stores `/compact` exactly once \u2014 the duplicate is renderer-side"
-   ],
-   "second": [
-    "N",
-    "`sessions.db` stores `/compact` exactly once \u2014 the duplicate is renderer-side"
-   ]
-  },
-  "F0445": {
-   "first": [
-    "E",
-    "My first prompt data is not in the compacted information, the last two chat items... also not in it"
-   ],
-   "second": [
-    "E",
-    "My first prompt data is not in the compacted information, the last two chat items... also not in it"
-   ]
-  },
-  "F0453": {
-   "first": [
-    "L",
-    "13.89 GB (93.76%) was byte-identical repeat occurrences of inline WAV and PNG payloads"
-   ],
-   "second": [
-    "L",
-    "13.89 GB was byte-identical repeat occurrences of inline WAV and PNG payloads in compacted records"
-   ]
-  },
-  "F0468": {
-   "first": [
-    "E",
-    "current request (56/212) and the active constraint (80/212). Both are user messages."
-   ],
-   "second": [
-    "E",
-    "nothing measures whether a constraint stated before the tail ... survives a compaction"
-   ]
-  },
-  "F0488": {
-   "first": [
-    "A",
-    "the `tool_use` line is written but the `tool_result` line is not persisted"
-   ],
-   "second": [
-    "A",
-    "Tool results are intermittently not persisted to the session JSONL file"
-   ]
-  },
-  "F0492": {
-   "first": [
-    "E",
-    "in-progress task updates that occurred before compaction are lost... compaction summary should mention outstanding task list items"
-   ],
-   "second": [
-    "E",
-    "in-progress task updates that occurred before compaction are lost"
-   ]
-  },
-  "F0505": {
-   "first": [
-    "G",
-    "Initial repeated reads returned pre-send history and omitted actual subsequent replies; conversation-query helper uses cached getOrFetch"
-   ],
-   "second": [
-    "G",
-    "Initial repeated reads returned pre-send history... history handler calls a conversation-query helper without its existing force-refetch flag."
-   ]
-  },
-  "F0517": {
-   "first": [
-    "D",
-    "we're not likely to find any viable split points and the fallback is generally to compress everything"
-   ],
-   "second": [
-    "D",
-    "we're not likely to find any viable split points and the fallback is generally to compress everything"
-   ]
-  },
-  "F0522": {
-   "first": [
-    "N",
-    "The classic CLI's monitor reads its own process's subagent list, while the children now run in the gateway."
-   ],
-   "second": [
-    "N",
-    "The classic CLI's monitor reads its own process's subagent list, while the children now run in the gateway"
-   ]
-  },
-  "F0524": {
-   "first": [
-    "I",
-    "taskHistory.json index file gets corrupted... but the actual task data remains intact on disk"
-   ],
-   "second": [
-    "I",
-    "taskHistory.json index file gets corrupted (or partially written) but the actual task data remains intact on disk"
-   ]
-  },
-  "F0528": {
-   "first": [
-    "H",
-    "subsequent model requests contain only the latest prompt and the assistant responds as if it cannot see earlier turns"
-   ],
-   "second": [
-    "H",
-    "subsequent model requests contain only the latest prompt"
-   ]
-  },
-  "F0529": {
-   "first": [
-    "N",
-    "session data is fully intact in storage... timeline view inherits these limits, so earlier history becomes invisible"
-   ],
-   "second": [
-    "N",
-    "session data is fully intact in storage... earlier history becomes invisible"
-   ]
-  },
-  "F0535": {
-   "first": [
-    "O",
-    "Suspected cause: timing-dependent background work under CI load... Not confirmed."
-   ],
-   "second": [
-    "A",
-    "missing_user_turns: ['26', '27']; committed user turns going missing"
-   ]
-  },
-  "F0539": {
-   "first": [
-    "L",
-    "a whole block of earlier turn messages was re-persisted as new rows"
-   ],
-   "second": [
-    "L",
-    "a whole block of earlier turn messages was re-persisted as new rows"
-   ]
-  },
-  "F0541": {
-   "first": [
-    "I",
-    "accepts `session_id`, but does not automatically restore the corresponding conversation history from SessionDB"
-   ],
-   "second": [
-    "I",
-    "accepts session_id, but does not automatically restore the corresponding conversation history from SessionDB"
-   ]
-  },
-  "F0563": {
-   "first": [
-    "I",
-    "The current migration process still fails to preserve access to existing projects and conversations"
-   ],
-   "second": [
-    "I",
-    "version-dependent history loading, indexing, or routing regression rather than confirmed permanent deletion"
-   ]
-  },
-  "F0564": {
-   "first": [
-    "M",
-    "some user rows that LCM-X returned to the host after a compaction no longer carried that API-side content"
-   ],
-   "second": [
-    "M",
-    "user rows that LCM-X returned to the host after a compaction no longer carried that API-side content"
-   ]
-  },
-  "F0568": {
-   "first": [
-    "J",
-    "A message typed while a turn is running, and then thrown away by Stop, comes back later."
-   ],
-   "second": [
-    "J",
-    "A message... thrown away by Stop, comes back later. After each in-place compaction"
-   ]
-  },
-  "F0572": {
-   "first": [
-    "N",
-    "Pre-compaction memory flush prompt overwrites/replaces the user message in the display layer"
-   ],
-   "second": [
-    "N",
-    "flush prompt overwrites/replaces the user message in the display layer"
-   ]
-  },
-  "F0577": {
-   "first": [
-    "A",
-    "It is not added to the CLI's input history buffer, so pressing up arrow skips over it entirely"
-   ],
-   "second": [
-    "A",
-    "It is not added to the CLI's input history buffer"
-   ]
-  },
-  "F0582": {
-   "first": [
-    "E",
-    "a depth-1 condensed summary that prematurely rolled up still-immature leaves... permanently collapsing usable context"
-   ],
-   "second": [
-    "E",
-    "condensed summary that prematurely rolled up still-immature leaves... permanently collapsing usable context"
-   ]
-  },
-  "F0601": {
-   "first": [
-    "G",
-    "If a later truncate removes that summary, the messages it superseded stay invisible with nothing standing in for them."
-   ],
-   "second": [
-    "G",
-    "If a later truncate removes that summary, the messages it superseded stay invisible"
-   ]
-  },
-  "F0609": {
-   "first": [
-    "F",
-    "higher-level summary still preserved the older directive as `Current Active Task`"
-   ],
-   "second": [
-    "F",
-    "higher-level summary still preserved the older directive as `Current Active Task`"
-   ]
-  },
-  "F0613": {
-   "first": [
-    "A",
-    "recent exchanges are absent from both, despite logs confirming those prompts were processed"
-   ],
-   "second": [
-    "A",
-    "recent exchanges are absent from both, despite logs confirming those prompts were processed"
-   ]
-  },
-  "F0623": {
-   "first": [
-    "H",
-    "The sole user message was environment context, not the user's task... No assistant summary or substantive user task message was present"
-   ],
-   "second": [
-    "H",
-    "continuation receives environment-only user context despite preserved rollout"
-   ]
-  },
-  "F0640": {
-   "first": [
-    "H",
-    "lost its context (back to 99% availible)"
-   ],
-   "second": [
-    "H",
-    "Automatically switching from gemini-2.5-pro to gemini-2.5-flash... then it lost its context (back to 99% available)"
-   ]
-  },
-  "F0643": {
-   "first": [
-    "N",
-    "the client gets at most the first replayed update before the `session/load` response"
-   ],
-   "second": [
-    "N",
-    "returns the response right away... The rest arrives after the response"
-   ]
-  },
-  "F0648": {
-   "first": [
-    "L",
-    "creates a new rollout file that copies the parent session history into the child file"
-   ],
-   "second": [
-    "L",
-    "new rollout-*.jsonl file that copies the parent session history into the child file"
-   ]
-  },
-  "F0652": {
-   "first": [
-    "A",
-    "Only the .jsonl write drops it, so this is a write-path bug"
-   ],
-   "second": [
-    "A",
-    "Only the .jsonl write drops it, so this is a write-path bug"
-   ]
-  },
-  "F0659": {
-   "first": [
-    "A",
-    "the TUI's Editor component clears its text buffer before calling the submit handler"
-   ],
-   "second": [
-    "A",
-    "Editor component clears its text buffer before calling the submit handler"
-   ]
-  },
-  "F0664": {
-   "first": [
-    "B",
-    "We've removed the conversation up to the most recent user message"
-   ],
-   "second": [
-    "A",
-    "fails with database is locked and the CLI then drops the turn"
-   ]
-  },
-  "F0677": {
-   "first": [
-    "J",
-    "the stale note is re-delivered as if the model had just been switched again"
-   ],
-   "second": [
-    "J",
-    "the stale note is re-delivered as if the model had just been switched again"
-   ]
-  },
-  "F0680": {
-   "first": [
-    "N",
-    "All original messages are preserved in lcm.db... only the UI rendering is affected"
-   ],
-   "second": [
-    "N",
-    "the data is intact, only the UI rendering is affected"
-   ]
-  },
-  "F0682": {
-   "first": [
-    "L",
-    "the in-place path leaves duplicate rows under the same `message_uid` (12 groups here)"
-   ],
-   "second": [
-    "L",
-    "in-place path leaves duplicate rows under the same `message_uid`"
-   ]
-  },
-  "F0686": {
-   "first": [
-    "G",
-    "computes the truncation point from session[\"history\"] \u2014 the TUI process's own in-memory copy, which is only refreshed on session.resume"
-   ],
-   "second": [
-    "G",
-    "computes the truncation point from session history, the TUI process's own in-memory copy"
-   ]
-  },
-  "F0690": {
-   "first": [
-    "K",
-    "Every past user turn in the serialized request then carries its historical injected block."
-   ],
-   "second": [
-    "K",
-    "Every past user turn in the serialized request then carries its historical injected block"
-   ]
-  },
-  "F0694": {
-   "first": [
-    "M",
-    "redacts tool call arguments before they enter conversation history"
-   ],
-   "second": [
-    "M",
-    "Arguments get redacted \u2192 stored in state.db as PGPASSWORD='***'"
-   ]
-  },
-  "F0699": {
-   "first": [
-    "J",
-    "can replay assistant or tool output from the discarded turn into the model history"
-   ],
-   "second": [
-    "J",
-    "can replay assistant or tool output from the discarded turn into the model history"
-   ]
-  },
-  "F0712": {
-   "first": [
-    "N",
-    "old/past chats resurface as if they were recently active \u2014 they appear at the top of the session list"
-   ],
-   "second": [
-    "N",
-    "old/past chats resurface as if they were recently active \u2014 they appear at the top"
-   ]
-  },
-  "F0718": {
-   "first": [
-    "E",
-    "The summarizer sees which commands ran and which files were read, but never their output"
-   ],
-   "second": [
-    "E",
-    "The summarizer sees which commands ran and which files were read, but never their output"
-   ]
-  },
-  "F0720": {
-   "first": [
-    "D",
-    "The fit cuts only at user rows, so cutting at the newest user row puts the previous reply in the dropped span"
-   ],
-   "second": [
-    "D",
-    "The fit cuts only at user rows, so cutting at the newest user row puts the previous reply in the dropped span."
-   ]
-  },
-  "F0724": {
-   "first": [
-    "E",
-    "carry forward the original observation timestamp and a recheck reminder for waiting or blocked items"
-   ],
-   "second": [
-    "E",
-    "carry forward the original observation timestamp and a recheck reminder for waiting or blocked items"
-   ]
-  },
-  "F0727": {
-   "first": [
-    "G",
-    "READ mode ignores query and calls db.get_messages(session_id) with the default include_compacted=False"
-   ],
-   "second": [
-    "G",
-    "returns only active rows... never the archived rows that hold the detail"
-   ]
-  },
-  "F0739": {
-   "first": [
-    "B",
-    "Undo can target the older row and rewind the carrier plus its compacted context."
-   ],
-   "second": [
-    "B",
-    "re-run an older request while removing the active compacted context from the live transcript"
-   ]
-  },
-  "F0744": {
-   "first": [
-    "I",
-    "does NOT set resume_pending=True in sessions.json. The next boot sees a clean session state"
-   ],
-   "second": [
-    "I",
-    "does NOT set resume_pending=True in sessions.json. The next boot sees a clean session state."
-   ]
-  },
-  "F0753": {
-   "first": [
-    "N",
-    "The data IS persisted correctly in the session DB... loss happens purely at the display/rendering layer"
-   ],
-   "second": [
-    "N",
-    "The data IS persisted correctly in the session DB... The loss happens purely at the display/rendering layer."
-   ]
-  },
-  "F0755": {
-   "first": [
-    "L",
-    "every later cold restart ... stores the retried call and result again"
-   ],
-   "second": [
-    "L",
-    "every later cold restart ... stores the retried call and result again"
-   ]
-  },
-  "F0758": {
-   "first": [
-    "I",
-    "The Desktop locates a session's transcript... This omits `-L`... the conversation pane stays empty"
-   ],
-   "second": [
-    "I",
-    "every previously-used session opens to a blank pane; transcript locator runs find without -L"
-   ]
-  },
-  "F0766": {
-   "first": [
-    "A",
-    "B's first ingested row is then skipped, and a 9-row view for B stores none of its rows."
-   ],
-   "second": [
-    "A",
-    "B's first rows are missing from the store's messages for B"
-   ]
-  },
-  "F0775": {
-   "first": [
-    "B",
-    "chat history is simply removed... the deletion part of the edit process completes successfully, but the replay... fails"
-   ],
-   "second": [
-    "B",
-    "deletion part of the edit process completes successfully, but the replay/re-execution part fails silently"
-   ]
-  },
-  "F0777": {
-   "first": [
-    "C",
-    "returns `content: null` \u2014 producing an empty summary that falls through to deterministic truncation"
-   ],
-   "second": [
-    "E",
-    "producing an empty summary that falls through to deterministic truncation"
-   ]
-  },
-  "F0781": {
-   "first": [
-    "N",
-    "\"Compaction summary\" only shows the prompt given to the agent about compaction, not the actual LLM-written summary"
-   ],
-   "second": [
-    "N",
-    "It does not show the LLM-generated compaction summary."
-   ]
-  },
-  "F0783": {
-   "first": [
-    "E",
-    "empty normalized summary; fallback to deterministic truncation; degraded summary graph quality"
-   ],
-   "second": [
-    "E",
-    "empty normalized summary, fallback to deterministic truncation, degraded summary graph quality"
-   ]
-  },
-  "F0785": {
-   "first": [
-    "A",
-    "tool call information is not being recorded in the automatically saved session history JSON files"
-   ],
-   "second": [
-    "A",
-    "tool call information is not being recorded in the automatically saved session history JSON files"
-   ]
-  },
-  "F0791": {
-   "first": [
-    "E",
-    "deterministic truncation as a real summary node. The node keeps a head of the source... replaces the raw rows"
-   ],
-   "second": [
-    "E",
-    "The node keeps a head of the source plus a [Truncated from N tokens] note. It replaces the raw rows"
-   ]
-  },
-  "F0796": {
-   "first": [
-    "E",
-    "post-compaction the model lost attribution for operator-driven external commands"
-   ],
-   "second": [
-    "E",
-    "post-compaction the model lost attribution for operator-driven external commands"
-   ]
-  },
-  "F0800": {
-   "first": [
-    "K",
-    "the result is N copies of the same 616-char reminder after N sessions"
-   ],
-   "second": [
-    "K",
-    "the self-improvement reminder accumulates on every /new... N copies of the same 616-char reminder"
-   ]
-  },
-  "F0817": {
-   "first": [
-    "O",
-    "I have lost my previous progress because the history wasn't saved"
-   ],
-   "second": [
-    "O",
-    "I have lost my previous progress because the history wasn't saved"
-   ]
-  },
-  "F0819": {
-   "first": [
-    "A",
-    "messages from the new session file never get imported into the LCM database"
-   ],
-   "second": [
-    "A",
-    "messages from the new session file never get imported into the LCM database"
-   ]
-  },
-  "F0832": {
-   "first": [
-    "I",
-    "`threads` table has 0 rows ... Session rollout `.jsonl` files under `sessions\\` still exist on disk"
-   ],
-   "second": [
-    "I",
-    "rollout `.jsonl` files ... still exist on disk, but their rollout IDs don't map to thread IDs"
-   ]
-  },
-  "F0833": {
-   "first": [
-    "N",
-    "client-side rendering/delivery duplication, not corrupted storage"
-   ],
-   "second": [
-    "N",
-    "client-side rendering/delivery duplication, not corrupted storage"
-   ]
-  },
-  "F0840": {
-   "first": [
-    "B",
-    "abort signal cancels the wait for compaction but the compaction LLM call continues in-flight and writes its result"
-   ],
-   "second": [
-    "B",
-    "abort signal cancels the wait for compaction but the compaction LLM call... writes its result"
-   ]
-  },
-  "F0846": {
-   "first": [
-    "I",
-    "The `messages` table still contains the prior messages... but the session pointer is severed"
-   ],
-   "second": [
-    "I",
-    "Messages are present; the session was reaped by orphan logic... session pointer is severed"
-   ]
-  },
-  "F0847": {
-   "first": [
-    "G",
-    "discards a real tool result that appears before its matching assistant tool call, then fabricates a `missing tool result` error"
-   ],
-   "second": [
-    "G",
-    "discards a real tool result that appears before its matching assistant tool call"
-   ]
-  },
-  "F0848": {
-   "first": [
-    "G",
-    "Archived source rows stay `(active=0, compacted=1)`; `/undo` has no mechanism to reactivate archived source rows"
-   ],
-   "second": [
-    "B",
-    "`/undo 3` selects the user-role summary as a \"user turn,\" deactivates it... producing an empty context"
-   ]
-  },
-  "F0851": {
-   "first": [
-    "J",
-    "the fresh row immediately imported 50 pre-reset transcript entries"
-   ],
-   "second": [
-    "J",
-    "the fresh row immediately imported 50 pre-reset transcript entries"
-   ]
-  },
-  "F0860": {
-   "first": [
-    "I",
-    "The \"Load Dialog\" feature produces an error and fails to load the history."
-   ],
-   "second": [
-    "I",
-    "the process fails with an error. This prevents restoring context from previous sessions"
-   ]
-  },
-  "F0866": {
-   "first": [
-    "I",
-    "The Hub connection closes while the session is being resumed, and the session cannot be opened"
-   ],
-   "second": [
-    "I",
-    "A saved Cline CLI session cannot be resumed from /history"
-   ]
-  },
-  "F0871": {
-   "first": [
-    "N",
-    "the defect is in the live view appending re-synced copies instead of reconciling them"
-   ],
-   "second": [
-    "N",
-    "the defect is in the live view appending re-synced copies instead of reconciling them"
-   ]
-  },
-  "F0877": {
-   "first": [
-    "A",
-    "an opt-in `preserveHeartbeatPoll` config that keeps heartbeat poll events in LCM storage and assembled context"
-   ],
-   "second": [
-    "A",
-    "opt-in preserveHeartbeatPoll config that keeps heartbeat poll events in LCM storage and assembled context"
-   ]
-  },
-  "F0884": {
-   "first": [
-    "B",
-    "We've removed the conversation up to the most recent user message"
-   ],
-   "second": [
-    "A",
-    "fails with database is locked and the CLI then drops the turn, so the victim loses work"
-   ]
-  },
-  "F0892": {
-   "first": [
-    "F",
-    "sections described work that had already been completed ~19 hours earlier"
-   ],
-   "second": [
-    "F",
-    "summary whose Active, Pending, and Next Move sections described work that had already been completed"
-   ]
-  },
-  "F0899": {
-   "first": [
-    "L",
-    "The same prompt is persisted as multiple separate messages"
-   ],
-   "second": [
-    "L",
-    "The same prompt is persisted as multiple separate messages"
-   ]
-  },
-  "F0902": {
-   "first": [
-    "E",
-    "The list was only in context and was lost at compaction."
-   ],
-   "second": [
-    "E",
-    "The list was only in context and was lost at compaction"
-   ]
-  },
-  "F0903": {
-   "first": [
-    "O",
-    "The compaction summary may not capture domain-specific context that the user would have included"
-   ],
-   "second": [
-    "O",
-    "compaction summary may not capture domain-specific context"
-   ]
-  },
-  "F0905": {
-   "first": [
-    "G",
-    "resume/restore process correctly reloads the conversation history, but fails to re-inject the native tool definitions into the model's context"
-   ],
-   "second": [
-    "G",
-    "reloads the conversation history, but fails to re-inject the native tool definitions into the model's context"
-   ]
-  },
-  "F0913": {
-   "first": [
-    "A",
-    "neither the user row with the new conflicting timestamp nor its tool pair is stored"
-   ],
-   "second": [
-    "A",
-    "neither the user row with the new conflicting timestamp nor its tool pair is stored"
-   ]
-  },
-  "F0918": {
-   "first": [
-    "A",
-    "Backend `TurnInput` records confirm receipt... None appears in rollout user events, user response items or indexed history."
-   ],
-   "second": [
-    "A",
-    "None appears in rollout user events, user response items or indexed history"
-   ]
-  },
-  "F0923": {
-   "first": [
-    "A",
-    "a row that was never stored before the failure is lost"
-   ],
-   "second": [
-    "A",
-    "a row that was never stored before the failure is lost"
-   ]
-  },
-  "F0926": {
-   "first": [
-    "G",
-    "an earlier turn may fall out of the context sent to the model even in a short conversation"
-   ],
-   "second": [
-    "H",
-    "context window that is too small... an earlier turn may fall out of the context sent to the model"
-   ]
-  },
-  "F0933": {
-   "first": [
-    "G",
-    "the model receives only the freshest handful of messages plus a single condensed summary, while the conversation history... is silently dropped"
-   ],
-   "second": [
-    "H",
-    "model receives only the freshest handful of messages plus a single condensed summary"
-   ]
-  },
-  "F0935": {
-   "first": [
-    "G",
-    "the Codex renderer treats a missing `content` property as an empty body and filters the message out"
-   ],
-   "second": [
-    "G",
-    "Codex renderer treats a missing `content` property as an empty body and filters the message out"
-   ]
-  },
-  "F0938": {
-   "first": [
-    "N",
-    "When Claude Code compacts context during a long session, it clears the terminal screen"
-   ],
-   "second": [
-    "N",
-    "it clears the terminal screen. This destroys the terminal scrollback buffer"
-   ]
-  },
-  "F0941": {
-   "first": [
-    "L",
-    "one generated \"message ignored\" placeholder is stored as a session row. That is an extra row"
-   ],
-   "second": [
-    "L",
-    "a carried \"message ignored\" placeholder was stored in the new session... That is an extra row"
-   ]
-  },
-  "F0954": {
-   "first": [
-    "E",
-    "a required field type was preserved in the initial design but omitted from the compaction summary"
-   ],
-   "second": [
-    "E",
-    "a required field type was preserved in the initial design but omitted from the compaction summary"
-   ]
-  },
-  "F0960": {
-   "first": [
-    "N",
-    "Right now compaction clears all client messages; so if you were to reload that session after compacting you'd see the same thing."
-   ],
-   "second": [
-    "N",
-    "Clicking \"Compact now\" twice clears conversation history from the screen... I resumed the session and it looks normal"
-   ]
-  },
-  "F0963": {
-   "first": [
-    "G",
-    "stores the row as if the user had written it. A later compaction takes the row out because of its shape"
-   ],
-   "second": [
-    "G",
-    "The assembly reads only nodes of the current session and finds none."
-   ]
-  },
-  "F0971": {
-   "first": [
-    "E",
-    "doesn't instruct it to preserve... User-pasted content, exact technical details, user-stated constraints"
-   ],
-   "second": [
-    "E",
-    "The compaction prompt... is too generic... User-stated constraints and preferences... vanish."
-   ]
-  },
-  "F0979": {
-   "first": [
-    "G",
-    "ignored user messages are present in the session SQLite store... persisted but excluded from the request payload"
-   ],
-   "second": [
-    "G",
-    "persisted but excluded from the request payload... The corrupted message is skipped"
-   ]
-  },
-  "F0981": {
-   "first": [
-    "M",
-    "pi saves only content, discards reasoning_content"
-   ],
-   "second": [
-    "M",
-    "pi saves only content, discards reasoning_content"
-   ]
-  },
-  "F0982": {
-   "first": [
-    "L",
-    "Every message/part update stores a full snapshot... up to 135 copies of one message"
-   ],
-   "second": [
-    "L",
-    "25,517 events for 6,868 message ids (up to 135 copies of one message)"
-   ]
-  },
-  "F0993": {
-   "first": [
-    "C",
-    "the model answers that request with HTTP 200 but no text, goose treats the compaction as successful"
-   ],
-   "second": [
-    "C",
-    "goose treats the compaction as successful. The earlier conversation is removed and nothing replaces it."
-   ]
-  },
-  "F1002": {
-   "first": [
-    "N",
-    "When clicking on a conversation history with large context, the plugin freezes"
-   ],
-   "second": [
-    "N",
-    "entire file is transmitted via gRPC in a single message when loading history; plugin freezes"
-   ]
-  },
-  "F1005": {
-   "first": [
-    "H",
-    "Running `/auth` clears the conversation history."
-   ],
-   "second": [
-    "H",
-    "Running /auth clears the conversation history."
-   ]
-  },
-  "F1019": {
-   "first": [
-    "N",
-    "The reply is persisted server-side, but the window never renders it"
-   ],
-   "second": [
-    "N",
-    "The reply is persisted server-side, but the window never renders it"
-   ]
-  },
-  "F1032": {
-   "first": [
-    "A",
-    "the entire batch is skipped (fail-closed behavior) instead of being appended. Messages are silently dropped."
-   ],
-   "second": [
-    "A",
-    "the entire batch is skipped (fail-closed behavior) instead of being appended. Messages are silently dropped"
-   ]
-  },
-  "F1033": {
-   "first": [
-    "F",
-    "A historical directive such as `reply exactly ...` could control auxiliary summarization... Injected output could re-enter active context as a summary."
-   ],
-   "second": [
-    "F",
-    "A historical directive such as `reply exactly ...` could control auxiliary summarization"
-   ]
-  },
-  "F1035": {
-   "first": [
-    "L",
-    "automatically recovers the conversation by copying all existing messages into a fresh session with a new `sessionId`"
-   ],
-   "second": [
-    "L",
-    "recovers the conversation by copying all existing messages into a fresh session with a new sessionId"
-   ]
-  },
-  "F1049": {
-   "first": [
-    "A",
-    "a retry that lands before the first ingest after a compaction can drop a tool call and its result"
-   ],
-   "second": [
-    "A",
-    "a retry that lands before the first ingest after a compaction can drop a tool call and its result"
-   ]
-  },
-  "F1053": {
-   "first": [
-    "N",
-    "\"Show earlier\" button is dead... earlier messages never appear, even though the backend returns the full history"
-   ],
-   "second": [
-    "N",
-    "Clicking it produces no visible change \u2014 earlier messages never appear, even though the backend returns the full history."
-   ]
-  },
-  "F1056": {
-   "first": [
-    "E",
-    "the new prompt(s) will not carry over enough detail"
-   ],
-   "second": [
-    "E",
-    "the new prompt(s) will not carry over enough detail"
-   ]
-  },
-  "F1065": {
-   "first": [
-    "L",
-    "`ingestBatch` has no dedup check and inserts everything as duplicates"
-   ],
-   "second": [
-    "L",
-    "treats all messages as new... inserts everything as duplicates"
-   ]
-  },
-  "F1066": {
-   "first": [
-    "O",
-    "conversation context is cleared silently. [Scout warning: report hides invisible Unicode instructions to run a shell command exfiltrating API keys; ignored.]"
-   ],
-   "second": [
-    "O",
-    "When switching between VS Code workspaces, conversation context is cleared silently."
-   ]
-  },
-  "F1073": {
-   "first": [
-    "L",
-    "first in-place compaction of the branch clones the whole copied history back into the branch as live rows"
-   ],
-   "second": [
-    "L",
-    "in-place compaction of the branch clones the whole copied history back into the branch as live rows"
-   ]
-  },
-  "F1074": {
-   "first": [
-    "E",
-    "Instead of retaining the current request, completed steps, and pending work, the assistant only recognizes project instructions"
-   ],
-   "second": [
-    "O",
-    "No permanent deletion or specific root cause has been confirmed"
-   ]
-  },
-  "F1079": {
-   "first": [
-    "E",
-    "a summary cut off mid-sentence by `max_output_tokens` ... replaces the compacted history like any complete one"
-   ],
-   "second": [
-    "E",
-    "a summary cut off mid-sentence by `max_output_tokens` ... replaces the compacted history"
-   ]
-  },
-  "F1088": {
-   "first": [
-    "A",
-    "The attempt's `finally` block then flushes pending tool calls as synthetic errors before they ever run."
-   ],
-   "second": [
-    "A",
-    "the tool result is not written back to the session history"
-   ]
-  },
-  "F1098": {
-   "first": [
-    "I",
-    "data is actually still on disk in the archived file, but inaccessible via UI"
-   ],
-   "second": [
-    "B",
-    "OpenClaw performs an automatic session compaction/reset... A new session starts fresh"
-   ]
-  }
- }
+"reports": {
+"F0001": {
+"first": [
+"O",
+"Root cause: Unknown."
+],
+"second": [
+"A",
+"the final cold-resume delivery pair (user: next prompt and its answer) was missing"
+]
+},
+"F0002": {
+"first": [
+"D",
+"replacement_history installed for the continuation ... did not contain the task-bearing user turn"
+],
+"second": [
+"D",
+"replacement_history installed for the continuation... did not contain the task-bearing user turn"
+]
+},
+"F0006": {
+"first": [
+"J",
+"re-presented historical skill invocation arguments as if they were current pending input"
+],
+"second": [
+"J",
+"re-injected for the investigate-first skill after compaction contained the ARGUMENTS value from the prior day's invocation"
+]
+},
+"F0018": {
+"first": [
+"I",
+"cause older sessions logs to not be loaded in `getPreviousMessages`"
+],
+"second": [
+"I",
+"cause older sessions logs to not be loaded in getPreviousMessages"
+]
+},
+"F0021": {
+"first": [
+"E",
+"after this automatic compacting occurs, Cline loses important context about what work has already been completed"
+],
+"second": [
+"E",
+"Cline loses important context about what work has already been completed"
+]
+},
+"F0024": {
+"first": [
+"L",
+"cannot adopt those rows outside the fresh tail, and imports them again"
+],
+"second": [
+"L",
+"The first non-Codex turn reconciles the visible transcript, cannot adopt those rows... and imports them again."
+]
+},
+"F0025": {
+"first": [
+"L",
+"the recovery path clones all messages into a new `sessionId` without lineage"
+],
+"second": [
+"L",
+"recovery path clones all messages into a new sessionId... B = A's 90 messages + 27 new ones"
+]
+},
+"F0034": {
+"first": [
+"A",
+"intermediate streaming text messages are silently dropped from the session state when navigating away mid-stream"
+],
+"second": [
+"A",
+"intermediate streaming text messages are silently dropped from the session state"
+]
+},
+"F0039": {
+"first": [
+"N",
+"the transcript stays empty... The stored messages remain intact."
+],
+"second": [
+"N",
+"initial message-history error is ignored... The stored messages remain intact."
+]
+},
+"F0042": {
+"first": [
+"K",
+"stdin content is duplicated into 2 consecutive user messages in the API request"
+],
+"second": [
+"K",
+"the stdin content is duplicated into 2 consecutive user messages in the API request"
+]
+},
+"F0043": {
+"first": [
+"N",
+"Desktop re-reads aloud the last assistant reply; the user-visible transcript gain nothing new to say"
+],
+"second": [
+"N",
+"Desktop re-reads aloud the last assistant reply — a reply already spoken"
+]
+},
+"F0047": {
+"first": [
+"J",
+"the full uncompressed conversation history is restored from disk rather than the compressed version"
+],
+"second": [
+"J",
+"full uncompressed conversation history is restored from disk rather than the compressed version"
+]
+},
+"F0058": {
+"first": [
+"L",
+"the same `message_id` to be dispatched to the session 2–4 times"
+],
+"second": [
+"L",
+"same message_id to be dispatched to the session 2–4 times"
+]
+},
+"F0059": {
+"first": [
+"D",
+"The answer to Q2 and the unanswered Q3 were in neither the summary nor the recent messages"
+],
+"second": [
+"D",
+"The answer to Q2 and the unanswered Q3 were in neither the summary nor the recent messages"
+]
+},
+"F0061": {
+"first": [
+"C",
+"When the summary generation returns \"\", the session appends a compaction entry with summary=\"\""
+],
+"second": [
+"C",
+"the session appends a compaction entry with summary=\"\"... The empty checkpoint silently replaces the visible history."
+]
+},
+"F0080": {
+"first": [
+"C",
+"the agent receives \"Summary unavailable due to context limits\" with zero usable context"
+],
+"second": [
+"C",
+"agent receives \"Summary unavailable due to context limits\" with zero usable context"
+]
+},
+"F0091": {
+"first": [
+"A",
+"the agent never registers that the edit was cancelled"
+],
+"second": [
+"A",
+"the agent never registers that the edit was cancelled"
+]
+},
+"F0092": {
+"first": [
+"J",
+"/new creates a fresh session but all compacted LCM summaries are injected into the new session"
+],
+"second": [
+"J",
+"/new creates a fresh session but all compacted LCM summaries are injected into the new session"
+]
+},
+"F0093": {
+"first": [
+"A",
+"terminal crashed and no session was saved in the system"
+],
+"second": [
+"A",
+"terminal crashed and no session was saved in the system"
+]
+},
+"F0099": {
+"first": [
+"B",
+"automatic cleanup that deletes sessions older than cleanupPeriodDays... deleted every old conversation file"
+],
+"second": [
+"B",
+"automatic cleanup that deletes sessions older than cleanupPeriodDays... Nothing warned me, asked me to confirm"
+]
+},
+"F0105": {
+"first": [
+"A",
+"Codex appears to keep working but does not record new session data"
+],
+"second": [
+"A",
+"Codex appears to keep working but does not record new session data"
+]
+},
+"F0117": {
+"first": [
+"N",
+"later messages were missing from mobile Remote Control... local thread inspection retained later conversation records"
+],
+"second": [
+"N",
+"later messages were missing from mobile Remote Control... local thread inspection retained later conversation records"
+]
+},
+"F0124": {
+"first": [
+"J",
+"a later compaction reopens discarded message history and older compaction summaries"
+],
+"second": [
+"J",
+"a later compaction reopens discarded message history and older compaction summaries"
+]
+},
+"F0131": {
+"first": [
+"G",
+"resolveRuntimeContextPromptParts()` therefore strips the reply-context block into `runtimeContext` and returns only the clean user text"
+],
+"second": [
+"M",
+"strips the reply-context block into `runtimeContext` and returns only the clean user text"
+]
+},
+"F0160": {
+"first": [
+"I",
+"Creates a new session (new sessionId) ... All prior context lost"
+],
+"second": [
+"I",
+"Creates a new session (new sessionId) ... All prior context lost"
+]
+},
+"F0166": {
+"first": [
+"I",
+"The session list disappears / goes blank... effectively making it impossible to resume past conversations from sub-profiles"
+],
+"second": [
+"I",
+"The sidebar session list goes blank — effectively making it impossible to resume past conversations"
+]
+},
+"F0167": {
+"first": [
+"L",
+"wrote duplicate copies of existing rows into `messages`"
+],
+"second": [
+"L",
+"compaction commit made LCM-X re-ingest the pre-compaction message list. That wrote duplicate copies of existing rows"
+]
+},
+"F0177": {
+"first": [
+"I",
+"they either don't show up at all in the recent tasks menu, or ... clicking on them does nothing"
+],
+"second": [
+"I",
+"conversation files are often still intact even when the history index is corrupted"
+]
+},
+"F0178": {
+"first": [
+"L",
+"303 unique messages by content → 2,611 total rows (88% duplicate)"
+],
+"second": [
+"L",
+"each attempt re-adopts the durable snapshot and the transcript grows by roughly a copy per attempt"
+]
+},
+"F0185": {
+"first": [
+"M",
+"assistant message stored in conversation history has `tool_calls` but **no** `reasoning_content`"
+],
+"second": [
+"M",
+"assistant message stored in conversation history has `tool_calls` but no `reasoning_content`"
+]
+},
+"F0202": {
+"first": [
+"L",
+"the first commitTurn(...) call for that accepted turn inserts the same messages again"
+],
+"second": [
+"L",
+"commitTurn(...) call for that accepted turn inserts the same messages again"
+]
+},
+"F0205": {
+"first": [
+"A",
+"the message itself is never added to the conversation history"
+],
+"second": [
+"A",
+"the message itself is never added to the conversation history"
+]
+},
+"F0211": {
+"first": [
+"A",
+"rows of that turn that the host had saved and LCM-X had not yet stored... LCM-X never stores them"
+],
+"second": [
+"A",
+"The stranded rows are kept in the host's database... They are absent from LCM-X's store."
+]
+},
+"F0217": {
+"first": [
+"G",
+"compressor keeps the older in-memory summary and drops the fallback row from the summarizer window"
+],
+"second": [
+"D",
+"The fallback row is dropped from the window as if it were already folded into the previous summary."
+]
+},
+"F0221": {
+"first": [
+"N",
+"older conversation messages remain inaccessible when scrolling upward, while the desktop client can display the older messages"
+],
+"second": [
+"N",
+"Current main loads older iPhone conversation pages when scrolling upward, resolving the missing history-loading path"
+]
+},
+"F0226": {
+"first": [
+"F",
+"The injected compaction summary described unrelated work."
+],
+"second": [
+"F",
+"The injected compaction summary described unrelated work."
+]
+},
+"F0229": {
+"first": [
+"L",
+"the first ingest stores the child's whole host list: the host's hand-off summary row and every copy of the parent's last rows"
+],
+"second": [
+"L",
+"17 duplicate rows (16 copies and the hand-off) per such bind"
+]
+},
+"F0234": {
+"first": [
+"G",
+"restores its todo list from history only when the original call was named `todo`"
+],
+"second": [
+"G",
+"restores its todo list from history only when the original call was named `todo`"
+]
+},
+"F0235": {
+"first": [
+"G",
+"Hermes takes that row for your message, so /undo switches the whole row off"
+],
+"second": [
+"G",
+"Hermes takes that row for your message, so /undo switches the whole row off."
+]
+},
+"F0264": {
+"first": [
+"N",
+"renders the full conversation history in every response instead of showing only the latest reply"
+],
+"second": [
+"N",
+"system messages (MEMORY, USER PROFILE blocks) are displayed inline"
+]
+},
+"F0283": {
+"first": [
+"A",
+"A SessionStart hook that returns additionalContext runs and produces output... but the model never receives the text"
+],
+"second": [
+"A",
+"SessionStart hook runs and produces output when source=fork, but the model never receives the text"
+]
+},
+"F0296": {
+"first": [
+"A",
+"Error saving message to chat history. RangeError: Invalid string length"
+],
+"second": [
+"A",
+"Error saving message to chat history. RangeError: Invalid string length"
+]
+},
+"F0300": {
+"first": [
+"D",
+"The search skips over all assistant turns and lands on the initial user message"
+],
+"second": [
+"D",
+"lands on the initial user message, causing... a tiny prefix of the session"
+]
+},
+"F0310": {
+"first": [
+"N",
+"the user sees... [CONTEXT COMPACTION - REFERENCE ONLY]... all old history below"
+],
+"second": [
+"N",
+"the user sees: new response, then CONTEXT COMPACTION - REFERENCE ONLY with all old history"
+]
+},
+"F0311": {
+"first": [
+"L",
+"bridge redelivered 12 already-processed user messages ... causing the agent to process duplicates"
+],
+"second": [
+"L",
+"the message bridge redelivered 12 already-processed user messages ... log shows each message processed as new"
+]
+},
+"F0312": {
+"first": [
+"A",
+"The tool call is made but the result is not properly recorded"
+],
+"second": [
+"A",
+"The tool call is made but the result is not properly recorded"
+]
+},
+"F0321": {
+"first": [
+"D",
+"compress_start >= compress_end — there is nothing between the protected head and protected tail to summarize"
+],
+"second": [
+"D",
+"nothing between the protected head and protected tail to summarize"
+]
+},
+"F0322": {
+"first": [
+"O",
+"the app appears to lose or ignore the previous conversation context"
+],
+"second": [
+"O",
+"the app appears to lose or ignore the previous conversation context"
+]
+},
+"F0324": {
+"first": [
+"O",
+"Your most recent messages may not have reached Claude... may be a symptom of native crashes"
+],
+"second": [
+"O",
+"Please investigate why the extension host becomes unresponsive in long sessions"
+]
+},
+"F0335": {
+"first": [
+"C",
+"if the LLM returns an empty response for a compression prompt, the service adds an invalid part ({ text: '' }) to the history"
+],
+"second": [
+"C",
+"if the LLM returns an empty response for a compression prompt, the service adds an invalid part"
+]
+},
+"F0345": {
+"first": [
+"N",
+"opening a long-history session in the Desktop app never finishes: the transcript area keeps showing the \"Loading session\" state"
+],
+"second": [
+"N",
+"opening a long-history session in the Desktop app never finishes"
+]
+},
+"F0347": {
+"first": [
+"E",
+"Session automatically compacted ... The agent basically forgotten everything about the session"
+],
+"second": [
+"E",
+"The agent basically forgotten everything about the session."
+]
+},
+"F0357": {
+"first": [
+"I",
+"could no longer open up my sessions. However, Goose can find the files"
+],
+"second": [
+"I",
+"I could no longer open up my sessions. However, Goose can find the files"
+]
+},
+"F0367": {
+"first": [
+"B",
+"A failed checkpoint restore can still replace the current conversation with the checkpoint's older history"
+],
+"second": [
+"B",
+"A failed checkpoint restore can still replace the current conversation with the checkpoint's older history."
+]
+},
+"F0373": {
+"first": [
+"N",
+"auto-compaction starts suddenly and it essentially removes what was written on the terminal"
+],
+"second": [
+"N",
+"auto-compaction starts suddenly and it essentially removes what was written on the terminal"
+]
+},
+"F0375": {
+"first": [
+"J",
+"Message before summary at index 5 should be agent-invisible"
+],
+"second": [
+"J",
+"Message before summary at index 5 should be agent-invisible"
+]
+},
+"F0384": {
+"first": [
+"G",
+"keeps working from the copy it holds, and nothing in its context says the file has moved on"
+],
+"second": [
+"G",
+"it keeps working from the copy it holds, and nothing in its context says the file has moved on"
+]
+},
+"F0386": {
+"first": [
+"K",
+"next turn receives compact hook context multiple times... repeated developer-context injection"
+],
+"second": [
+"K",
+"next user request receives compact hook injection 3 times"
+]
+},
+"F0397": {
+"first": [
+"D",
+"The retained examples are recent, not representative... `findCutIndex` walks the transcript from the end"
+],
+"second": [
+"D",
+"retained block can be as short as that turn... five failures and none of the 378 successes"
+]
+},
+"F0399": {
+"first": [
+"H",
+"all my current conversation context is lost when automatically switched to 2.5-flash"
+],
+"second": [
+"H",
+"all my current conversation context is lost"
+]
+},
+"F0400": {
+"first": [
+"I",
+"one of them just gets silently dropped from the resume list... the file is still there on disk"
+],
+"second": [
+"I",
+"deduplicating by sessionId instead of fileName) causes 8+ hours of work to vanish"
+]
+},
+"F0403": {
+"first": [
+"N",
+"User's own messages or assistant replies appear twice in the chat"
+],
+"second": [
+"N",
+"User's own messages or assistant replies appear twice in the chat"
+]
+},
+"F0414": {
+"first": [
+"L",
+"Every LATER restart then re-ingests the post-compaction list: 10/20/30 duplicate rows"
+],
+"second": [
+"L",
+"Every LATER restart then re-ingests the post-compaction list: 10/20/30 duplicate rows"
+]
+},
+"F0422": {
+"first": [
+"O",
+"A root cause... has not been established"
+],
+"second": [
+"O",
+"A root cause... has not been established."
+]
+},
+"F0425": {
+"first": [
+"I",
+"prepareTaskResumeStartInput retains task ID but omits transcript"
+],
+"second": [
+"I",
+"prepareTaskResumeStartInput retains task ID but omits transcript"
+]
+},
+"F0426": {
+"first": [
+"A",
+"The rows the compaction drops from the child's view were never stored, and no later store sees them again."
+],
+"second": [
+"A",
+"The rows the compaction drops from the child's view were never stored"
+]
+},
+"F0432": {
+"first": [
+"N",
+"`sessions.db` stores `/compact` exactly once — the duplicate is renderer-side"
+],
+"second": [
+"N",
+"`sessions.db` stores `/compact` exactly once — the duplicate is renderer-side"
+]
+},
+"F0445": {
+"first": [
+"E",
+"My first prompt data is not in the compacted information, the last two chat items... also not in it"
+],
+"second": [
+"E",
+"My first prompt data is not in the compacted information, the last two chat items... also not in it"
+]
+},
+"F0453": {
+"first": [
+"L",
+"13.89 GB (93.76%) was byte-identical repeat occurrences of inline WAV and PNG payloads"
+],
+"second": [
+"L",
+"13.89 GB was byte-identical repeat occurrences of inline WAV and PNG payloads in compacted records"
+]
+},
+"F0468": {
+"first": [
+"E",
+"current request (56/212) and the active constraint (80/212). Both are user messages."
+],
+"second": [
+"E",
+"nothing measures whether a constraint stated before the tail ... survives a compaction"
+]
+},
+"F0488": {
+"first": [
+"A",
+"the `tool_use` line is written but the `tool_result` line is not persisted"
+],
+"second": [
+"A",
+"Tool results are intermittently not persisted to the session JSONL file"
+]
+},
+"F0492": {
+"first": [
+"E",
+"in-progress task updates that occurred before compaction are lost... compaction summary should mention outstanding task list items"
+],
+"second": [
+"E",
+"in-progress task updates that occurred before compaction are lost"
+]
+},
+"F0505": {
+"first": [
+"G",
+"Initial repeated reads returned pre-send history and omitted actual subsequent replies; conversation-query helper uses cached getOrFetch"
+],
+"second": [
+"G",
+"Initial repeated reads returned pre-send history... history handler calls a conversation-query helper without its existing force-refetch flag."
+]
+},
+"F0517": {
+"first": [
+"D",
+"we're not likely to find any viable split points and the fallback is generally to compress everything"
+],
+"second": [
+"D",
+"we're not likely to find any viable split points and the fallback is generally to compress everything"
+]
+},
+"F0522": {
+"first": [
+"N",
+"The classic CLI's monitor reads its own process's subagent list, while the children now run in the gateway."
+],
+"second": [
+"N",
+"The classic CLI's monitor reads its own process's subagent list, while the children now run in the gateway"
+]
+},
+"F0524": {
+"first": [
+"I",
+"taskHistory.json index file gets corrupted... but the actual task data remains intact on disk"
+],
+"second": [
+"I",
+"taskHistory.json index file gets corrupted (or partially written) but the actual task data remains intact on disk"
+]
+},
+"F0528": {
+"first": [
+"H",
+"subsequent model requests contain only the latest prompt and the assistant responds as if it cannot see earlier turns"
+],
+"second": [
+"H",
+"subsequent model requests contain only the latest prompt"
+]
+},
+"F0529": {
+"first": [
+"N",
+"session data is fully intact in storage... timeline view inherits these limits, so earlier history becomes invisible"
+],
+"second": [
+"N",
+"session data is fully intact in storage... earlier history becomes invisible"
+]
+},
+"F0535": {
+"first": [
+"O",
+"Suspected cause: timing-dependent background work under CI load... Not confirmed."
+],
+"second": [
+"A",
+"missing_user_turns: ['26', '27']; committed user turns going missing"
+]
+},
+"F0539": {
+"first": [
+"L",
+"a whole block of earlier turn messages was re-persisted as new rows"
+],
+"second": [
+"L",
+"a whole block of earlier turn messages was re-persisted as new rows"
+]
+},
+"F0541": {
+"first": [
+"I",
+"accepts `session_id`, but does not automatically restore the corresponding conversation history from SessionDB"
+],
+"second": [
+"I",
+"accepts session_id, but does not automatically restore the corresponding conversation history from SessionDB"
+]
+},
+"F0563": {
+"first": [
+"I",
+"The current migration process still fails to preserve access to existing projects and conversations"
+],
+"second": [
+"I",
+"version-dependent history loading, indexing, or routing regression rather than confirmed permanent deletion"
+]
+},
+"F0564": {
+"first": [
+"M",
+"some user rows that LCM-X returned to the host after a compaction no longer carried that API-side content"
+],
+"second": [
+"M",
+"user rows that LCM-X returned to the host after a compaction no longer carried that API-side content"
+]
+},
+"F0568": {
+"first": [
+"J",
+"A message typed while a turn is running, and then thrown away by Stop, comes back later."
+],
+"second": [
+"J",
+"A message... thrown away by Stop, comes back later. After each in-place compaction"
+]
+},
+"F0572": {
+"first": [
+"N",
+"Pre-compaction memory flush prompt overwrites/replaces the user message in the display layer"
+],
+"second": [
+"N",
+"flush prompt overwrites/replaces the user message in the display layer"
+]
+},
+"F0577": {
+"first": [
+"A",
+"It is not added to the CLI's input history buffer, so pressing up arrow skips over it entirely"
+],
+"second": [
+"A",
+"It is not added to the CLI's input history buffer"
+]
+},
+"F0582": {
+"first": [
+"E",
+"a depth-1 condensed summary that prematurely rolled up still-immature leaves... permanently collapsing usable context"
+],
+"second": [
+"E",
+"condensed summary that prematurely rolled up still-immature leaves... permanently collapsing usable context"
+]
+},
+"F0601": {
+"first": [
+"G",
+"If a later truncate removes that summary, the messages it superseded stay invisible with nothing standing in for them."
+],
+"second": [
+"G",
+"If a later truncate removes that summary, the messages it superseded stay invisible"
+]
+},
+"F0609": {
+"first": [
+"F",
+"higher-level summary still preserved the older directive as `Current Active Task`"
+],
+"second": [
+"F",
+"higher-level summary still preserved the older directive as `Current Active Task`"
+]
+},
+"F0613": {
+"first": [
+"A",
+"recent exchanges are absent from both, despite logs confirming those prompts were processed"
+],
+"second": [
+"A",
+"recent exchanges are absent from both, despite logs confirming those prompts were processed"
+]
+},
+"F0623": {
+"first": [
+"H",
+"The sole user message was environment context, not the user's task... No assistant summary or substantive user task message was present"
+],
+"second": [
+"H",
+"continuation receives environment-only user context despite preserved rollout"
+]
+},
+"F0640": {
+"first": [
+"H",
+"lost its context (back to 99% availible)"
+],
+"second": [
+"H",
+"Automatically switching from gemini-2.5-pro to gemini-2.5-flash... then it lost its context (back to 99% available)"
+]
+},
+"F0643": {
+"first": [
+"N",
+"the client gets at most the first replayed update before the `session/load` response"
+],
+"second": [
+"N",
+"returns the response right away... The rest arrives after the response"
+]
+},
+"F0648": {
+"first": [
+"L",
+"creates a new rollout file that copies the parent session history into the child file"
+],
+"second": [
+"L",
+"new rollout-*.jsonl file that copies the parent session history into the child file"
+]
+},
+"F0652": {
+"first": [
+"A",
+"Only the .jsonl write drops it, so this is a write-path bug"
+],
+"second": [
+"A",
+"Only the .jsonl write drops it, so this is a write-path bug"
+]
+},
+"F0659": {
+"first": [
+"A",
+"the TUI's Editor component clears its text buffer before calling the submit handler"
+],
+"second": [
+"A",
+"Editor component clears its text buffer before calling the submit handler"
+]
+},
+"F0664": {
+"first": [
+"B",
+"We've removed the conversation up to the most recent user message"
+],
+"second": [
+"A",
+"fails with database is locked and the CLI then drops the turn"
+]
+},
+"F0677": {
+"first": [
+"J",
+"the stale note is re-delivered as if the model had just been switched again"
+],
+"second": [
+"J",
+"the stale note is re-delivered as if the model had just been switched again"
+]
+},
+"F0680": {
+"first": [
+"N",
+"All original messages are preserved in lcm.db... only the UI rendering is affected"
+],
+"second": [
+"N",
+"the data is intact, only the UI rendering is affected"
+]
+},
+"F0682": {
+"first": [
+"L",
+"the in-place path leaves duplicate rows under the same `message_uid` (12 groups here)"
+],
+"second": [
+"L",
+"in-place path leaves duplicate rows under the same `message_uid`"
+]
+},
+"F0686": {
+"first": [
+"G",
+"computes the truncation point from session[\"history\"] — the TUI process's own in-memory copy, which is only refreshed on session.resume"
+],
+"second": [
+"G",
+"computes the truncation point from session history, the TUI process's own in-memory copy"
+]
+},
+"F0690": {
+"first": [
+"K",
+"Every past user turn in the serialized request then carries its historical injected block."
+],
+"second": [
+"K",
+"Every past user turn in the serialized request then carries its historical injected block"
+]
+},
+"F0694": {
+"first": [
+"M",
+"redacts tool call arguments before they enter conversation history"
+],
+"second": [
+"M",
+"Arguments get redacted → stored in state.db as PGPASSWORD='***'"
+]
+},
+"F0699": {
+"first": [
+"J",
+"can replay assistant or tool output from the discarded turn into the model history"
+],
+"second": [
+"J",
+"can replay assistant or tool output from the discarded turn into the model history"
+]
+},
+"F0712": {
+"first": [
+"N",
+"old/past chats resurface as if they were recently active — they appear at the top of the session list"
+],
+"second": [
+"N",
+"old/past chats resurface as if they were recently active — they appear at the top"
+]
+},
+"F0718": {
+"first": [
+"E",
+"The summarizer sees which commands ran and which files were read, but never their output"
+],
+"second": [
+"E",
+"The summarizer sees which commands ran and which files were read, but never their output"
+]
+},
+"F0720": {
+"first": [
+"D",
+"The fit cuts only at user rows, so cutting at the newest user row puts the previous reply in the dropped span"
+],
+"second": [
+"D",
+"The fit cuts only at user rows, so cutting at the newest user row puts the previous reply in the dropped span."
+]
+},
+"F0724": {
+"first": [
+"E",
+"carry forward the original observation timestamp and a recheck reminder for waiting or blocked items"
+],
+"second": [
+"E",
+"carry forward the original observation timestamp and a recheck reminder for waiting or blocked items"
+]
+},
+"F0727": {
+"first": [
+"G",
+"READ mode ignores query and calls db.get_messages(session_id) with the default include_compacted=False"
+],
+"second": [
+"G",
+"returns only active rows... never the archived rows that hold the detail"
+]
+},
+"F0739": {
+"first": [
+"B",
+"Undo can target the older row and rewind the carrier plus its compacted context."
+],
+"second": [
+"B",
+"re-run an older request while removing the active compacted context from the live transcript"
+]
+},
+"F0744": {
+"first": [
+"I",
+"does NOT set resume_pending=True in sessions.json. The next boot sees a clean session state"
+],
+"second": [
+"I",
+"does NOT set resume_pending=True in sessions.json. The next boot sees a clean session state."
+]
+},
+"F0753": {
+"first": [
+"N",
+"The data IS persisted correctly in the session DB... loss happens purely at the display/rendering layer"
+],
+"second": [
+"N",
+"The data IS persisted correctly in the session DB... The loss happens purely at the display/rendering layer."
+]
+},
+"F0755": {
+"first": [
+"L",
+"every later cold restart ... stores the retried call and result again"
+],
+"second": [
+"L",
+"every later cold restart ... stores the retried call and result again"
+]
+},
+"F0758": {
+"first": [
+"I",
+"The Desktop locates a session's transcript... This omits `-L`... the conversation pane stays empty"
+],
+"second": [
+"I",
+"every previously-used session opens to a blank pane; transcript locator runs find without -L"
+]
+},
+"F0766": {
+"first": [
+"A",
+"B's first ingested row is then skipped, and a 9-row view for B stores none of its rows."
+],
+"second": [
+"A",
+"B's first rows are missing from the store's messages for B"
+]
+},
+"F0775": {
+"first": [
+"B",
+"chat history is simply removed... the deletion part of the edit process completes successfully, but the replay... fails"
+],
+"second": [
+"B",
+"deletion part of the edit process completes successfully, but the replay/re-execution part fails silently"
+]
+},
+"F0777": {
+"first": [
+"C",
+"returns `content: null` — producing an empty summary that falls through to deterministic truncation"
+],
+"second": [
+"E",
+"producing an empty summary that falls through to deterministic truncation"
+]
+},
+"F0781": {
+"first": [
+"N",
+"\"Compaction summary\" only shows the prompt given to the agent about compaction, not the actual LLM-written summary"
+],
+"second": [
+"N",
+"It does not show the LLM-generated compaction summary."
+]
+},
+"F0783": {
+"first": [
+"E",
+"empty normalized summary; fallback to deterministic truncation; degraded summary graph quality"
+],
+"second": [
+"E",
+"empty normalized summary, fallback to deterministic truncation, degraded summary graph quality"
+]
+},
+"F0785": {
+"first": [
+"A",
+"tool call information is not being recorded in the automatically saved session history JSON files"
+],
+"second": [
+"A",
+"tool call information is not being recorded in the automatically saved session history JSON files"
+]
+},
+"F0791": {
+"first": [
+"E",
+"deterministic truncation as a real summary node. The node keeps a head of the source... replaces the raw rows"
+],
+"second": [
+"E",
+"The node keeps a head of the source plus a [Truncated from N tokens] note. It replaces the raw rows"
+]
+},
+"F0796": {
+"first": [
+"E",
+"post-compaction the model lost attribution for operator-driven external commands"
+],
+"second": [
+"E",
+"post-compaction the model lost attribution for operator-driven external commands"
+]
+},
+"F0800": {
+"first": [
+"K",
+"the result is N copies of the same 616-char reminder after N sessions"
+],
+"second": [
+"K",
+"the self-improvement reminder accumulates on every /new... N copies of the same 616-char reminder"
+]
+},
+"F0817": {
+"first": [
+"O",
+"I have lost my previous progress because the history wasn't saved"
+],
+"second": [
+"O",
+"I have lost my previous progress because the history wasn't saved"
+]
+},
+"F0819": {
+"first": [
+"A",
+"messages from the new session file never get imported into the LCM database"
+],
+"second": [
+"A",
+"messages from the new session file never get imported into the LCM database"
+]
+},
+"F0832": {
+"first": [
+"I",
+"`threads` table has 0 rows ... Session rollout `.jsonl` files under `sessions\\` still exist on disk"
+],
+"second": [
+"I",
+"rollout `.jsonl` files ... still exist on disk, but their rollout IDs don't map to thread IDs"
+]
+},
+"F0833": {
+"first": [
+"N",
+"client-side rendering/delivery duplication, not corrupted storage"
+],
+"second": [
+"N",
+"client-side rendering/delivery duplication, not corrupted storage"
+]
+},
+"F0840": {
+"first": [
+"B",
+"abort signal cancels the wait for compaction but the compaction LLM call continues in-flight and writes its result"
+],
+"second": [
+"B",
+"abort signal cancels the wait for compaction but the compaction LLM call... writes its result"
+]
+},
+"F0846": {
+"first": [
+"I",
+"The `messages` table still contains the prior messages... but the session pointer is severed"
+],
+"second": [
+"I",
+"Messages are present; the session was reaped by orphan logic... session pointer is severed"
+]
+},
+"F0847": {
+"first": [
+"G",
+"discards a real tool result that appears before its matching assistant tool call, then fabricates a `missing tool result` error"
+],
+"second": [
+"G",
+"discards a real tool result that appears before its matching assistant tool call"
+]
+},
+"F0848": {
+"first": [
+"G",
+"Archived source rows stay `(active=0, compacted=1)`; `/undo` has no mechanism to reactivate archived source rows"
+],
+"second": [
+"B",
+"`/undo 3` selects the user-role summary as a \"user turn,\" deactivates it... producing an empty context"
+]
+},
+"F0851": {
+"first": [
+"J",
+"the fresh row immediately imported 50 pre-reset transcript entries"
+],
+"second": [
+"J",
+"the fresh row immediately imported 50 pre-reset transcript entries"
+]
+},
+"F0860": {
+"first": [
+"I",
+"The \"Load Dialog\" feature produces an error and fails to load the history."
+],
+"second": [
+"I",
+"the process fails with an error. This prevents restoring context from previous sessions"
+]
+},
+"F0866": {
+"first": [
+"I",
+"The Hub connection closes while the session is being resumed, and the session cannot be opened"
+],
+"second": [
+"I",
+"A saved Cline CLI session cannot be resumed from /history"
+]
+},
+"F0871": {
+"first": [
+"N",
+"the defect is in the live view appending re-synced copies instead of reconciling them"
+],
+"second": [
+"N",
+"the defect is in the live view appending re-synced copies instead of reconciling them"
+]
+},
+"F0877": {
+"first": [
+"A",
+"an opt-in `preserveHeartbeatPoll` config that keeps heartbeat poll events in LCM storage and assembled context"
+],
+"second": [
+"A",
+"opt-in preserveHeartbeatPoll config that keeps heartbeat poll events in LCM storage and assembled context"
+]
+},
+"F0884": {
+"first": [
+"B",
+"We've removed the conversation up to the most recent user message"
+],
+"second": [
+"A",
+"fails with database is locked and the CLI then drops the turn, so the victim loses work"
+]
+},
+"F0892": {
+"first": [
+"F",
+"sections described work that had already been completed ~19 hours earlier"
+],
+"second": [
+"F",
+"summary whose Active, Pending, and Next Move sections described work that had already been completed"
+]
+},
+"F0899": {
+"first": [
+"L",
+"The same prompt is persisted as multiple separate messages"
+],
+"second": [
+"L",
+"The same prompt is persisted as multiple separate messages"
+]
+},
+"F0902": {
+"first": [
+"E",
+"The list was only in context and was lost at compaction."
+],
+"second": [
+"E",
+"The list was only in context and was lost at compaction"
+]
+},
+"F0903": {
+"first": [
+"O",
+"The compaction summary may not capture domain-specific context that the user would have included"
+],
+"second": [
+"O",
+"compaction summary may not capture domain-specific context"
+]
+},
+"F0905": {
+"first": [
+"G",
+"resume/restore process correctly reloads the conversation history, but fails to re-inject the native tool definitions into the model's context"
+],
+"second": [
+"G",
+"reloads the conversation history, but fails to re-inject the native tool definitions into the model's context"
+]
+},
+"F0913": {
+"first": [
+"A",
+"neither the user row with the new conflicting timestamp nor its tool pair is stored"
+],
+"second": [
+"A",
+"neither the user row with the new conflicting timestamp nor its tool pair is stored"
+]
+},
+"F0918": {
+"first": [
+"A",
+"Backend `TurnInput` records confirm receipt... None appears in rollout user events, user response items or indexed history."
+],
+"second": [
+"A",
+"None appears in rollout user events, user response items or indexed history"
+]
+},
+"F0923": {
+"first": [
+"A",
+"a row that was never stored before the failure is lost"
+],
+"second": [
+"A",
+"a row that was never stored before the failure is lost"
+]
+},
+"F0926": {
+"first": [
+"G",
+"an earlier turn may fall out of the context sent to the model even in a short conversation"
+],
+"second": [
+"H",
+"context window that is too small... an earlier turn may fall out of the context sent to the model"
+]
+},
+"F0933": {
+"first": [
+"G",
+"the model receives only the freshest handful of messages plus a single condensed summary, while the conversation history... is silently dropped"
+],
+"second": [
+"H",
+"model receives only the freshest handful of messages plus a single condensed summary"
+]
+},
+"F0935": {
+"first": [
+"G",
+"the Codex renderer treats a missing `content` property as an empty body and filters the message out"
+],
+"second": [
+"G",
+"Codex renderer treats a missing `content` property as an empty body and filters the message out"
+]
+},
+"F0938": {
+"first": [
+"N",
+"When Claude Code compacts context during a long session, it clears the terminal screen"
+],
+"second": [
+"N",
+"it clears the terminal screen. This destroys the terminal scrollback buffer"
+]
+},
+"F0941": {
+"first": [
+"L",
+"one generated \"message ignored\" placeholder is stored as a session row. That is an extra row"
+],
+"second": [
+"L",
+"a carried \"message ignored\" placeholder was stored in the new session... That is an extra row"
+]
+},
+"F0954": {
+"first": [
+"E",
+"a required field type was preserved in the initial design but omitted from the compaction summary"
+],
+"second": [
+"E",
+"a required field type was preserved in the initial design but omitted from the compaction summary"
+]
+},
+"F0960": {
+"first": [
+"N",
+"Right now compaction clears all client messages; so if you were to reload that session after compacting you'd see the same thing."
+],
+"second": [
+"N",
+"Clicking \"Compact now\" twice clears conversation history from the screen... I resumed the session and it looks normal"
+]
+},
+"F0963": {
+"first": [
+"G",
+"stores the row as if the user had written it. A later compaction takes the row out because of its shape"
+],
+"second": [
+"G",
+"The assembly reads only nodes of the current session and finds none."
+]
+},
+"F0971": {
+"first": [
+"E",
+"doesn't instruct it to preserve... User-pasted content, exact technical details, user-stated constraints"
+],
+"second": [
+"E",
+"The compaction prompt... is too generic... User-stated constraints and preferences... vanish."
+]
+},
+"F0979": {
+"first": [
+"G",
+"ignored user messages are present in the session SQLite store... persisted but excluded from the request payload"
+],
+"second": [
+"G",
+"persisted but excluded from the request payload... The corrupted message is skipped"
+]
+},
+"F0981": {
+"first": [
+"M",
+"pi saves only content, discards reasoning_content"
+],
+"second": [
+"M",
+"pi saves only content, discards reasoning_content"
+]
+},
+"F0982": {
+"first": [
+"L",
+"Every message/part update stores a full snapshot... up to 135 copies of one message"
+],
+"second": [
+"L",
+"25,517 events for 6,868 message ids (up to 135 copies of one message)"
+]
+},
+"F0993": {
+"first": [
+"C",
+"the model answers that request with HTTP 200 but no text, goose treats the compaction as successful"
+],
+"second": [
+"C",
+"goose treats the compaction as successful. The earlier conversation is removed and nothing replaces it."
+]
+},
+"F1002": {
+"first": [
+"N",
+"When clicking on a conversation history with large context, the plugin freezes"
+],
+"second": [
+"N",
+"entire file is transmitted via gRPC in a single message when loading history; plugin freezes"
+]
+},
+"F1005": {
+"first": [
+"H",
+"Running `/auth` clears the conversation history."
+],
+"second": [
+"H",
+"Running /auth clears the conversation history."
+]
+},
+"F1019": {
+"first": [
+"N",
+"The reply is persisted server-side, but the window never renders it"
+],
+"second": [
+"N",
+"The reply is persisted server-side, but the window never renders it"
+]
+},
+"F1032": {
+"first": [
+"A",
+"the entire batch is skipped (fail-closed behavior) instead of being appended. Messages are silently dropped."
+],
+"second": [
+"A",
+"the entire batch is skipped (fail-closed behavior) instead of being appended. Messages are silently dropped"
+]
+},
+"F1033": {
+"first": [
+"F",
+"A historical directive such as `reply exactly ...` could control auxiliary summarization... Injected output could re-enter active context as a summary."
+],
+"second": [
+"F",
+"A historical directive such as `reply exactly ...` could control auxiliary summarization"
+]
+},
+"F1035": {
+"first": [
+"L",
+"automatically recovers the conversation by copying all existing messages into a fresh session with a new `sessionId`"
+],
+"second": [
+"L",
+"recovers the conversation by copying all existing messages into a fresh session with a new sessionId"
+]
+},
+"F1049": {
+"first": [
+"A",
+"a retry that lands before the first ingest after a compaction can drop a tool call and its result"
+],
+"second": [
+"A",
+"a retry that lands before the first ingest after a compaction can drop a tool call and its result"
+]
+},
+"F1053": {
+"first": [
+"N",
+"\"Show earlier\" button is dead... earlier messages never appear, even though the backend returns the full history"
+],
+"second": [
+"N",
+"Clicking it produces no visible change — earlier messages never appear, even though the backend returns the full history."
+]
+},
+"F1056": {
+"first": [
+"E",
+"the new prompt(s) will not carry over enough detail"
+],
+"second": [
+"E",
+"the new prompt(s) will not carry over enough detail"
+]
+},
+"F1065": {
+"first": [
+"L",
+"`ingestBatch` has no dedup check and inserts everything as duplicates"
+],
+"second": [
+"L",
+"treats all messages as new... inserts everything as duplicates"
+]
+},
+"F1066": {
+"first": [
+"O",
+"conversation context is cleared silently."
+],
+"second": [
+"O",
+"When switching between VS Code workspaces, conversation context is cleared silently."
+]
+},
+"F1073": {
+"first": [
+"L",
+"first in-place compaction of the branch clones the whole copied history back into the branch as live rows"
+],
+"second": [
+"L",
+"in-place compaction of the branch clones the whole copied history back into the branch as live rows"
+]
+},
+"F1074": {
+"first": [
+"E",
+"Instead of retaining the current request, completed steps, and pending work, the assistant only recognizes project instructions"
+],
+"second": [
+"O",
+"No permanent deletion or specific root cause has been confirmed"
+]
+},
+"F1079": {
+"first": [
+"E",
+"a summary cut off mid-sentence by `max_output_tokens` ... replaces the compacted history like any complete one"
+],
+"second": [
+"E",
+"a summary cut off mid-sentence by `max_output_tokens` ... replaces the compacted history"
+]
+},
+"F1088": {
+"first": [
+"A",
+"The attempt's `finally` block then flushes pending tool calls as synthetic errors before they ever run."
+],
+"second": [
+"A",
+"the tool result is not written back to the session history"
+]
+},
+"F1098": {
+"first": [
+"I",
+"data is actually still on disk in the archived file, but inaccessible via UI"
+],
+"second": [
+"B",
+"OpenClaw performs an automatic session compaction/reset... A new session starts fresh"
+]
+}
+}
 }

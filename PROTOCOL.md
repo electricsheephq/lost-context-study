@@ -178,3 +178,9 @@ Any change is dated here with its reason, and says whether labels had been seen.
    failure groups counts once in each. If the gap in any error no longer excludes zero in this reading, the abstract says so.
    Also corrected: the first cross-check by Gemini covered 150 reports and all were answered, but the agreement had been computed when 90
    answers were in; tab-agree now uses all 150 (notice kappa 0.72, not 0.75).
+20. 2026-12-25T09:07Z, clarification for readers of the data; no label and no number of the paper changes. (a) Codes used in the data that are described
+   only in words above. Trigger: auto_compaction, manual_compaction, resume_restart, undo_edit, branch_fork, crash_kill, concurrency (several
+   sessions or subagents at once), model_switch, large_output, upgrade, other, not_stated. Stall mechanism: attempt_failed, never_started,
+   hung, looped, freed_too_little, unclear. Who raised the error: harness, provider, other, unclear. Where it was found: met_in_use,
+   found_by_inspection_or_test, not_stated. (b) The tie-breaker could choose a value that neither labeller gave; it did so once (F0492).
+   (c) time_trend.py printed 0 for "closed with a merged fix linked" because it read the field in the wrong form; the paper never used it.
