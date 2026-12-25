@@ -94,3 +94,8 @@ to know a bug in order to catch it. Any of these is reported as the result.
    Over all 12, the counts are the same: 1 caught, 3 with more reports before the fix. (b) Bugs 16 and 24 share one test.
    (c) The runs were meant to have no network. Five bug runs (4 before and after, 19 after, 68 before and after) fetched a public list of models
    from a model provider's site. No model was called. The fault-free sessions had the network blocked.
+9. 2026-12-25T12:33Z, result of change 7. Seeds 1 to 32 with the frozen adapter: 4,559 checks, 28 spoke, as before. Seeds 101 to 164: 9,376
+   checks (8,800 writes, 311 compactions, 265 reads), 5 spoke, in five sessions. Each was replayed: a tool result whose call sits in the
+   message that carries the earlier summary is neither in the new prompt nor in the text given to the summarizer, while the call is
+   (NousResearch/hermes-agent issue 123625). No false alarm at level 2. Level 1 spoke twice more, in one session (seed 122), not looked into.
+   Host note: about 8% of turns report a high token count, so compactions follow each other sooner than in normal use.
