@@ -1,0 +1,4376 @@
+{
+"F0001": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0002": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0003": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0004": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0006": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0007": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0008": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0009": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0010": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0011": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0012": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0013": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0016": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0018": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0019": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0021": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0022": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0023": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0024": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0025": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0027": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0029": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0032": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0033": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0034": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0036": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0037": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0039": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0041": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0042": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0043": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0044": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0045": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0046": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0047": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0049": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0050": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0052": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0054": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0055": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0056": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0058": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0059": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0061": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0063": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0064": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0065": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0066": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0068": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0069": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0070": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0071": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0072": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0074": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0075": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0076": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0077": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0078": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0079": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "found_by_inspection_or_test"
+},
+"F0080": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0081": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0082": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0083": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0085": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0087": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0088": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0089": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0090": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0091": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0092": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0093": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0095": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0096": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0098": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0099": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0105": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "not_stated"
+},
+"F0106": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0107": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0108": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0110": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0112": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0114": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0116": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0117": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0118": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0121": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0122": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0124": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0126": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0127": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0128": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0129": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0131": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0132": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0133": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0134": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0135": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0136": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0138": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0139": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0140": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0142": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0143": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0144": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0145": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0146": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0152": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0154": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0159": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0160": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0161": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0162": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0164": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0166": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0167": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0168": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0171": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0173": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0174": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0176": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0177": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0178": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0181": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0183": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0185": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0186": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0187": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0188": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0193": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0194": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0196": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0197": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0198": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0199": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0200": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0201": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0202": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0203": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0204": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0205": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0208": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0210": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0211": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "found_by_inspection_or_test"
+},
+"F0213": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0214": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0215": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0217": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "found_by_inspection_or_test"
+},
+"F0219": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0221": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0222": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0223": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0225": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0226": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0228": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0229": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0230": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0231": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0232": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0233": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0234": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "found_by_inspection_or_test"
+},
+"F0235": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "found_by_inspection_or_test"
+},
+"F0236": {
+"failure": "none",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0237": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0239": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0240": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0242": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0244": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0245": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0246": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0248": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0252": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0254": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0256": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0259": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0261": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0262": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0264": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0265": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0266": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0268": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0269": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0270": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0271": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0272": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0273": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0274": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0275": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0276": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0277": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0279": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0283": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0284": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0285": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0287": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "found_by_inspection_or_test"
+},
+"F0290": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0291": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0292": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0293": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0295": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0296": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0298": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0300": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0303": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0305": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0307": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0308": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0309": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0310": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0311": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0312": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0317": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0318": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0319": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0321": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0322": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0323": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0324": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0325": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0326": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0329": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0330": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0331": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0333": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0334": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0335": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0336": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0337": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0339": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "found_by_inspection_or_test"
+},
+"F0340": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0341": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0342": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0343": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0344": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0345": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0347": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0349": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0350": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0351": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0352": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "found_by_inspection_or_test"
+},
+"F0353": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0354": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0355": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0356": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0357": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0358": {
+"failure": "none",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0362": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0363": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0364": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0366": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0367": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0368": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0369": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0371": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0372": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0373": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0375": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0376": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0377": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0378": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0379": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0381": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0383": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "not_stated"
+},
+"F0384": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0386": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0389": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0390": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0393": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0394": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0395": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0396": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0397": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0399": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0400": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0402": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0403": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0405": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0406": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0407": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0408": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0409": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0411": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0413": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0414": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0415": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0418": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0419": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0420": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0422": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0425": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0426": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "found_by_inspection_or_test"
+},
+"F0427": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0428": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0429": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0430": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0431": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0432": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0436": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0440": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0441": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0442": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0443": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0445": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0446": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0447": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0448": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0450": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0451": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0452": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0453": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0455": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0456": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0460": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0461": {
+"failure": "none",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0462": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0464": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0465": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0466": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0467": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0468": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0470": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0472": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0473": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0476": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0478": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0479": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0481": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0482": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0483": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0485": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0486": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0487": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0488": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0489": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0490": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0491": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0492": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0493": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0496": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0498": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0499": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0500": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0503": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0504": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0505": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "found_by_inspection_or_test"
+},
+"F0507": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0508": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0510": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0511": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0512": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0513": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0514": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0515": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0517": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0518": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0522": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0523": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0524": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0525": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0526": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0528": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0529": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0530": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0531": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0534": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0535": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "found_by_inspection_or_test"
+},
+"F0536": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0537": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0538": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0539": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0541": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "not_stated"
+},
+"F0544": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0545": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0546": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0547": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0548": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0549": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0551": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0554": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0555": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0558": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0559": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0561": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0563": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0564": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "found_by_inspection_or_test"
+},
+"F0567": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0568": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0571": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0572": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0573": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0575": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0577": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0578": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0579": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0582": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0584": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0587": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0588": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0589": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0590": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0591": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0593": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0596": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0597": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0600": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0601": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0602": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0603": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0608": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0609": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0610": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0611": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0612": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0613": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0614": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0616": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0617": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0618": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0619": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0620": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0621": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0622": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0623": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0626": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0628": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0633": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0634": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0636": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0637": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0639": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0640": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0641": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0643": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0644": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0646": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0647": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0648": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0650": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0651": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0652": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "found_by_inspection_or_test"
+},
+"F0654": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0657": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0658": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0659": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0661": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0662": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0664": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0666": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0669": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0673": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0675": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0676": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0677": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0678": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0680": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0682": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0685": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0686": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "found_by_inspection_or_test"
+},
+"F0687": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0688": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0689": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0690": {
+"failure": "none",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0691": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0692": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0693": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0694": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0695": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0696": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0697": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0698": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0699": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0701": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0702": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0706": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0707": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0709": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0710": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0712": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0713": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0714": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0717": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0718": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "found_by_inspection_or_test"
+},
+"F0719": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0720": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0723": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0724": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0726": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0727": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "found_by_inspection_or_test"
+},
+"F0728": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0729": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0731": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0734": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0737": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0738": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0739": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "found_by_inspection_or_test"
+},
+"F0742": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0743": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0744": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "not_stated"
+},
+"F0750": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0751": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0752": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0753": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "not_stated"
+},
+"F0754": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0755": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0756": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0758": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0760": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0763": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0765": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0766": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "found_by_inspection_or_test"
+},
+"F0771": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0773": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0774": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0775": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0776": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0777": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0778": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0779": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0781": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0783": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0784": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0785": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0788": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0789": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0791": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "found_by_inspection_or_test"
+},
+"F0794": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0795": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0796": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0798": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0800": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0801": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0802": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0803": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0805": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0807": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0809": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0810": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0811": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0812": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0813": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0816": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0817": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0818": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0819": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0821": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0823": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0824": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0825": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0827": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0829": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0830": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0832": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0833": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0835": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0836": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0838": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0839": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0840": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0841": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0842": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0843": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0844": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0845": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0846": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0847": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0848": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "found_by_inspection_or_test"
+},
+"F0851": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0853": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0857": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0858": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0859": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0860": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0862": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0864": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0865": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0866": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0867": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0868": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0869": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0870": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0871": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0872": {
+"failure": "none",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0873": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0875": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0877": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0881": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0883": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0884": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0886": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0887": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0890": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0892": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0894": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0895": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0899": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0902": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0903": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0904": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0905": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0907": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0911": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0913": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "found_by_inspection_or_test"
+},
+"F0915": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0916": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0917": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0918": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0920": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0921": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0922": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0923": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "found_by_inspection_or_test"
+},
+"F0926": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0927": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0930": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0931": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0932": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0933": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0934": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0935": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "found_by_inspection_or_test"
+},
+"F0936": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0937": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0938": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0939": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0940": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0941": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0942": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0947": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0948": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0950": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0951": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0952": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0953": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0954": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0958": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0960": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0961": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0962": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0963": {
+"failure": "found",
+"notice": "none",
+"on_disk": "found",
+"origin": "found_by_inspection_or_test"
+},
+"F0965": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0966": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0969": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0971": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0972": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F0974": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0975": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0976": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0977": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0979": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0980": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0981": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F0982": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0984": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0986": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0987": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0988": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0990": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0991": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0993": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F0994": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0995": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0997": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F0999": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1002": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F1003": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1004": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1005": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1007": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F1011": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1013": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1014": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1015": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1017": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F1018": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1019": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F1020": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1022": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1027": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1028": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1029": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1031": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1032": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "found_by_inspection_or_test"
+},
+"F1033": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1034": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F1035": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1036": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1037": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F1038": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1040": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1043": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1044": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1045": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1047": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1048": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1049": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "found_by_inspection_or_test"
+},
+"F1051": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1053": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F1054": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F1055": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F1056": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1058": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1059": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1060": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1061": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F1062": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1063": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "not_stated"
+},
+"F1064": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1065": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1066": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1069": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F1070": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1071": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1073": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F1074": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1075": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1076": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1078": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1079": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F1082": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1084": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1088": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F1089": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1090": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1091": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1092": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F1093": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1094": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1095": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "found_by_inspection_or_test"
+},
+"F1096": {
+"failure": "found",
+"notice": "none",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1097": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+},
+"F1098": {
+"failure": "found",
+"notice": "found",
+"on_disk": "found",
+"origin": "met_in_use"
+},
+"F1100": {
+"failure": "found",
+"notice": "found",
+"on_disk": "none",
+"origin": "met_in_use"
+}
+}

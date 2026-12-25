@@ -1,0 +1,3827 @@
+{
+"N0001": {
+"repo": "copilot-cli",
+"number": 4914,
+"created": "2026-09-19T22:16:42Z",
+"closed": "2026-10-22T09:27:31Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0002": {
+"repo": "kilocode",
+"number": 6627,
+"created": "2026-03-05T04:57:31Z",
+"closed": "2026-06-13T07:22:44Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0003": {
+"repo": "copilot-cli",
+"number": 5312,
+"created": "2026-10-31T12:22:04Z",
+"closed": "2026-11-11T10:25:44Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0004": {
+"repo": "copilot-cli",
+"number": 5673,
+"created": "2026-12-04T08:32:01Z",
+"closed": "2026-12-04T08:33:43Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0005": {
+"repo": "t3code",
+"number": 51290,
+"created": "2026-12-08T15:41:49Z",
+"closed": "2026-12-08T16:32:09Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0006": {
+"repo": "t3code",
+"number": 43849,
+"created": "2026-11-26T23:50:06Z",
+"closed": "2026-12-19T06:14:53Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0007": {
+"repo": "kilocode",
+"number": 10672,
+"created": "2026-05-28T14:18:45Z",
+"closed": "2026-05-29T12:43:34Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0008": {
+"repo": "qwen-code",
+"number": 1316,
+"created": "2025-12-23T08:27:42Z",
+"closed": "2026-07-01T10:04:11Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0009": {
+"repo": "kilocode",
+"number": 8411,
+"created": "2026-04-06T11:07:37Z",
+"closed": "2026-06-13T07:34:27Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0010": {
+"repo": "copilot-cli",
+"number": 4138,
+"created": "2026-07-15T15:40:50Z",
+"closed": "2026-10-26T20:40:41Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0011": {
+"repo": "kilocode",
+"number": 17608,
+"created": "2026-12-24T18:45:19Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0012": {
+"repo": "t3code",
+"number": 16148,
+"created": "2026-10-05T18:01:02Z",
+"closed": "2026-11-13T20:13:49Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0013": {
+"repo": "copilot-cli",
+"number": 4687,
+"created": "2026-09-01T18:28:05Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0014": {
+"repo": "t3code",
+"number": 19182,
+"created": "2026-10-13T22:46:01Z",
+"closed": "2026-10-13T22:49:09Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0015": {
+"repo": "copilot-cli",
+"number": 3677,
+"created": "2026-06-04T18:04:59Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0016": {
+"repo": "kilocode",
+"number": 3319,
+"created": "2025-10-26T23:08:40Z",
+"closed": "2025-11-14T12:52:13Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0017": {
+"repo": "kilocode",
+"number": 7463,
+"created": "2026-03-23T16:14:24Z",
+"closed": "2026-06-08T10:01:57Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0018": {
+"repo": "copilot-cli",
+"number": 5751,
+"created": "2026-12-11T22:01:09Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0019": {
+"repo": "t3code",
+"number": 64566,
+"created": "2026-12-24T05:47:06Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0020": {
+"repo": "t3code",
+"number": 53480,
+"created": "2026-12-11T11:45:54Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0021": {
+"repo": "t3code",
+"number": 20169,
+"created": "2026-10-16T06:06:04Z",
+"closed": "2026-10-16T19:14:20Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0022": {
+"repo": "t3code",
+"number": 30206,
+"created": "2026-11-03T14:16:19Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0023": {
+"repo": "kilocode",
+"number": 10937,
+"created": "2026-06-05T04:00:18Z",
+"closed": "2026-08-04T06:49:22Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0024": {
+"repo": "t3code",
+"number": 2518,
+"created": "2026-05-05T04:27:46Z",
+"closed": "2026-10-11T01:37:51Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0025": {
+"repo": "t3code",
+"number": 26476,
+"created": "2026-10-28T13:27:52Z",
+"closed": "2026-11-07T17:45:20Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0026": {
+"repo": "kilocode",
+"number": 15728,
+"created": "2026-11-03T08:03:10Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0027": {
+"repo": "kilocode",
+"number": 7039,
+"created": "2026-03-13T21:14:11Z",
+"closed": "2026-04-02T10:13:18Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0028": {
+"repo": "copilot-cli",
+"number": 5054,
+"created": "2026-10-05T06:43:40Z",
+"closed": "2026-12-17T09:50:00Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0029": {
+"repo": "kilocode",
+"number": 1224,
+"created": "2025-07-10T14:14:18Z",
+"closed": "2026-02-24T15:47:49Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0030": {
+"repo": "kilocode",
+"number": 9954,
+"created": "2026-05-06T09:58:26Z",
+"closed": "2026-05-07T10:29:51Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0031": {
+"repo": "qwen-code",
+"number": 9320,
+"created": "2026-08-17T04:52:35Z",
+"closed": "2026-08-19T08:04:12Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0032": {
+"repo": "qwen-code",
+"number": 17313,
+"created": "2026-11-15T02:23:51Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0033": {
+"repo": "copilot-cli",
+"number": 5318,
+"created": "2026-11-01T22:33:05Z",
+"closed": "2026-11-17T09:54:00Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0034": {
+"repo": "t3code",
+"number": 57140,
+"created": "2026-12-16T03:34:11Z",
+"closed": "2026-12-16T03:48:42Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0035": {
+"repo": "kilocode",
+"number": 17357,
+"created": "2026-12-19T01:33:43Z",
+"closed": "2026-12-24T06:27:56Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0036": {
+"repo": "qwen-code",
+"number": 5956,
+"created": "2026-06-28T10:49:32Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0037": {
+"repo": "copilot-cli",
+"number": 4646,
+"created": "2026-08-28T02:35:48Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0038": {
+"repo": "qwen-code",
+"number": 76,
+"created": "2025-07-23T18:37:53Z",
+"closed": "2025-07-30T15:37:19Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0039": {
+"repo": "t3code",
+"number": 31546,
+"created": "2026-11-05T15:32:18Z",
+"closed": "2026-12-24T01:40:11Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0040": {
+"repo": "qwen-code",
+"number": 4149,
+"created": "2026-05-14T09:08:54Z",
+"closed": "2026-05-26T13:37:10Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0041": {
+"repo": "qwen-code",
+"number": 16347,
+"created": "2026-11-04T22:31:39Z",
+"closed": "2026-11-05T03:37:34Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0042": {
+"repo": "copilot-cli",
+"number": 29,
+"created": "2025-09-26T00:03:05Z",
+"closed": "2026-04-06T19:10:40Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0043": {
+"repo": "kilocode",
+"number": 283,
+"created": "2025-04-28T10:22:37Z",
+"closed": "2025-05-22T21:01:12Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0044": {
+"repo": "copilot-cli",
+"number": 3158,
+"created": "2026-05-06T15:29:07Z",
+"closed": "2026-07-08T08:37:26Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0045": {
+"repo": "copilot-cli",
+"number": 2137,
+"created": "2026-03-18T19:22:20Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0046": {
+"repo": "copilot-cli",
+"number": 2162,
+"created": "2026-03-19T09:52:56Z",
+"closed": "2026-04-07T19:28:27Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0047": {
+"repo": "t3code",
+"number": 24227,
+"created": "2026-10-23T20:17:18Z",
+"closed": "2026-11-03T02:51:49Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0048": {
+"repo": "t3code",
+"number": 27598,
+"created": "2026-10-30T13:03:26Z",
+"closed": "2026-11-12T07:00:54Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0049": {
+"repo": "copilot-cli",
+"number": 4183,
+"created": "2026-07-19T18:57:05Z",
+"closed": "2026-07-27T08:00:27Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0050": {
+"repo": "kilocode",
+"number": 8361,
+"created": "2026-04-05T05:44:57Z",
+"closed": "2026-06-13T07:33:37Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0051": {
+"repo": "qwen-code",
+"number": 6824,
+"created": "2026-07-13T09:42:13Z",
+"closed": "2026-12-07T15:11:16Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0052": {
+"repo": "t3code",
+"number": 63521,
+"created": "2026-12-22T22:45:51Z",
+"closed": "2026-12-22T22:47:06Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0053": {
+"repo": "qwen-code",
+"number": 4098,
+"created": "2026-05-12T22:22:58Z",
+"closed": "2026-08-19T13:52:39Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0054": {
+"repo": "copilot-cli",
+"number": 3156,
+"created": "2026-05-06T15:06:38Z",
+"closed": "2026-07-08T08:40:53Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0055": {
+"repo": "kilocode",
+"number": 9494,
+"created": "2026-04-25T09:54:04Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0056": {
+"repo": "qwen-code",
+"number": 3899,
+"created": "2026-05-07T07:47:53Z",
+"closed": "2026-05-09T07:46:59Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0057": {
+"repo": "copilot-cli",
+"number": 1851,
+"created": "2026-03-05T16:02:33Z",
+"closed": "2026-11-22T10:00:39Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0058": {
+"repo": "qwen-code",
+"number": 6813,
+"created": "2026-07-13T07:58:49Z",
+"closed": "2026-07-18T02:32:00Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0059": {
+"repo": "t3code",
+"number": 36440,
+"created": "2026-11-13T23:07:10Z",
+"closed": "2026-11-13T23:12:36Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"N0060": {
+"repo": "t3code",
+"number": 45263,
+"created": "2026-11-29T03:18:03Z",
+"closed": "2026-12-24T09:08:59Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0061": {
+"repo": "t3code",
+"number": 6257,
+"created": "2026-08-12T01:22:33Z",
+"closed": "2026-08-15T09:52:32Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0062": {
+"repo": "kilocode",
+"number": 14422,
+"created": "2026-09-21T20:27:22Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0063": {
+"repo": "copilot-cli",
+"number": 4233,
+"created": "2026-07-23T13:50:08Z",
+"closed": "2026-12-18T22:21:46Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0064": {
+"repo": "kilocode",
+"number": 12477,
+"created": "2026-07-23T02:25:54Z",
+"closed": "2026-07-24T09:13:52Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0065": {
+"repo": "t3code",
+"number": 54032,
+"created": "2026-12-12T03:12:59Z",
+"closed": null,
+"state": "OPEN",
+"reason": "REOPENED",
+"prs": []
+},
+"N0066": {
+"repo": "qwen-code",
+"number": 16937,
+"created": "2026-11-11T13:00:49Z",
+"closed": "2026-11-26T17:50:47Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0067": {
+"repo": "kilocode",
+"number": 16990,
+"created": "2026-12-11T10:23:16Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0068": {
+"repo": "copilot-cli",
+"number": 2808,
+"created": "2026-04-17T20:17:26Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0069": {
+"repo": "t3code",
+"number": 2121,
+"created": "2026-04-17T12:45:55Z",
+"closed": "2026-04-17T18:27:14Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0070": {
+"repo": "kilocode",
+"number": 9605,
+"created": "2026-04-28T09:01:31Z",
+"closed": "2026-05-13T19:33:18Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0071": {
+"repo": "qwen-code",
+"number": 7961,
+"created": "2026-07-28T19:15:38Z",
+"closed": "2026-07-30T01:29:07Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0072": {
+"repo": "qwen-code",
+"number": 21135,
+"created": "2026-12-17T14:01:06Z",
+"closed": "2026-12-17T16:53:16Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0073": {
+"repo": "qwen-code",
+"number": 4079,
+"created": "2026-05-12T06:54:31Z",
+"closed": "2026-07-01T09:43:51Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0074": {
+"repo": "qwen-code",
+"number": 2332,
+"created": "2026-03-12T16:07:40Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0075": {
+"repo": "copilot-cli",
+"number": 3157,
+"created": "2026-05-06T15:07:05Z",
+"closed": "2026-07-08T08:41:05Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0076": {
+"repo": "kilocode",
+"number": 15165,
+"created": "2026-10-16T13:21:19Z",
+"closed": "2026-10-26T11:07:37Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0077": {
+"repo": "qwen-code",
+"number": 3107,
+"created": "2026-04-10T12:26:29Z",
+"closed": "2026-04-11T05:02:52Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0078": {
+"repo": "t3code",
+"number": 15682,
+"created": "2026-10-04T15:31:41Z",
+"closed": "2026-10-22T07:40:34Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0079": {
+"repo": "t3code",
+"number": 54569,
+"created": "2026-12-12T21:00:40Z",
+"closed": "2026-12-18T08:44:45Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0080": {
+"repo": "kilocode",
+"number": 14975,
+"created": "2026-10-11T10:00:27Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0081": {
+"repo": "t3code",
+"number": 19891,
+"created": "2026-10-15T12:48:54Z",
+"closed": "2026-10-15T16:51:58Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0082": {
+"repo": "kilocode",
+"number": 4939,
+"created": "2026-01-10T18:45:49Z",
+"closed": "2026-04-02T10:08:03Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0083": {
+"repo": "t3code",
+"number": 15291,
+"created": "2026-10-03T19:39:16Z",
+"closed": "2026-10-20T07:54:19Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0084": {
+"repo": "kilocode",
+"number": 15202,
+"created": "2026-10-17T15:40:47Z",
+"closed": "2026-10-26T11:07:37Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0085": {
+"repo": "kilocode",
+"number": 10988,
+"created": "2026-06-08T05:53:04Z",
+"closed": "2026-06-08T11:57:01Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0086": {
+"repo": "qwen-code",
+"number": 5950,
+"created": "2026-06-28T04:51:16Z",
+"closed": "2026-07-01T04:11:20Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null,
+null
+]
+},
+"N0087": {
+"repo": "copilot-cli",
+"number": 4441,
+"created": "2026-08-11T12:01:44Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0088": {
+"repo": "t3code",
+"number": 22314,
+"created": "2026-10-20T13:01:36Z",
+"closed": "2026-10-21T11:51:23Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0089": {
+"repo": "copilot-cli",
+"number": 2785,
+"created": "2026-04-17T01:36:17Z",
+"closed": "2026-07-15T16:55:44Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0090": {
+"repo": "copilot-cli",
+"number": 2048,
+"created": "2026-03-15T10:16:53Z",
+"closed": "2026-11-23T09:57:32Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0091": {
+"repo": "kilocode",
+"number": 9367,
+"created": "2026-04-22T16:29:43Z",
+"closed": "2026-05-19T01:12:18Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0092": {
+"repo": "qwen-code",
+"number": 18407,
+"created": "2026-11-26T05:36:10Z",
+"closed": "2026-12-17T05:19:02Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0093": {
+"repo": "t3code",
+"number": 29296,
+"created": "2026-11-02T12:47:10Z",
+"closed": "2026-11-26T01:59:10Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0094": {
+"repo": "t3code",
+"number": 17184,
+"created": "2026-10-08T11:49:10Z",
+"closed": "2026-11-12T08:01:38Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"N0095": {
+"repo": "qwen-code",
+"number": 8885,
+"created": "2026-08-10T15:25:10Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0096": {
+"repo": "copilot-cli",
+"number": 2558,
+"created": "2026-04-07T15:45:27Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0097": {
+"repo": "qwen-code",
+"number": 22170,
+"created": "2026-12-23T17:55:30Z",
+"closed": "2026-12-23T19:12:49Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0098": {
+"repo": "qwen-code",
+"number": 10380,
+"created": "2026-08-28T08:21:25Z",
+"closed": "2026-08-31T23:41:16Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0099": {
+"repo": "qwen-code",
+"number": 4089,
+"created": "2026-05-12T12:54:28Z",
+"closed": "2026-06-05T12:19:14Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0100": {
+"repo": "qwen-code",
+"number": 11118,
+"created": "2026-09-05T15:00:12Z",
+"closed": "2026-09-07T07:14:50Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0101": {
+"repo": "copilot-cli",
+"number": 1571,
+"created": "2026-02-20T18:20:26Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0102": {
+"repo": "copilot-cli",
+"number": 3621,
+"created": "2026-06-01T20:26:18Z",
+"closed": "2026-09-19T09:49:49Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0103": {
+"repo": "kilocode",
+"number": 10836,
+"created": "2026-06-03T00:01:53Z",
+"closed": "2026-08-08T06:12:43Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0104": {
+"repo": "qwen-code",
+"number": 5861,
+"created": "2026-06-25T09:30:54Z",
+"closed": "2026-06-25T23:39:22Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0105": {
+"repo": "kilocode",
+"number": 9465,
+"created": "2026-04-24T11:30:46Z",
+"closed": "2026-05-13T19:33:19Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0106": {
+"repo": "qwen-code",
+"number": 13876,
+"created": "2026-10-11T01:03:59Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0107": {
+"repo": "qwen-code",
+"number": 11489,
+"created": "2026-09-09T14:16:11Z",
+"closed": "2026-09-10T07:27:34Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0108": {
+"repo": "kilocode",
+"number": 12137,
+"created": "2026-07-12T12:18:43Z",
+"closed": "2026-09-12T06:06:23Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0109": {
+"repo": "t3code",
+"number": 349,
+"created": "2026-03-07T11:43:20Z",
+"closed": "2026-03-09T23:24:26Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0110": {
+"repo": "kilocode",
+"number": 17062,
+"created": "2026-12-14T17:06:47Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0111": {
+"repo": "kilocode",
+"number": 9404,
+"created": "2026-04-23T07:38:32Z",
+"closed": "2026-06-22T07:53:08Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0112": {
+"repo": "copilot-cli",
+"number": 3054,
+"created": "2026-04-30T15:13:19Z",
+"closed": "2026-09-26T10:30:06Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0113": {
+"repo": "copilot-cli",
+"number": 5277,
+"created": "2026-10-28T14:12:33Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0114": {
+"repo": "qwen-code",
+"number": 12952,
+"created": "2026-09-28T16:44:29Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0115": {
+"repo": "t3code",
+"number": 41474,
+"created": "2026-11-23T13:51:13Z",
+"closed": "2026-11-23T13:59:09Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0116": {
+"repo": "copilot-cli",
+"number": 3144,
+"created": "2026-05-06T14:44:23Z",
+"closed": "2026-07-08T08:42:25Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0117": {
+"repo": "qwen-code",
+"number": 16158,
+"created": "2026-11-02T18:35:22Z",
+"closed": "2026-11-03T16:42:49Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0118": {
+"repo": "kilocode",
+"number": 9725,
+"created": "2026-04-30T07:09:43Z",
+"closed": "2026-06-29T07:34:48Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0119": {
+"repo": "qwen-code",
+"number": 7920,
+"created": "2026-07-28T09:22:23Z",
+"closed": "2026-07-29T23:01:19Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0120": {
+"repo": "qwen-code",
+"number": 20892,
+"created": "2026-12-16T08:52:32Z",
+"closed": "2026-12-16T16:23:39Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0121": {
+"repo": "copilot-cli",
+"number": 2899,
+"created": "2026-04-22T15:38:09Z",
+"closed": "2026-04-23T06:53:12Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0122": {
+"repo": "kilocode",
+"number": 10888,
+"created": "2026-06-03T19:00:07Z",
+"closed": "2026-06-10T16:15:48Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0123": {
+"repo": "t3code",
+"number": 31092,
+"created": "2026-11-04T19:35:38Z",
+"closed": "2026-11-23T22:52:17Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0124": {
+"repo": "t3code",
+"number": 8404,
+"created": "2026-08-27T14:04:58Z",
+"closed": "2026-08-27T14:07:50Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"N0125": {
+"repo": "kilocode",
+"number": 11520,
+"created": "2026-06-21T20:26:11Z",
+"closed": "2026-08-21T06:07:33Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0126": {
+"repo": "copilot-cli",
+"number": 5576,
+"created": "2026-11-25T11:23:29Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0127": {
+"repo": "qwen-code",
+"number": 15202,
+"created": "2026-10-22T11:43:53Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0128": {
+"repo": "qwen-code",
+"number": 14395,
+"created": "2026-10-16T15:47:43Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0129": {
+"repo": "kilocode",
+"number": 9639,
+"created": "2026-04-28T17:27:46Z",
+"closed": "2026-07-01T07:24:47Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0130": {
+"repo": "qwen-code",
+"number": 5920,
+"created": "2026-06-27T04:23:04Z",
+"closed": "2026-06-27T08:54:52Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0131": {
+"repo": "copilot-cli",
+"number": 5626,
+"created": "2026-12-01T13:09:29Z",
+"closed": "2026-12-01T14:24:15Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0132": {
+"repo": "t3code",
+"number": 30097,
+"created": "2026-11-03T10:34:24Z",
+"closed": "2026-11-17T02:50:00Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0133": {
+"repo": "t3code",
+"number": 45016,
+"created": "2026-11-28T15:06:37Z",
+"closed": "2026-11-28T15:14:14Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0134": {
+"repo": "copilot-cli",
+"number": 893,
+"created": "2026-01-06T11:05:44Z",
+"closed": "2026-04-07T01:20:48Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0135": {
+"repo": "t3code",
+"number": 5286,
+"created": "2026-08-03T15:39:23Z",
+"closed": "2026-08-28T07:18:07Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0136": {
+"repo": "t3code",
+"number": 26609,
+"created": "2026-10-28T19:20:55Z",
+"closed": "2026-11-01T02:18:26Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0137": {
+"repo": "kilocode",
+"number": 7002,
+"created": "2026-03-12T17:49:39Z",
+"closed": "2026-03-30T13:03:52Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0138": {
+"repo": "t3code",
+"number": 38204,
+"created": "2026-11-17T15:58:03Z",
+"closed": "2026-11-17T16:05:45Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"N0139": {
+"repo": "kilocode",
+"number": 13575,
+"created": "2026-08-29T09:22:10Z",
+"closed": "2026-09-11T14:52:39Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0140": {
+"repo": "copilot-cli",
+"number": 2861,
+"created": "2026-04-20T21:15:31Z",
+"closed": "2026-09-29T10:34:04Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0141": {
+"repo": "kilocode",
+"number": 15266,
+"created": "2026-10-20T00:57:38Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0142": {
+"repo": "copilot-cli",
+"number": 4313,
+"created": "2026-07-31T05:22:52Z",
+"closed": "2026-10-09T10:32:41Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0143": {
+"repo": "qwen-code",
+"number": 21121,
+"created": "2026-12-17T12:21:20Z",
+"closed": "2026-12-18T05:26:46Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0144": {
+"repo": "qwen-code",
+"number": 13208,
+"created": "2026-10-02T05:52:52Z",
+"closed": "2026-10-21T07:13:00Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0145": {
+"repo": "kilocode",
+"number": 12428,
+"created": "2026-07-21T09:55:14Z",
+"closed": "2026-09-20T06:05:08Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0146": {
+"repo": "copilot-cli",
+"number": 4780,
+"created": "2026-09-09T10:51:30Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0147": {
+"repo": "copilot-cli",
+"number": 1688,
+"created": "2026-02-25T19:25:50Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0148": {
+"repo": "qwen-code",
+"number": 5501,
+"created": "2026-06-20T16:29:01Z",
+"closed": "2026-06-20T16:33:16Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"N0149": {
+"repo": "copilot-cli",
+"number": 3703,
+"created": "2026-06-06T08:09:31Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0150": {
+"repo": "t3code",
+"number": 35041,
+"created": "2026-11-12T09:25:31Z",
+"closed": "2026-11-12T10:41:23Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0151": {
+"repo": "kilocode",
+"number": 9763,
+"created": "2026-04-30T23:55:20Z",
+"closed": "2026-07-05T07:03:13Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0152": {
+"repo": "t3code",
+"number": 59207,
+"created": "2026-12-18T08:35:39Z",
+"closed": "2026-12-18T08:58:51Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0153": {
+"repo": "kilocode",
+"number": 7780,
+"created": "2026-03-27T12:34:27Z",
+"closed": "2026-06-13T07:27:58Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0154": {
+"repo": "t3code",
+"number": 52684,
+"created": "2026-12-10T15:05:17Z",
+"closed": "2026-12-10T15:10:36Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0155": {
+"repo": "qwen-code",
+"number": 22169,
+"created": "2026-12-23T17:53:04Z",
+"closed": "2026-12-25T06:38:23Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0156": {
+"repo": "copilot-cli",
+"number": 2405,
+"created": "2026-03-30T17:30:48Z",
+"closed": "2026-05-06T07:12:05Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0157": {
+"repo": "copilot-cli",
+"number": 1130,
+"created": "2026-01-26T23:22:41Z",
+"closed": "2026-09-20T09:49:20Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0158": {
+"repo": "qwen-code",
+"number": 15487,
+"created": "2026-10-24T23:19:57Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0159": {
+"repo": "t3code",
+"number": 64837,
+"created": "2026-12-24T13:29:04Z",
+"closed": "2026-12-24T17:32:52Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0160": {
+"repo": "kilocode",
+"number": 8039,
+"created": "2026-04-01T07:10:29Z",
+"closed": "2026-06-13T07:29:43Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0161": {
+"repo": "qwen-code",
+"number": 7457,
+"created": "2026-07-21T16:41:22Z",
+"closed": "2026-07-23T07:24:55Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0162": {
+"repo": "t3code",
+"number": 55438,
+"created": "2026-12-14T04:31:11Z",
+"closed": "2026-12-24T11:17:30Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0163": {
+"repo": "copilot-cli",
+"number": 1423,
+"created": "2026-02-12T13:18:36Z",
+"closed": "2026-09-19T09:47:49Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0164": {
+"repo": "kilocode",
+"number": 15481,
+"created": "2026-10-26T11:10:09Z",
+"closed": "2026-11-11T13:35:23Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0165": {
+"repo": "t3code",
+"number": 58607,
+"created": "2026-12-17T12:42:01Z",
+"closed": "2026-12-17T17:23:33Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0166": {
+"repo": "kilocode",
+"number": 9312,
+"created": "2026-04-21T11:49:19Z",
+"closed": "2026-06-23T07:09:26Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0167": {
+"repo": "qwen-code",
+"number": 9767,
+"created": "2026-08-23T02:32:11Z",
+"closed": "2026-09-05T00:15:52Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0168": {
+"repo": "t3code",
+"number": 26799,
+"created": "2026-10-29T03:54:56Z",
+"closed": "2026-11-19T07:49:55Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0169": {
+"repo": "kilocode",
+"number": 9285,
+"created": "2026-04-21T04:11:10Z",
+"closed": "2026-06-25T07:06:18Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0170": {
+"repo": "t3code",
+"number": 28505,
+"created": "2026-11-01T03:47:01Z",
+"closed": "2026-11-12T06:55:31Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0171": {
+"repo": "copilot-cli",
+"number": 5675,
+"created": "2026-12-04T14:35:54Z",
+"closed": "2026-12-10T21:45:16Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0172": {
+"repo": "kilocode",
+"number": 7658,
+"created": "2026-03-26T00:18:24Z",
+"closed": "2026-04-10T07:09:11Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0173": {
+"repo": "qwen-code",
+"number": 8610,
+"created": "2026-08-05T22:32:21Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0174": {
+"repo": "t3code",
+"number": 12133,
+"created": "2026-09-16T19:06:01Z",
+"closed": "2026-11-12T09:21:07Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0175": {
+"repo": "t3code",
+"number": 55944,
+"created": "2026-12-14T17:32:13Z",
+"closed": "2026-12-14T18:09:59Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null,
+null
+]
+},
+"N0176": {
+"repo": "qwen-code",
+"number": 11574,
+"created": "2026-09-10T13:33:06Z",
+"closed": "2026-09-15T06:19:54Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0177": {
+"repo": "qwen-code",
+"number": 19595,
+"created": "2026-12-08T23:08:04Z",
+"closed": "2026-12-09T08:26:22Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0178": {
+"repo": "copilot-cli",
+"number": 5517,
+"created": "2026-11-19T02:20:33Z",
+"closed": "2026-12-18T09:50:27Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0179": {
+"repo": "copilot-cli",
+"number": 1915,
+"created": "2026-03-08T22:45:46Z",
+"closed": "2026-04-07T16:55:47Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0180": {
+"repo": "copilot-cli",
+"number": 3539,
+"created": "2026-05-27T17:30:10Z",
+"closed": "2026-11-29T10:05:16Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0181": {
+"repo": "t3code",
+"number": 65128,
+"created": "2026-12-24T21:51:14Z",
+"closed": "2026-12-25T00:09:44Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0182": {
+"repo": "kilocode",
+"number": 13983,
+"created": "2026-09-09T23:13:09Z",
+"closed": "2026-10-09T08:25:34Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0183": {
+"repo": "qwen-code",
+"number": 21729,
+"created": "2026-12-21T08:03:34Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0184": {
+"repo": "t3code",
+"number": 36095,
+"created": "2026-11-13T09:07:36Z",
+"closed": "2026-11-13T09:49:29Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0185": {
+"repo": "t3code",
+"number": 18307,
+"created": "2026-10-11T18:50:35Z",
+"closed": "2026-10-20T04:55:59Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0186": {
+"repo": "t3code",
+"number": 21290,
+"created": "2026-10-18T20:34:14Z",
+"closed": "2026-10-18T20:40:16Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0187": {
+"repo": "kilocode",
+"number": 7965,
+"created": "2026-03-31T06:09:46Z",
+"closed": "2026-03-31T11:13:32Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0188": {
+"repo": "qwen-code",
+"number": 2767,
+"created": "2026-03-31T09:52:50Z",
+"closed": "2026-04-07T07:48:43Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0189": {
+"repo": "kilocode",
+"number": 11665,
+"created": "2026-06-24T21:11:08Z",
+"closed": "2026-08-24T06:10:30Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0190": {
+"repo": "copilot-cli",
+"number": 2500,
+"created": "2026-04-03T09:37:32Z",
+"closed": "2026-10-26T20:15:21Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"N0191": {
+"repo": "copilot-cli",
+"number": 1761,
+"created": "2026-03-02T10:34:31Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0192": {
+"repo": "t3code",
+"number": 29951,
+"created": "2026-11-03T05:21:42Z",
+"closed": "2026-11-17T02:49:58Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0193": {
+"repo": "t3code",
+"number": 18833,
+"created": "2026-10-12T23:19:58Z",
+"closed": "2026-12-24T07:01:31Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0194": {
+"repo": "t3code",
+"number": 20166,
+"created": "2026-10-16T05:43:27Z",
+"closed": "2026-10-18T20:03:52Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0195": {
+"repo": "kilocode",
+"number": 8221,
+"created": "2026-04-02T18:41:03Z",
+"closed": "2026-06-13T07:31:37Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0196": {
+"repo": "t3code",
+"number": 10959,
+"created": "2026-09-09T15:50:53Z",
+"closed": "2026-10-19T18:07:35Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0197": {
+"repo": "copilot-cli",
+"number": 4639,
+"created": "2026-08-27T18:10:42Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0198": {
+"repo": "qwen-code",
+"number": 3046,
+"created": "2026-04-09T03:57:57Z",
+"closed": "2026-04-16T12:51:22Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0199": {
+"repo": "t3code",
+"number": 21166,
+"created": "2026-10-18T11:12:27Z",
+"closed": "2026-10-20T05:09:06Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0200": {
+"repo": "copilot-cli",
+"number": 4873,
+"created": "2026-09-16T12:34:28Z",
+"closed": "2026-12-18T09:50:55Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0201": {
+"repo": "t3code",
+"number": 10164,
+"created": "2026-09-05T16:53:13Z",
+"closed": "2026-10-07T07:33:22Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0202": {
+"repo": "kilocode",
+"number": 12628,
+"created": "2026-07-29T08:01:43Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0203": {
+"repo": "copilot-cli",
+"number": 3530,
+"created": "2026-05-26T21:46:26Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0204": {
+"repo": "qwen-code",
+"number": 6343,
+"created": "2026-07-05T14:29:19Z",
+"closed": "2026-07-05T23:54:07Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0205": {
+"repo": "copilot-cli",
+"number": 4663,
+"created": "2026-08-30T03:32:47Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0206": {
+"repo": "t3code",
+"number": 37003,
+"created": "2026-11-15T01:26:42Z",
+"closed": "2026-11-15T01:32:07Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": [
+null
+]
+},
+"N0207": {
+"repo": "t3code",
+"number": 58590,
+"created": "2026-12-17T12:31:27Z",
+"closed": "2026-12-17T13:18:16Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0208": {
+"repo": "t3code",
+"number": 19780,
+"created": "2026-10-15T05:01:22Z",
+"closed": "2026-10-30T08:29:55Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0209": {
+"repo": "copilot-cli",
+"number": 3153,
+"created": "2026-05-06T15:04:29Z",
+"closed": "2026-07-08T08:41:24Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0210": {
+"repo": "copilot-cli",
+"number": 3146,
+"created": "2026-05-06T14:50:15Z",
+"closed": "2026-07-08T08:42:11Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0211": {
+"repo": "qwen-code",
+"number": 20769,
+"created": "2026-12-15T12:05:17Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0212": {
+"repo": "kilocode",
+"number": 8395,
+"created": "2026-04-06T03:42:25Z",
+"closed": "2026-06-13T07:34:05Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0213": {
+"repo": "copilot-cli",
+"number": 2008,
+"created": "2026-03-12T21:11:46Z",
+"closed": "2026-04-07T17:47:37Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0214": {
+"repo": "copilot-cli",
+"number": 3542,
+"created": "2026-05-27T19:08:24Z",
+"closed": "2026-11-29T10:05:13Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0215": {
+"repo": "t3code",
+"number": 13638,
+"created": "2026-09-25T11:16:53Z",
+"closed": "2026-10-02T21:15:42Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0216": {
+"repo": "copilot-cli",
+"number": 1138,
+"created": "2026-01-27T11:13:47Z",
+"closed": "2026-04-07T06:30:37Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0217": {
+"repo": "qwen-code",
+"number": 4185,
+"created": "2026-05-15T15:07:54Z",
+"closed": "2026-05-26T13:37:34Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0218": {
+"repo": "kilocode",
+"number": 6403,
+"created": "2026-02-26T15:32:52Z",
+"closed": "2026-03-05T15:21:51Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0219": {
+"repo": "t3code",
+"number": 27552,
+"created": "2026-10-30T11:32:13Z",
+"closed": "2026-11-03T01:59:43Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0220": {
+"repo": "copilot-cli",
+"number": 5607,
+"created": "2026-11-27T23:04:17Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0221": {
+"repo": "qwen-code",
+"number": 6501,
+"created": "2026-07-08T03:02:39Z",
+"closed": "2026-07-08T16:03:17Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0222": {
+"repo": "kilocode",
+"number": 4769,
+"created": "2026-01-04T08:09:14Z",
+"closed": "2026-04-02T10:07:38Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0223": {
+"repo": "kilocode",
+"number": 15534,
+"created": "2026-10-28T13:23:23Z",
+"closed": "2026-11-20T14:20:48Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0224": {
+"repo": "kilocode",
+"number": 10247,
+"created": "2026-05-14T12:04:36Z",
+"closed": "2026-06-08T10:02:10Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0225": {
+"repo": "kilocode",
+"number": 2934,
+"created": "2025-10-12T02:09:04Z",
+"closed": "2025-10-17T15:19:59Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0226": {
+"repo": "qwen-code",
+"number": 13239,
+"created": "2026-10-02T16:22:00Z",
+"closed": "2026-10-04T08:08:29Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0227": {
+"repo": "t3code",
+"number": 21370,
+"created": "2026-10-18T23:43:56Z",
+"closed": "2026-10-18T23:45:39Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0228": {
+"repo": "qwen-code",
+"number": 17314,
+"created": "2026-11-15T02:24:04Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0229": {
+"repo": "kilocode",
+"number": 9447,
+"created": "2026-04-24T02:34:24Z",
+"closed": "2026-05-05T02:09:03Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0230": {
+"repo": "t3code",
+"number": 45838,
+"created": "2026-11-30T02:26:49Z",
+"closed": "2026-11-30T05:18:52Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0231": {
+"repo": "qwen-code",
+"number": 9328,
+"created": "2026-08-17T06:45:24Z",
+"closed": "2026-09-23T11:38:30Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0232": {
+"repo": "kilocode",
+"number": 11388,
+"created": "2026-06-17T21:47:40Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0233": {
+"repo": "copilot-cli",
+"number": 3026,
+"created": "2026-04-29T04:56:04Z",
+"closed": "2026-05-15T19:49:09Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0234": {
+"repo": "kilocode",
+"number": 14572,
+"created": "2026-09-25T12:01:50Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0235": {
+"repo": "kilocode",
+"number": 6081,
+"created": "2026-02-17T20:05:13Z",
+"closed": "2026-03-17T09:42:47Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0236": {
+"repo": "kilocode",
+"number": 15732,
+"created": "2026-11-03T08:29:32Z",
+"closed": "2026-12-10T14:34:40Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0237": {
+"repo": "t3code",
+"number": 4650,
+"created": "2026-07-27T15:04:25Z",
+"closed": "2026-10-02T19:22:46Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0238": {
+"repo": "kilocode",
+"number": 14917,
+"created": "2026-10-08T03:45:19Z",
+"closed": "2026-10-09T10:56:08Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null,
+null
+]
+},
+"N0239": {
+"repo": "qwen-code",
+"number": 18096,
+"created": "2026-11-22T09:20:48Z",
+"closed": "2026-11-26T03:24:15Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0240": {
+"repo": "kilocode",
+"number": 8714,
+"created": "2026-04-10T08:51:18Z",
+"closed": "2026-08-24T06:10:38Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0241": {
+"repo": "t3code",
+"number": 56039,
+"created": "2026-12-14T19:54:15Z",
+"closed": "2026-12-14T19:58:23Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"N0242": {
+"repo": "copilot-cli",
+"number": 5064,
+"created": "2026-10-06T17:30:29Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0243": {
+"repo": "kilocode",
+"number": 12057,
+"created": "2026-07-08T20:29:53Z",
+"closed": "2026-09-09T06:05:38Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0244": {
+"repo": "kilocode",
+"number": 11840,
+"created": "2026-06-30T13:51:47Z",
+"closed": "2026-08-30T06:05:42Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0245": {
+"repo": "copilot-cli",
+"number": 3525,
+"created": "2026-05-26T15:28:23Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0246": {
+"repo": "kilocode",
+"number": 12124,
+"created": "2026-07-11T08:16:59Z",
+"closed": "2026-09-10T06:05:46Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0247": {
+"repo": "kilocode",
+"number": 16922,
+"created": "2026-12-09T08:14:15Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0248": {
+"repo": "t3code",
+"number": 50175,
+"created": "2026-12-06T21:48:22Z",
+"closed": "2026-12-06T22:31:57Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0249": {
+"repo": "copilot-cli",
+"number": 1804,
+"created": "2026-03-03T14:40:37Z",
+"closed": "2026-04-07T15:45:08Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0250": {
+"repo": "copilot-cli",
+"number": 1953,
+"created": "2026-03-10T15:32:43Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0251": {
+"repo": "copilot-cli",
+"number": 3155,
+"created": "2026-05-06T15:06:09Z",
+"closed": "2026-07-08T08:38:17Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0252": {
+"repo": "t3code",
+"number": 19308,
+"created": "2026-10-14T08:10:13Z",
+"closed": "2026-10-21T09:52:58Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0253": {
+"repo": "kilocode",
+"number": 6296,
+"created": "2026-02-20T05:43:13Z",
+"closed": "2026-06-13T07:20:13Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0254": {
+"repo": "qwen-code",
+"number": 14331,
+"created": "2026-10-15T22:48:38Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0255": {
+"repo": "t3code",
+"number": 64934,
+"created": "2026-12-24T15:51:44Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0256": {
+"repo": "copilot-cli",
+"number": 1791,
+"created": "2026-03-03T01:32:48Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0257": {
+"repo": "kilocode",
+"number": 8362,
+"created": "2026-04-05T05:44:57Z",
+"closed": "2026-04-05T05:46:45Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0258": {
+"repo": "t3code",
+"number": 17944,
+"created": "2026-10-10T23:42:06Z",
+"closed": "2026-10-13T03:18:10Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0259": {
+"repo": "qwen-code",
+"number": 13252,
+"created": "2026-10-03T00:41:52Z",
+"closed": "2026-10-03T14:10:15Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0260": {
+"repo": "copilot-cli",
+"number": 2553,
+"created": "2026-04-07T13:35:34Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0261": {
+"repo": "copilot-cli",
+"number": 3216,
+"created": "2026-05-09T12:24:44Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0262": {
+"repo": "t3code",
+"number": 50271,
+"created": "2026-12-07T01:02:43Z",
+"closed": "2026-12-24T10:03:47Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0263": {
+"repo": "kilocode",
+"number": 17063,
+"created": "2026-12-14T17:15:28Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0264": {
+"repo": "kilocode",
+"number": 14088,
+"created": "2026-09-13T13:51:11Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0265": {
+"repo": "kilocode",
+"number": 6937,
+"created": "2026-03-11T13:38:23Z",
+"closed": "2026-06-13T07:23:59Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0266": {
+"repo": "qwen-code",
+"number": 16169,
+"created": "2026-11-02T22:47:26Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0267": {
+"repo": "qwen-code",
+"number": 5759,
+"created": "2026-06-23T08:28:55Z",
+"closed": "2026-06-30T08:06:03Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0268": {
+"repo": "qwen-code",
+"number": 14520,
+"created": "2026-10-18T03:16:00Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0269": {
+"repo": "copilot-cli",
+"number": 5466,
+"created": "2026-11-15T16:48:31Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0270": {
+"repo": "kilocode",
+"number": 11894,
+"created": "2026-07-02T14:05:53Z",
+"closed": "2026-09-01T06:06:15Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0271": {
+"repo": "qwen-code",
+"number": 21829,
+"created": "2026-12-21T22:10:23Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0272": {
+"repo": "t3code",
+"number": 44279,
+"created": "2026-11-27T15:16:17Z",
+"closed": "2026-11-27T17:08:00Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0273": {
+"repo": "copilot-cli",
+"number": 4724,
+"created": "2026-09-04T14:27:38Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0274": {
+"repo": "t3code",
+"number": 44056,
+"created": "2026-11-27T08:11:16Z",
+"closed": "2026-11-27T08:16:04Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0275": {
+"repo": "t3code",
+"number": 13664,
+"created": "2026-09-25T17:01:25Z",
+"closed": "2026-10-11T18:28:27Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0276": {
+"repo": "qwen-code",
+"number": 16160,
+"created": "2026-11-02T18:38:40Z",
+"closed": "2026-11-02T18:49:12Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"N0277": {
+"repo": "t3code",
+"number": 59466,
+"created": "2026-12-18T16:43:46Z",
+"closed": "2026-12-18T17:03:33Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0278": {
+"repo": "kilocode",
+"number": 15605,
+"created": "2026-10-29T15:02:04Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0279": {
+"repo": "copilot-cli",
+"number": 4094,
+"created": "2026-07-11T06:32:02Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0280": {
+"repo": "t3code",
+"number": 61864,
+"created": "2026-12-21T09:19:48Z",
+"closed": "2026-12-21T09:36:23Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0281": {
+"repo": "kilocode",
+"number": 13335,
+"created": "2026-08-23T09:48:40Z",
+"closed": "2026-09-18T15:45:49Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null,
+null
+]
+},
+"N0282": {
+"repo": "t3code",
+"number": 63676,
+"created": "2026-12-23T04:01:55Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0283": {
+"repo": "qwen-code",
+"number": 6144,
+"created": "2026-07-01T21:37:11Z",
+"closed": "2026-07-05T12:27:33Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0284": {
+"repo": "copilot-cli",
+"number": 4907,
+"created": "2026-09-18T20:29:07Z",
+"closed": "2026-12-04T12:15:44Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0285": {
+"repo": "copilot-cli",
+"number": 4506,
+"created": "2026-08-16T08:04:21Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0286": {
+"repo": "kilocode",
+"number": 2285,
+"created": "2025-09-05T07:52:39Z",
+"closed": "2025-09-08T14:34:05Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0287": {
+"repo": "qwen-code",
+"number": 20035,
+"created": "2026-12-11T16:12:10Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0288": {
+"repo": "copilot-cli",
+"number": 3147,
+"created": "2026-05-06T14:51:12Z",
+"closed": "2026-07-08T08:42:04Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0289": {
+"repo": "kilocode",
+"number": 2778,
+"created": "2025-10-04T05:40:21Z",
+"closed": "2025-11-03T15:38:34Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0290": {
+"repo": "kilocode",
+"number": 13939,
+"created": "2026-09-09T04:22:36Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0291": {
+"repo": "kilocode",
+"number": 1970,
+"created": "2025-08-15T15:37:21Z",
+"closed": "2025-12-10T05:06:56Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0292": {
+"repo": "qwen-code",
+"number": 8926,
+"created": "2026-08-11T10:04:22Z",
+"closed": "2026-09-28T09:12:17Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0293": {
+"repo": "kilocode",
+"number": 12769,
+"created": "2026-08-02T01:59:41Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0294": {
+"repo": "t3code",
+"number": 62465,
+"created": "2026-12-21T21:35:38Z",
+"closed": "2026-12-21T22:21:31Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0295": {
+"repo": "copilot-cli",
+"number": 5393,
+"created": "2026-11-09T16:01:18Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0296": {
+"repo": "qwen-code",
+"number": 12091,
+"created": "2026-09-17T10:37:28Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0297": {
+"repo": "kilocode",
+"number": 12196,
+"created": "2026-07-14T04:11:04Z",
+"closed": "2026-09-12T06:06:20Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0298": {
+"repo": "copilot-cli",
+"number": 3152,
+"created": "2026-05-06T15:03:53Z",
+"closed": "2026-07-08T08:41:36Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0299": {
+"repo": "t3code",
+"number": 35911,
+"created": "2026-11-13T03:37:07Z",
+"closed": "2026-12-24T07:35:58Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0300": {
+"repo": "qwen-code",
+"number": 18802,
+"created": "2026-11-30T23:49:01Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0301": {
+"repo": "qwen-code",
+"number": 12257,
+"created": "2026-09-19T14:09:17Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0302": {
+"repo": "t3code",
+"number": 62743,
+"created": "2026-12-22T03:39:50Z",
+"closed": "2026-12-22T04:44:59Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0303": {
+"repo": "kilocode",
+"number": 13985,
+"created": "2026-09-10T04:56:06Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0304": {
+"repo": "kilocode",
+"number": 7984,
+"created": "2026-03-31T10:45:50Z",
+"closed": "2026-03-31T11:13:36Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0305": {
+"repo": "t3code",
+"number": 14566,
+"created": "2026-10-01T08:03:12Z",
+"closed": "2026-10-01T08:07:02Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0306": {
+"repo": "qwen-code",
+"number": 16437,
+"created": "2026-11-06T06:35:36Z",
+"closed": "2026-11-24T04:12:05Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0307": {
+"repo": "t3code",
+"number": 49022,
+"created": "2026-12-04T20:48:16Z",
+"closed": "2026-12-04T20:52:07Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0308": {
+"repo": "copilot-cli",
+"number": 2186,
+"created": "2026-03-20T14:15:08Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0309": {
+"repo": "copilot-cli",
+"number": 4351,
+"created": "2026-08-03T21:02:44Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0310": {
+"repo": "qwen-code",
+"number": 2817,
+"created": "2026-04-02T03:16:34Z",
+"closed": "2026-04-13T10:51:37Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0311": {
+"repo": "qwen-code",
+"number": 6384,
+"created": "2026-07-06T09:29:16Z",
+"closed": "2026-07-10T14:44:33Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0312": {
+"repo": "t3code",
+"number": 38547,
+"created": "2026-11-18T10:24:10Z",
+"closed": "2026-11-18T12:06:15Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0313": {
+"repo": "t3code",
+"number": 12891,
+"created": "2026-09-21T09:11:37Z",
+"closed": "2026-09-25T04:09:42Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0314": {
+"repo": "copilot-cli",
+"number": 2858,
+"created": "2026-04-20T18:54:26Z",
+"closed": "2026-04-23T20:08:47Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0315": {
+"repo": "t3code",
+"number": 54430,
+"created": "2026-12-12T15:52:30Z",
+"closed": "2026-12-12T16:00:41Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0316": {
+"repo": "qwen-code",
+"number": 5656,
+"created": "2026-06-22T15:16:53Z",
+"closed": "2026-06-26T02:11:08Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0317": {
+"repo": "t3code",
+"number": 20222,
+"created": "2026-10-16T11:38:08Z",
+"closed": "2026-10-31T11:25:19Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0318": {
+"repo": "t3code",
+"number": 58592,
+"created": "2026-12-17T12:33:29Z",
+"closed": "2026-12-17T13:09:57Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0319": {
+"repo": "t3code",
+"number": 58598,
+"created": "2026-12-17T12:37:50Z",
+"closed": "2026-12-17T12:46:24Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0320": {
+"repo": "kilocode",
+"number": 15806,
+"created": "2026-11-04T13:05:59Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0321": {
+"repo": "qwen-code",
+"number": 4173,
+"created": "2026-05-15T09:27:18Z",
+"closed": "2026-06-02T06:36:42Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0322": {
+"repo": "kilocode",
+"number": 15471,
+"created": "2026-10-26T07:02:23Z",
+"closed": "2026-10-26T11:07:36Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0323": {
+"repo": "qwen-code",
+"number": 4941,
+"created": "2026-06-10T07:33:14Z",
+"closed": "2026-06-15T11:42:44Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0324": {
+"repo": "qwen-code",
+"number": 1208,
+"created": "2025-12-11T02:20:36Z",
+"closed": "2026-01-19T11:23:24Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0325": {
+"repo": "t3code",
+"number": 27650,
+"created": "2026-10-30T14:49:59Z",
+"closed": "2026-11-06T00:48:53Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0326": {
+"repo": "qwen-code",
+"number": 12579,
+"created": "2026-09-23T22:19:35Z",
+"closed": "2026-10-04T07:19:23Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0327": {
+"repo": "copilot-cli",
+"number": 3154,
+"created": "2026-05-06T15:05:00Z",
+"closed": "2026-07-08T08:38:26Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0328": {
+"repo": "kilocode",
+"number": 8915,
+"created": "2026-04-14T14:54:37Z",
+"closed": "2026-08-07T06:22:23Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0329": {
+"repo": "t3code",
+"number": 5477,
+"created": "2026-08-06T08:04:28Z",
+"closed": "2026-08-15T09:48:36Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0330": {
+"repo": "kilocode",
+"number": 11076,
+"created": "2026-06-10T13:04:24Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0331": {
+"repo": "kilocode",
+"number": 2900,
+"created": "2025-10-10T10:10:26Z",
+"closed": "2025-11-25T22:56:34Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0332": {
+"repo": "kilocode",
+"number": 12615,
+"created": "2026-07-28T19:07:30Z",
+"closed": "2026-10-12T06:10:49Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0333": {
+"repo": "qwen-code",
+"number": 103,
+"created": "2025-07-24T12:27:11Z",
+"closed": "2025-07-24T14:28:06Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0334": {
+"repo": "t3code",
+"number": 57363,
+"created": "2026-12-16T10:55:25Z",
+"closed": "2026-12-24T11:43:42Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0335": {
+"repo": "qwen-code",
+"number": 12597,
+"created": "2026-09-24T04:17:00Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0336": {
+"repo": "kilocode",
+"number": 13317,
+"created": "2026-08-22T01:14:47Z",
+"closed": "2026-09-15T16:53:26Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0337": {
+"repo": "qwen-code",
+"number": 15646,
+"created": "2026-10-26T11:39:43Z",
+"closed": "2026-10-31T18:14:17Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0338": {
+"repo": "qwen-code",
+"number": 4695,
+"created": "2026-06-02T08:49:58Z",
+"closed": "2026-06-28T13:17:04Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0339": {
+"repo": "qwen-code",
+"number": 11810,
+"created": "2026-09-14T05:00:10Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0340": {
+"repo": "kilocode",
+"number": 7054,
+"created": "2026-03-15T07:36:24Z",
+"closed": "2026-04-02T10:13:23Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0341": {
+"repo": "t3code",
+"number": 36982,
+"created": "2026-11-14T23:45:54Z",
+"closed": "2026-11-14T23:49:47Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0342": {
+"repo": "t3code",
+"number": 20219,
+"created": "2026-10-16T11:17:50Z",
+"closed": "2026-10-16T11:20:04Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0343": {
+"repo": "qwen-code",
+"number": 6181,
+"created": "2026-07-02T09:39:02Z",
+"closed": "2026-09-18T04:03:42Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0344": {
+"repo": "copilot-cli",
+"number": 189,
+"created": "2025-10-03T02:46:06Z",
+"closed": "2026-04-06T20:13:35Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0345": {
+"repo": "qwen-code",
+"number": 18769,
+"created": "2026-11-30T15:01:15Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0346": {
+"repo": "copilot-cli",
+"number": 888,
+"created": "2026-01-05T09:46:10Z",
+"closed": "2026-02-25T16:06:49Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0347": {
+"repo": "kilocode",
+"number": 14553,
+"created": "2026-09-25T06:53:31Z",
+"closed": "2026-10-02T10:00:14Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0348": {
+"repo": "copilot-cli",
+"number": 3314,
+"created": "2026-05-14T06:50:57Z",
+"closed": "2026-05-14T19:37:06Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0349": {
+"repo": "t3code",
+"number": 21569,
+"created": "2026-10-19T07:43:53Z",
+"closed": "2026-10-26T03:10:35Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0350": {
+"repo": "t3code",
+"number": 36410,
+"created": "2026-11-13T21:58:39Z",
+"closed": "2026-11-13T22:34:45Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0351": {
+"repo": "qwen-code",
+"number": 16159,
+"created": "2026-11-02T18:35:43Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0352": {
+"repo": "copilot-cli",
+"number": 2474,
+"created": "2026-04-02T06:49:53Z",
+"closed": "2026-11-15T09:56:07Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0353": {
+"repo": "copilot-cli",
+"number": 5722,
+"created": "2026-12-10T06:00:27Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0354": {
+"repo": "t3code",
+"number": 57414,
+"created": "2026-12-16T12:03:27Z",
+"closed": "2026-12-24T03:31:15Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0355": {
+"repo": "qwen-code",
+"number": 15486,
+"created": "2026-10-24T23:18:35Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0356": {
+"repo": "kilocode",
+"number": 13323,
+"created": "2026-08-22T08:05:41Z",
+"closed": "2026-08-28T08:10:57Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0357": {
+"repo": "qwen-code",
+"number": 21847,
+"created": "2026-12-22T03:10:19Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0358": {
+"repo": "copilot-cli",
+"number": 4571,
+"created": "2026-08-23T11:16:22Z",
+"closed": "2026-10-29T09:42:53Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0359": {
+"repo": "qwen-code",
+"number": 3017,
+"created": "2026-04-08T09:49:17Z",
+"closed": "2026-05-06T06:09:09Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null,
+null,
+null,
+null
+]
+},
+"N0360": {
+"repo": "copilot-cli",
+"number": 5535,
+"created": "2026-11-20T04:05:12Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0361": {
+"repo": "t3code",
+"number": 35724,
+"created": "2026-11-13T00:28:44Z",
+"closed": "2026-11-13T01:06:55Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0362": {
+"repo": "kilocode",
+"number": 12793,
+"created": "2026-08-03T09:20:42Z",
+"closed": "2026-08-03T09:32:27Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0363": {
+"repo": "copilot-cli",
+"number": 714,
+"created": "2025-12-04T01:58:31Z",
+"closed": "2026-04-06T23:39:06Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0364": {
+"repo": "qwen-code",
+"number": 16340,
+"created": "2026-11-04T19:37:42Z",
+"closed": "2026-11-04T22:44:26Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0365": {
+"repo": "copilot-cli",
+"number": 5205,
+"created": "2026-10-20T13:32:48Z",
+"closed": "2026-10-30T04:06:42Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0366": {
+"repo": "kilocode",
+"number": 14372,
+"created": "2026-09-21T20:06:44Z",
+"closed": "2026-11-09T10:35:31Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0367": {
+"repo": "copilot-cli",
+"number": 2980,
+"created": "2026-04-26T19:01:32Z",
+"closed": "2026-09-22T10:12:59Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0368": {
+"repo": "qwen-code",
+"number": 6487,
+"created": "2026-07-07T20:28:50Z",
+"closed": "2026-08-07T17:03:07Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0369": {
+"repo": "qwen-code",
+"number": 17251,
+"created": "2026-11-14T13:33:33Z",
+"closed": "2026-11-25T05:20:18Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0370": {
+"repo": "qwen-code",
+"number": 14278,
+"created": "2026-10-15T08:47:24Z",
+"closed": "2026-10-15T12:57:50Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0371": {
+"repo": "copilot-cli",
+"number": 4643,
+"created": "2026-08-27T22:22:14Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0372": {
+"repo": "t3code",
+"number": 61975,
+"created": "2026-12-21T12:05:57Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0373": {
+"repo": "t3code",
+"number": 15347,
+"created": "2026-10-03T21:51:19Z",
+"closed": "2026-10-08T06:55:38Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0374": {
+"repo": "t3code",
+"number": 37531,
+"created": "2026-11-16T06:31:20Z",
+"closed": "2026-11-16T08:46:43Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0375": {
+"repo": "kilocode",
+"number": 271,
+"created": "2025-04-25T09:35:16Z",
+"closed": "2025-05-07T00:45:53Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0376": {
+"repo": "copilot-cli",
+"number": 1792,
+"created": "2026-03-03T01:33:01Z",
+"closed": "2026-04-06T16:26:59Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"N0377": {
+"repo": "qwen-code",
+"number": 2051,
+"created": "2026-03-03T01:58:25Z",
+"closed": "2026-03-13T08:46:57Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0378": {
+"repo": "copilot-cli",
+"number": 3148,
+"created": "2026-05-06T14:51:43Z",
+"closed": "2026-07-08T08:38:06Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0379": {
+"repo": "qwen-code",
+"number": 13113,
+"created": "2026-09-30T13:29:44Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0380": {
+"repo": "qwen-code",
+"number": 17914,
+"created": "2026-11-20T06:27:00Z",
+"closed": "2026-12-25T02:55:57Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0381": {
+"repo": "copilot-cli",
+"number": 5560,
+"created": "2026-11-23T23:36:16Z",
+"closed": "2026-11-24T19:19:35Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0382": {
+"repo": "kilocode",
+"number": 14915,
+"created": "2026-10-08T00:35:05Z",
+"closed": "2026-10-08T06:52:24Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0383": {
+"repo": "copilot-cli",
+"number": 5775,
+"created": "2026-12-16T15:16:28Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0384": {
+"repo": "qwen-code",
+"number": 18250,
+"created": "2026-11-24T11:23:22Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0385": {
+"repo": "qwen-code",
+"number": 13232,
+"created": "2026-10-02T13:57:41Z",
+"closed": "2026-10-30T16:51:01Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0386": {
+"repo": "copilot-cli",
+"number": 2333,
+"created": "2026-03-26T23:17:18Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0387": {
+"repo": "copilot-cli",
+"number": 5292,
+"created": "2026-10-29T19:18:17Z",
+"closed": "2026-12-17T09:50:06Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0388": {
+"repo": "kilocode",
+"number": 3538,
+"created": "2025-11-05T21:26:16Z",
+"closed": "2026-02-23T17:08:40Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0389": {
+"repo": "qwen-code",
+"number": 16557,
+"created": "2026-11-07T17:43:05Z",
+"closed": "2026-12-17T05:25:25Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0390": {
+"repo": "copilot-cli",
+"number": 1874,
+"created": "2026-03-06T18:38:56Z",
+"closed": "2026-03-27T04:11:16Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0391": {
+"repo": "qwen-code",
+"number": 14279,
+"created": "2026-10-15T08:47:59Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0392": {
+"repo": "kilocode",
+"number": 9774,
+"created": "2026-05-01T18:53:18Z",
+"closed": "2026-05-05T13:19:05Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0393": {
+"repo": "copilot-cli",
+"number": 946,
+"created": "2026-01-13T05:51:21Z",
+"closed": "2026-01-13T05:54:43Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0394": {
+"repo": "qwen-code",
+"number": 21805,
+"created": "2026-12-21T16:38:04Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"N0395": {
+"repo": "copilot-cli",
+"number": 5317,
+"created": "2026-11-01T20:00:10Z",
+"closed": "2026-12-14T09:45:28Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0396": {
+"repo": "copilot-cli",
+"number": 2172,
+"created": "2026-03-19T17:48:43Z",
+"closed": "2026-09-26T10:29:25Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0397": {
+"repo": "t3code",
+"number": 1584,
+"created": "2026-03-30T19:21:21Z",
+"closed": "2026-04-25T21:20:16Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"N0398": {
+"repo": "qwen-code",
+"number": 11645,
+"created": "2026-09-11T09:05:17Z",
+"closed": "2026-09-11T09:36:38Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"N0399": {
+"repo": "copilot-cli",
+"number": 3598,
+"created": "2026-05-31T09:34:27Z",
+"closed": "2026-05-31T09:35:33Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"N0400": {
+"repo": "kilocode",
+"number": 2185,
+"created": "2025-08-28T13:14:22Z",
+"closed": "2025-08-28T13:25:27Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+}
+}

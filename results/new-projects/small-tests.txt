@@ -1,0 +1,6 @@
+four [23, 7, 38]
+without copilot-cli [27, 8, 43]
+without kilocode [18, -3, 37]
+without qwen-code [14, -3, 31]
+without t3code [34, 13, 52]
+permutation, summed counts, one-sided p 0.01438

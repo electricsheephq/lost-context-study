@@ -1,0 +1,388 @@
+[
+ {
+  "repository": "electricsheephq/lcm-x",
+  "ids": [
+   "F0426",
+   "F0923"
+  ],
+  "certainty": "stated in the reports",
+  "shared_bug": "Delegated child: when the pre-compaction store fails for a non-lock reason (disk I/O, disk full), the compaction still runs and the rows it drops are lost."
+ },
+ {
+  "repository": "electricsheephq/lcm-x",
+  "ids": [
+   "F0116",
+   "F1100",
+   "F1058"
+  ],
+  "certainty": "stated in the reports",
+  "shared_bug": "A count-protected or oversized fresh tail, not aware of tokens or window size, leaves no eligible backlog. Compaction no-ops forever until the provider hard limit."
+ },
+ {
+  "repository": "electricsheephq/lcm-x",
+  "ids": [
+   "F0167",
+   "F0771"
+  ],
+  "certainty": "stated in the reports",
+  "shared_bug": "Duplicate row runs already written to the store by earlier builds after a compaction need the same operator-gated, mark-not-delete repair."
+ },
+ {
+  "repository": "electricsheephq/lcm-x",
+  "ids": [
+   "F0001",
+   "F0535"
+  ],
+  "certainty": "same symptom, cause not shown",
+  "shared_bug": "Flaky CI tests: user turns go missing once after compaction plus resume, under load, and do not reproduce locally."
+ },
+ {
+  "repository": "electricsheephq/lcm-x",
+  "ids": [
+   "F0466",
+   "F1034"
+  ],
+  "certainty": "same symptom and same cause",
+  "shared_bug": "A rotation after a survival fit persists no compaction commit proof, so the child session loses the carried source ranges and cannot map or cover the parent's rows. Later compactions stay stuck."
+ },
+ {
+  "repository": "electricsheephq/lcm-x",
+  "ids": [
+   "F0285",
+   "F0859"
+  ],
+  "certainty": "same symptom and same cause",
+  "shared_bug": "The gateway's pre-turn (hygiene) compaction outlasts the host's bounded wait and holds the compression lock, so in-turn compression is skipped and the turn goes to the provider uncompressed."
+ },
+ {
+  "repository": "electricsheephq/lcm-x",
+  "ids": [
+   "F0007",
+   "F0065"
+  ],
+  "certainty": "same symptom and same cause",
+  "shared_bug": "In a sole-user tool loop, a pass that cannot make progress arms a 600 s hold that blocks compaction until the 0.85 survival ceiling."
+ },
+ {
+  "repository": "electricsheephq/lcm-x",
+  "ids": [
+   "F0940",
+   "F0214"
+  ],
+  "certainty": "same symptom and same cause",
+  "shared_bug": "The leaf's messages are matched to stored rows on their own instead of through the whole-list map, so repeated content binds to the wrong stored copy. Publication is then refused after the paid summary call."
+ },
+ {
+  "repository": "electricsheephq/lcm-x",
+  "ids": [
+   "F0352",
+   "F0079"
+  ],
+  "certainty": "same symptom and same cause",
+  "shared_bug": "After a compaction stored its summaries but its result was discarded, the already covered rows come back. The committed-replay recognition needs a row-for-row match, so compaction stalls until the survival cut."
+ },
+ {
+  "repository": "lossless-claw",
+  "ids": [
+   "F0139",
+   "F0819"
+  ],
+  "certainty": "stated in the reports",
+  "shared_bug": "Session file rotation (e.g. after /reset) leaves bootstrap() on the stale sessionFilePath. Reconcile finds no overlap, the bootstrap state is never updated, nothing is ingested and compaction never triggers."
+ },
+ {
+  "repository": "lossless-claw",
+  "ids": [
+   "F1047",
+   "F0064"
+  ],
+  "certainty": "same symptom and same cause",
+  "shared_bug": "LCM's plugin completion path uses pi-ai's static Copilot baseUrl (api.individual.githubcopilot.com) instead of deriving it from the token's proxy-ep field. Enterprise users get 421 Misdirected Request and summaries fall back to truncation."
+ },
+ {
+  "repository": "lossless-claw",
+  "ids": [
+   "F1032",
+   "F0729"
+  ],
+  "certainty": "same symptom and same cause",
+  "shared_bug": "Cache-aware compaction defers work indefinitely while the prompt cache stays 'hot', so compaction debt never drains in active sessions and context grows."
+ },
+ {
+  "repository": "lossless-claw",
+  "ids": [
+   "F0154",
+   "F0504"
+  ],
+  "certainty": "same symptom and same cause",
+  "shared_bug": "Deferred compaction debt is drained only through a conversation's own live turn or session, so conversations that never run again keep conversation_compaction_maintenance.pending=1 forever."
+ },
+ {
+  "repository": "lossless-claw",
+  "ids": [
+   "F0939",
+   "F0305"
+  ],
+  "certainty": "same symptom, cause not shown",
+  "shared_bug": "The host decides compaction is required, but lossless-claw returns the no-op 'already under target'; the host treats that as failure and the turn aborts."
+ },
+ {
+  "repository": "codex",
+  "ids": [
+   "F0366",
+   "F0330",
+   "F0174",
+   "F0811"
+  ],
+  "certainty": "same symptom, cause not shown",
+  "shared_bug": "The remote compaction request to /responses/compact fails at transport level, and the thread usually cannot continue afterwards."
+ },
+ {
+  "repository": "codex",
+  "ids": [
+   "F1070",
+   "F0245"
+  ],
+  "certainty": "same symptom, cause not shown",
+  "shared_bug": "Remote compaction runs into the client timeout, which is reported as a child-process timeout, and the session cannot continue."
+ },
+ {
+  "repository": "codex",
+  "ids": [
+   "F0623",
+   "F0002",
+   "F1074"
+  ],
+  "certainty": "same symptom, cause not shown",
+  "shared_bug": "After automatic compaction the continuation has only rules/environment context, loses the active task and asks the user to state it again."
+ },
+ {
+  "repository": "gemini-cli",
+  "ids": [
+   "F0090",
+   "F0950"
+  ],
+  "certainty": "same symptom and same cause",
+  "shared_bug": "/compress on a long history sends a maxOutputTokens value above the model limit, so the API rejects the request."
+ },
+ {
+  "repository": "gemini-cli",
+  "ids": [
+   "F0640",
+   "F0399"
+  ],
+  "certainty": "stated in the reports",
+  "shared_bug": "Conversation context is lost when the CLI automatically switches from gemini-2.5-pro to gemini-2.5-flash."
+ },
+ {
+  "repository": "gemini-cli",
+  "ids": [
+   "F0145",
+   "F0307",
+   "F0200"
+  ],
+  "certainty": "same symptom, cause not shown",
+  "shared_bug": "Automatic compression does not reduce the context enough, so it triggers again and again without backing off."
+ },
+ {
+  "repository": "openclaw",
+  "ids": [
+   "F1088",
+   "F0488"
+  ],
+  "certainty": "stated in the reports",
+  "shared_bug": "Tool results are intermittently not written to session history, so transcript repair inserts a synthetic error result and the agent does not reply."
+ },
+ {
+  "repository": "openclaw",
+  "ids": [
+   "F0452",
+   "F0710"
+  ],
+  "certainty": "same symptom, cause not shown",
+  "shared_bug": "On context overflow, auto-compaction is reported as never running, with compactionAttempts=0, and the session is stuck. WEAK pair."
+ },
+ {
+  "repository": "cline",
+  "ids": [
+   "F0188",
+   "F0008"
+  ],
+  "certainty": "stated in the reports",
+  "shared_bug": "Language model dropdown missing plus 400 Bad Request at 167k/128k tokens via the Copilot / VS Code LM API. This is one report filed twice."
+ },
+ {
+  "repository": "cline",
+  "ids": [
+   "F0920",
+   "F0754"
+  ],
+  "certainty": "same symptom and same cause",
+  "shared_bug": "/compact (alias of /smol, also behind the compact button) is read by the model as a request for a shorter or 'more compact' answer, so the context is not condensed."
+ },
+ {
+  "repository": "cline",
+  "ids": [
+   "F1035",
+   "F0025"
+  ],
+  "certainty": "stated in the reports",
+  "shared_bug": "Continuing after an aborted turn copies all messages into a new sessionId with no parent/lineage, so one conversation shows as several root entries in History."
+ },
+ {
+  "repository": "cline",
+  "ids": [
+   "F0524",
+   "F0177"
+  ],
+  "certainty": "same symptom, cause not shown",
+  "shared_bug": "VS Code extension 3.32.x: conversations vanish from the History list, attributed to a corrupted or incomplete taskHistory.json index while task data usually remains on disk."
+ },
+ {
+  "repository": "cline",
+  "ids": [
+   "F0176",
+   "F0046"
+  ],
+  "certainty": "same symptom, cause not shown",
+  "shared_bug": "Auto-compaction does not trigger for local models although a context window is configured; a 128k default is used as the budget instead."
+ },
+ {
+  "repository": "opencode",
+  "ids": [
+   "F0303",
+   "F0239"
+  ],
+  "certainty": "same symptom and same cause",
+  "shared_bug": "Once history exceeds a provider's per-request image count, every full-history request fails, including /compact, because the images are re-sent and the image-count error does not lead to compaction without images."
+ },
+ {
+  "repository": "goose",
+  "ids": [
+   "F0023",
+   "F1061"
+  ],
+  "certainty": "stated in the reports",
+  "shared_bug": "A context-overflow error delivered inside an OpenAI-compatible SSE stream (HTTP 200, then an error frame) is mapped to ServerError instead of ContextLengthExceeded, so reactive compaction never runs."
+ },
+ {
+  "repository": "goose",
+  "ids": [
+   "F0884",
+   "F0664"
+  ],
+  "certainty": "stated in the reports",
+  "shared_bug": "save_compacted_conversation runs a quadratic per-message lookup with no (session_id, message_id) index inside BEGIN IMMEDIATE, holding the SQLite write lock for minutes, so other sessions fail with \"database is locked\"."
+ },
+ {
+  "repository": "goose",
+  "ids": [
+   "F0986",
+   "F1091"
+  ],
+  "certainty": "same symptom and same cause",
+  "shared_bug": "The hyphenated gateway alias goose-gpt-6-1-sol is not recognized, so one-shot calls such as compaction send reasoning.effort \"none\" and get HTTP 400."
+ },
+ {
+  "repository": "goose",
+  "ids": [
+   "F0037",
+   "F0259"
+  ],
+  "certainty": "stated in the reports",
+  "shared_bug": "goose resolves the wrong context limit for a custom provider/local model, so the auto-compaction threshold is computed against the wrong number and does not fire before the server's real limit. Both were closed into the unified context-limit resolution issue #10966."
+ },
+ {
+  "repository": "claude-code",
+  "ids": [
+   "F1075",
+   "F0110",
+   "F0266",
+   "F0961"
+  ],
+  "certainty": "same symptom, cause not shown",
+  "shared_bug": "Compaction itself fails with 'Conversation too long' once the conversation is at or over the context limit, so the session cannot be compacted."
+ },
+ {
+  "repository": "claude-code",
+  "ids": [
+   "F0373",
+   "F0938"
+  ],
+  "certainty": "same symptom, cause not shown",
+  "shared_bug": "Context compaction clears the terminal, so earlier output can no longer be reached by scrolling back."
+ },
+ {
+  "repository": "pi",
+  "ids": [
+   "F0369",
+   "F0689",
+   "F0390"
+  ],
+  "certainty": "stated in the reports",
+  "shared_bug": "The compaction summarization request is not bounded to the model's context window (serializeConversation passes thinking and other text in full), so it overflows and the session can never be compacted."
+ },
+ {
+  "repository": "pi",
+  "ids": [
+   "F0467",
+   "F0827"
+  ],
+  "certainty": "same symptom and same cause",
+  "shared_bug": "After switching from a larger-context to a smaller-context model, compaction sends the whole history to the smaller model and overflows it."
+ },
+ {
+  "repository": "pi",
+  "ids": [
+   "F0867",
+   "F0534"
+  ],
+  "certainty": "same symptom and same cause",
+  "shared_bug": "The provider stop reason model_context_window_exceeded is not handled, so pi throws 'Unhandled stop reason' instead of starting overflow recovery."
+ },
+ {
+  "repository": "pi",
+  "ids": [
+   "F0490",
+   "F0341"
+  ],
+  "certainty": "same symptom and same cause",
+  "shared_bug": "Race on the shared _autoCompactionAbortController field: one compaction run clears it while another is awaiting, and reading .signal then throws."
+ },
+ {
+  "repository": "pi",
+  "ids": [
+   "F0168",
+   "F0183"
+  ],
+  "certainty": "stated in the reports",
+  "shared_bug": "Turn-prefix summarization sends reasoning effort 'none' to gpt-5 family models, which reject it with a 400."
+ },
+ {
+  "repository": "pi",
+  "ids": [
+   "F1060",
+   "F0728"
+  ],
+  "certainty": "same symptom and same cause",
+  "shared_bug": "Compaction summary requests omit the configured transport, so 'transport: sse' is ignored and the WebSocket path can be used."
+ },
+ {
+  "repository": "pi",
+  "ids": [
+   "F0870",
+   "F0482"
+  ],
+  "certainty": "same symptom and same cause",
+  "shared_bug": "Threshold compaction is checked only after the whole agent run ends, so a long tool-calling run grows past the threshold without compacting."
+ },
+ {
+  "repository": "pi",
+  "ids": [
+   "F0486",
+   "F0376"
+  ],
+  "certainty": "same symptom and same cause",
+  "shared_bug": "When trailing tool results exceed keepRecentTokens, cut-point selection finds no valid cut and compaction does nothing instead of falling back to the latest safe boundary."
+ }
+]

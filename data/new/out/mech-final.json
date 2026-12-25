@@ -1,0 +1,224 @@
+{
+"N0003": {
+"mechanism": "never_started"
+},
+"N0004": {
+"mechanism": "attempt_failed"
+},
+"N0010": {
+"mechanism": "attempt_failed"
+},
+"N0022": {
+"mechanism": "attempt_failed"
+},
+"N0028": {
+"mechanism": "attempt_failed"
+},
+"N0029": {
+"mechanism": "freed_too_little"
+},
+"N0037": {
+"mechanism": "attempt_failed"
+},
+"N0049": {
+"mechanism": "never_started"
+},
+"N0053": {
+"mechanism": "attempt_failed"
+},
+"N0055": {
+"mechanism": "freed_too_little"
+},
+"N0059": {
+"mechanism": "looped"
+},
+"N0060": {
+"mechanism": "never_started"
+},
+"N0064": {
+"mechanism": "attempt_failed"
+},
+"N0076": {
+"mechanism": "looped"
+},
+"N0079": {
+"mechanism": "freed_too_little"
+},
+"N0086": {
+"mechanism": "never_started"
+},
+"N0098": {
+"mechanism": "never_started"
+},
+"N0102": {
+"mechanism": "looped"
+},
+"N0104": {
+"mechanism": "attempt_failed"
+},
+"N0108": {
+"mechanism": "attempt_failed"
+},
+"N0111": {
+"mechanism": "attempt_failed"
+},
+"N0113": {
+"mechanism": "attempt_failed"
+},
+"N0115": {
+"mechanism": "attempt_failed"
+},
+"N0129": {
+"mechanism": "freed_too_little"
+},
+"N0131": {
+"mechanism": "hung"
+},
+"N0140": {
+"mechanism": "attempt_failed"
+},
+"N0141": {
+"mechanism": "never_started"
+},
+"N0143": {
+"mechanism": "never_started"
+},
+"N0146": {
+"mechanism": "attempt_failed"
+},
+"N0151": {
+"mechanism": "freed_too_little"
+},
+"N0155": {
+"mechanism": "never_started"
+},
+"N0158": {
+"mechanism": "freed_too_little"
+},
+"N0159": {
+"mechanism": "never_started"
+},
+"N0162": {
+"mechanism": "never_started"
+},
+"N0164": {
+"mechanism": "looped"
+},
+"N0165": {
+"mechanism": "attempt_failed"
+},
+"N0169": {
+"mechanism": "looped"
+},
+"N0171": {
+"mechanism": "freed_too_little"
+},
+"N0175": {
+"mechanism": "attempt_failed"
+},
+"N0182": {
+"mechanism": "looped"
+},
+"N0193": {
+"mechanism": "attempt_failed"
+},
+"N0195": {
+"mechanism": "attempt_failed"
+},
+"N0197": {
+"mechanism": "looped"
+},
+"N0202": {
+"mechanism": "attempt_failed"
+},
+"N0205": {
+"mechanism": "attempt_failed"
+},
+"N0206": {
+"mechanism": "never_started"
+},
+"N0214": {
+"mechanism": "looped"
+},
+"N0217": {
+"mechanism": "never_started"
+},
+"N0222": {
+"mechanism": "hung"
+},
+"N0223": {
+"mechanism": "attempt_failed"
+},
+"N0225": {
+"mechanism": "freed_too_little"
+},
+"N0241": {
+"mechanism": "looped"
+},
+"N0246": {
+"mechanism": "never_started"
+},
+"N0247": {
+"mechanism": "attempt_failed"
+},
+"N0260": {
+"mechanism": "attempt_failed"
+},
+"N0261": {
+"mechanism": "looped"
+},
+"N0264": {
+"mechanism": "attempt_failed"
+},
+"N0293": {
+"mechanism": "freed_too_little"
+},
+"N0297": {
+"mechanism": "never_started"
+},
+"N0307": {
+"mechanism": "never_started"
+},
+"N0319": {
+"mechanism": "never_started"
+},
+"N0320": {
+"mechanism": "attempt_failed"
+},
+"N0330": {
+"mechanism": "freed_too_little"
+},
+"N0332": {
+"mechanism": "looped"
+},
+"N0334": {
+"mechanism": "attempt_failed"
+},
+"N0336": {
+"mechanism": "looped"
+},
+"N0341": {
+"mechanism": "looped"
+},
+"N0349": {
+"mechanism": "attempt_failed"
+},
+"N0365": {
+"mechanism": "attempt_failed"
+},
+"N0366": {
+"mechanism": "never_started"
+},
+"N0382": {
+"mechanism": "attempt_failed"
+},
+"N0387": {
+"mechanism": "attempt_failed"
+},
+"N0392": {
+"mechanism": "freed_too_little"
+},
+"N0396": {
+"mechanism": "hung"
+}
+}

@@ -1,0 +1,290 @@
+[
+ {
+  "rank": 7,
+  "kind": "repeated_in_store",
+  "strict": "after too",
+  "pairs": 2,
+  "more": [
+   "missing",
+   "stored_twice"
+  ],
+  "less": [],
+  "level1": [
+   "missing"
+  ],
+  "after": [
+   "missing"
+  ]
+ },
+ {
+  "rank": 10,
+  "kind": "repeated_in_store",
+  "strict": "after too",
+  "pairs": 3,
+  "more": [
+   "missing"
+  ],
+  "less": [
+   "never_stored",
+   "not_stored"
+  ],
+  "level1": [
+   "missing"
+  ],
+  "after": [
+   "missing",
+   "never_stored",
+   "not_stored"
+  ]
+ },
+ {
+  "rank": 13,
+  "kind": "repeated_in_store",
+  "strict": "caught",
+  "pairs": 12,
+  "more": [
+   "missing",
+   "out_of_order",
+   "stored_twice"
+  ],
+  "less": [],
+  "level1": [
+   "missing",
+   "out_of_order"
+  ],
+  "after": []
+ },
+ {
+  "rank": 19,
+  "kind": "repeated_in_store",
+  "strict": "after too",
+  "pairs": 11,
+  "more": [],
+  "less": [],
+  "level1": [],
+  "after": [
+   "missing",
+   "result_without_call",
+   "stored_twice"
+  ]
+ },
+ {
+  "rank": 21,
+  "kind": "missing_from_store",
+  "strict": "after only",
+  "pairs": 13,
+  "more": [],
+  "less": [],
+  "level1": [],
+  "after": [
+   "missing",
+   "stored_twice"
+  ]
+ },
+ {
+  "rank": 30,
+  "kind": "missing_from_prompt",
+  "strict": "quiet",
+  "pairs": 0,
+  "more": [],
+  "less": [],
+  "level1": [],
+  "after": []
+ },
+ {
+  "rank": 34,
+  "kind": "missing_from_prompt",
+  "strict": "after too",
+  "pairs": 3,
+  "more": [],
+  "less": [],
+  "level1": [],
+  "after": [
+   "out_of_order"
+  ]
+ },
+ {
+  "rank": 35,
+  "kind": "repeated_in_store",
+  "strict": "after too",
+  "pairs": 12,
+  "more": [
+   "missing",
+   "stored_twice"
+  ],
+  "less": [],
+  "level1": [
+   "missing"
+  ],
+  "after": [
+   "missing"
+  ]
+ },
+ {
+  "rank": 41,
+  "kind": "missing_from_store",
+  "strict": "after too",
+  "pairs": 68,
+  "more": [
+   "never_stored",
+   "not_stored"
+  ],
+  "less": [
+   "missing"
+  ],
+  "level1": [
+   "not_stored"
+  ],
+  "after": [
+   "missing",
+   "never_stored",
+   "not_stored"
+  ]
+ },
+ {
+  "rank": 42,
+  "kind": "repeated_in_store",
+  "strict": "caught",
+  "pairs": 20,
+  "more": [
+   "missing",
+   "stored_twice"
+  ],
+  "less": [],
+  "level1": [
+   "missing"
+  ],
+  "after": []
+ },
+ {
+  "rank": 43,
+  "kind": "repeated_in_store",
+  "strict": "after too",
+  "pairs": 9,
+  "more": [
+   "missing",
+   "stored_twice"
+  ],
+  "less": [],
+  "level1": [
+   "missing"
+  ],
+  "after": [
+   "missing",
+   "not_stored",
+   "out_of_order",
+   "shown_twice",
+   "stored_twice"
+  ]
+ },
+ {
+  "rank": 46,
+  "kind": "repeated_in_store",
+  "strict": "caught",
+  "pairs": 15,
+  "more": [
+   "missing",
+   "stored_twice"
+  ],
+  "less": [],
+  "level1": [],
+  "after": []
+ },
+ {
+  "rank": 47,
+  "kind": "missing_from_prompt",
+  "strict": "quiet",
+  "pairs": 0,
+  "more": [],
+  "less": [],
+  "level1": [],
+  "after": []
+ },
+ {
+  "rank": 55,
+  "kind": "missing_from_prompt",
+  "strict": "after too",
+  "pairs": 52,
+  "more": [
+   "missing",
+   "out_of_order"
+  ],
+  "less": [
+   "missing"
+  ],
+  "level1": [
+   "missing",
+   "out_of_order"
+  ],
+  "after": [
+   "missing"
+  ]
+ },
+ {
+  "rank": 58,
+  "kind": "repeated_in_store",
+  "strict": "caught",
+  "pairs": 10,
+  "more": [
+   "missing",
+   "stored_twice"
+  ],
+  "less": [],
+  "level1": [],
+  "after": []
+ },
+ {
+  "rank": 63,
+  "kind": "repeated_in_store",
+  "strict": "quiet",
+  "pairs": 1,
+  "more": [],
+  "less": [],
+  "level1": [],
+  "after": []
+ },
+ {
+  "rank": 71,
+  "kind": "missing_from_store",
+  "strict": "after only",
+  "pairs": 14,
+  "more": [],
+  "less": [],
+  "level1": [],
+  "after": [
+   "missing"
+  ]
+ },
+ {
+  "rank": 72,
+  "kind": "missing_from_store",
+  "strict": "caught",
+  "pairs": 5,
+  "more": [
+   "out_of_order",
+   "shown_and_summarized"
+  ],
+  "less": [],
+  "level1": [
+   "missing",
+   "out_of_order"
+  ],
+  "after": []
+ },
+ {
+  "rank": 74,
+  "kind": "repeated_in_store",
+  "strict": "after too",
+  "pairs": 16,
+  "more": [
+   "missing"
+  ],
+  "less": [],
+  "level1": [
+   "missing"
+  ],
+  "after": [
+   "missing"
+  ]
+ }
+]

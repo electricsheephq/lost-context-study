@@ -1,0 +1,1037 @@
+[
+{
+"number": 29,
+"created": "2025-09-26T00:03:05Z",
+"terms": [
+"\"context window\""
+]
+},
+{
+"number": 189,
+"created": "2025-10-03T02:46:06Z",
+"terms": [
+"compact"
+]
+},
+{
+"number": 234,
+"created": "2025-10-07T05:51:09Z",
+"terms": [
+"compact"
+]
+},
+{
+"number": 332,
+"created": "2025-10-16T16:51:49Z",
+"terms": [
+"\"message history\""
+]
+},
+{
+"number": 646,
+"created": "2025-11-23T10:18:48Z",
+"terms": [
+"\"context window\""
+]
+},
+{
+"number": 714,
+"created": "2025-12-04T01:58:31Z",
+"terms": [
+"\"session history\""
+]
+},
+{
+"number": 888,
+"created": "2026-01-05T09:46:10Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 893,
+"created": "2026-01-06T11:05:44Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 946,
+"created": "2026-01-13T05:51:21Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 947,
+"created": "2026-01-13T05:53:14Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 1130,
+"created": "2026-01-26T23:22:41Z",
+"terms": [
+"\"context window\""
+]
+},
+{
+"number": 1138,
+"created": "2026-01-27T11:13:47Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 1245,
+"created": "2026-02-02T02:05:45Z",
+"terms": [
+"compact"
+]
+},
+{
+"number": 1423,
+"created": "2026-02-12T13:18:36Z",
+"terms": [
+"\"context window\""
+]
+},
+{
+"number": 1571,
+"created": "2026-02-20T18:20:26Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 1614,
+"created": "2026-02-22T19:18:52Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 1688,
+"created": "2026-02-25T19:25:50Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 1735,
+"created": "2026-02-28T08:37:22Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 1757,
+"created": "2026-03-02T01:50:01Z",
+"terms": [
+"\"context window\""
+]
+},
+{
+"number": 1761,
+"created": "2026-03-02T10:34:31Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 1791,
+"created": "2026-03-03T01:32:48Z",
+"terms": [
+"\"session history\""
+]
+},
+{
+"number": 1792,
+"created": "2026-03-03T01:33:01Z",
+"terms": [
+"\"session history\""
+]
+},
+{
+"number": 1804,
+"created": "2026-03-03T14:40:37Z",
+"terms": [
+"\"session history\""
+]
+},
+{
+"number": 1851,
+"created": "2026-03-05T16:02:33Z",
+"terms": [
+"\"context window\""
+]
+},
+{
+"number": 1874,
+"created": "2026-03-06T18:38:56Z",
+"terms": [
+"\"conversation history\""
+]
+},
+{
+"number": 1915,
+"created": "2026-03-08T22:45:46Z",
+"terms": [
+"\"session history\""
+]
+},
+{
+"number": 1944,
+"created": "2026-03-10T05:54:53Z",
+"terms": [
+"\"conversation history\""
+]
+},
+{
+"number": 1953,
+"created": "2026-03-10T15:32:43Z",
+"terms": [
+"\"context window\""
+]
+},
+{
+"number": 1957,
+"created": "2026-03-10T18:49:20Z",
+"terms": [
+"\"context window\""
+]
+},
+{
+"number": 2008,
+"created": "2026-03-12T21:11:46Z",
+"terms": [
+"compact"
+]
+},
+{
+"number": 2032,
+"created": "2026-03-14T10:33:39Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 2048,
+"created": "2026-03-15T10:16:53Z",
+"terms": [
+"\"session history\""
+]
+},
+{
+"number": 2068,
+"created": "2026-03-16T08:17:04Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 2137,
+"created": "2026-03-18T19:22:20Z",
+"terms": [
+"compact"
+]
+},
+{
+"number": 2162,
+"created": "2026-03-19T09:52:56Z",
+"terms": [
+"\"session history\""
+]
+},
+{
+"number": 2172,
+"created": "2026-03-19T17:48:43Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 2186,
+"created": "2026-03-20T14:15:08Z",
+"terms": [
+"\"session history\""
+]
+},
+{
+"number": 2333,
+"created": "2026-03-26T23:17:18Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 2405,
+"created": "2026-03-30T17:30:48Z",
+"terms": [
+"\"message history\""
+]
+},
+{
+"number": 2474,
+"created": "2026-04-02T06:49:53Z",
+"terms": [
+"\"context window\""
+]
+},
+{
+"number": 2500,
+"created": "2026-04-03T09:37:32Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 2553,
+"created": "2026-04-07T13:35:34Z",
+"terms": [
+"compact",
+"compacting"
+]
+},
+{
+"number": 2558,
+"created": "2026-04-07T15:45:27Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 2785,
+"created": "2026-04-17T01:36:17Z",
+"terms": [
+"\"context window\""
+]
+},
+{
+"number": 2808,
+"created": "2026-04-17T20:17:26Z",
+"terms": [
+"\"context window\""
+]
+},
+{
+"number": 2858,
+"created": "2026-04-20T18:54:26Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 2861,
+"created": "2026-04-20T21:15:31Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 2895,
+"created": "2026-04-22T12:23:31Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 2899,
+"created": "2026-04-22T15:38:09Z",
+"terms": [
+"compaction"
+]
+},
+{
+"number": 2967,
+"created": "2026-04-24T23:34:36Z",
+"terms": [
+"compact",
+"\"context window\""
+]
+},
+{
+"number": 2980,
+"created": "2026-04-26T19:01:32Z",
+"terms": [
+"\"context window\""
+]
+},
+{
+"number": 3024,
+"created": "2026-04-28T22:31:30Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 3026,
+"created": "2026-04-29T04:56:04Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 3054,
+"created": "2026-04-30T15:13:19Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 3144,
+"created": "2026-05-06T14:44:23Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 3145,
+"created": "2026-05-06T14:45:57Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 3146,
+"created": "2026-05-06T14:50:15Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 3147,
+"created": "2026-05-06T14:51:12Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 3148,
+"created": "2026-05-06T14:51:43Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 3149,
+"created": "2026-05-06T14:52:22Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 3151,
+"created": "2026-05-06T15:01:05Z",
+"terms": [
+"compact"
+]
+},
+{
+"number": 3152,
+"created": "2026-05-06T15:03:53Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 3153,
+"created": "2026-05-06T15:04:29Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 3154,
+"created": "2026-05-06T15:05:00Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 3155,
+"created": "2026-05-06T15:06:09Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 3156,
+"created": "2026-05-06T15:06:38Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 3157,
+"created": "2026-05-06T15:07:05Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 3158,
+"created": "2026-05-06T15:29:07Z",
+"terms": [
+"compact"
+]
+},
+{
+"number": 3174,
+"created": "2026-05-07T08:26:45Z",
+"terms": [
+"compact",
+"\"lost context\"",
+"\"context lost\""
+]
+},
+{
+"number": 3216,
+"created": "2026-05-09T12:24:44Z",
+"terms": [
+"compact",
+"compacting"
+]
+},
+{
+"number": 3314,
+"created": "2026-05-14T06:50:57Z",
+"terms": [
+"\"context window\""
+]
+},
+{
+"number": 3355,
+"created": "2026-05-17T02:38:52Z",
+"terms": [
+"\"context window\""
+]
+},
+{
+"number": 3525,
+"created": "2026-05-26T15:28:23Z",
+"terms": [
+"\"context window\""
+]
+},
+{
+"number": 3530,
+"created": "2026-05-26T21:46:26Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 3539,
+"created": "2026-05-27T17:30:10Z",
+"terms": [
+"compaction",
+"compact",
+"\"context window\""
+]
+},
+{
+"number": 3542,
+"created": "2026-05-27T19:08:24Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 3598,
+"created": "2026-05-31T09:34:27Z",
+"terms": [
+"compaction"
+]
+},
+{
+"number": 3621,
+"created": "2026-06-01T20:26:18Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 3677,
+"created": "2026-06-04T18:04:59Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 3703,
+"created": "2026-06-06T08:09:31Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 3867,
+"created": "2026-06-19T16:20:03Z",
+"terms": [
+"compaction",
+"compact",
+"\"context window\""
+]
+},
+{
+"number": 3915,
+"created": "2026-06-24T21:37:18Z",
+"terms": [
+"compact"
+]
+},
+{
+"number": 3916,
+"created": "2026-06-24T21:37:19Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 4025,
+"created": "2026-07-03T19:59:32Z",
+"terms": [
+"\"session history\""
+]
+},
+{
+"number": 4094,
+"created": "2026-07-11T06:32:02Z",
+"terms": [
+"\"session history\""
+]
+},
+{
+"number": 4097,
+"created": "2026-07-12T01:18:27Z",
+"terms": [
+"\"session history\""
+]
+},
+{
+"number": 4138,
+"created": "2026-07-15T15:40:50Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 4183,
+"created": "2026-07-19T18:57:05Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 4233,
+"created": "2026-07-23T13:50:08Z",
+"terms": [
+"\"context window\""
+]
+},
+{
+"number": 4313,
+"created": "2026-07-31T05:22:52Z",
+"terms": [
+"\"conversation history\""
+]
+},
+{
+"number": 4351,
+"created": "2026-08-03T21:02:44Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 4353,
+"created": "2026-08-04T02:00:43Z",
+"terms": [
+"compact"
+]
+},
+{
+"number": 4424,
+"created": "2026-08-10T03:28:52Z",
+"terms": [
+"compact"
+]
+},
+{
+"number": 4441,
+"created": "2026-08-11T12:01:44Z",
+"terms": [
+"compact"
+]
+},
+{
+"number": 4506,
+"created": "2026-08-16T08:04:21Z",
+"terms": [
+"compact"
+]
+},
+{
+"number": 4571,
+"created": "2026-08-23T11:16:22Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 4572,
+"created": "2026-08-23T12:24:16Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 4639,
+"created": "2026-08-27T18:10:42Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 4643,
+"created": "2026-08-27T22:22:14Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 4646,
+"created": "2026-08-28T02:35:48Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 4663,
+"created": "2026-08-30T03:32:47Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 4687,
+"created": "2026-09-01T18:28:05Z",
+"terms": [
+"compact"
+]
+},
+{
+"number": 4698,
+"created": "2026-09-02T16:23:54Z",
+"terms": [
+"compact"
+]
+},
+{
+"number": 4717,
+"created": "2026-09-04T02:22:18Z",
+"terms": [
+"\"session history\""
+]
+},
+{
+"number": 4724,
+"created": "2026-09-04T14:27:38Z",
+"terms": [
+"compact"
+]
+},
+{
+"number": 4780,
+"created": "2026-09-09T10:51:30Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 4813,
+"created": "2026-09-11T09:36:10Z",
+"terms": [
+"\"context window\""
+]
+},
+{
+"number": 4873,
+"created": "2026-09-16T12:34:28Z",
+"terms": [
+"\"context window\""
+]
+},
+{
+"number": 4898,
+"created": "2026-09-18T10:12:21Z",
+"terms": [
+"\"context window\""
+]
+},
+{
+"number": 4907,
+"created": "2026-09-18T20:29:07Z",
+"terms": [
+"\"conversation history\"",
+"\"session history\""
+]
+},
+{
+"number": 4914,
+"created": "2026-09-19T22:16:42Z",
+"terms": [
+"compact"
+]
+},
+{
+"number": 5045,
+"created": "2026-10-02T22:35:51Z",
+"terms": [
+"compact"
+]
+},
+{
+"number": 5053,
+"created": "2026-10-05T06:36:23Z",
+"terms": [
+"\"conversation history\"",
+"\"session history\""
+]
+},
+{
+"number": 5054,
+"created": "2026-10-05T06:43:40Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 5064,
+"created": "2026-10-06T17:30:29Z",
+"terms": [
+"compact"
+]
+},
+{
+"number": 5205,
+"created": "2026-10-20T13:32:48Z",
+"terms": [
+"\"context window\""
+]
+},
+{
+"number": 5225,
+"created": "2026-10-22T05:12:00Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 5277,
+"created": "2026-10-28T14:12:33Z",
+"terms": [
+"compact"
+]
+},
+{
+"number": 5292,
+"created": "2026-10-29T19:18:17Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 5312,
+"created": "2026-10-31T12:22:04Z",
+"terms": [
+"\"context window\""
+]
+},
+{
+"number": 5317,
+"created": "2026-11-01T20:00:10Z",
+"terms": [
+"compact"
+]
+},
+{
+"number": 5318,
+"created": "2026-11-01T22:33:05Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 5393,
+"created": "2026-11-09T16:01:18Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 5394,
+"created": "2026-11-09T16:01:20Z",
+"terms": [
+"compaction",
+"compact",
+"compacting"
+]
+},
+{
+"number": 5466,
+"created": "2026-11-15T16:48:31Z",
+"terms": [
+"\"context window\""
+]
+},
+{
+"number": 5517,
+"created": "2026-11-19T02:20:33Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 5535,
+"created": "2026-11-20T04:05:12Z",
+"terms": [
+"\"context window\""
+]
+},
+{
+"number": 5560,
+"created": "2026-11-23T23:36:16Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 5576,
+"created": "2026-11-25T11:23:29Z",
+"terms": [
+"\"session history\""
+]
+},
+{
+"number": 5607,
+"created": "2026-11-27T23:04:17Z",
+"terms": [
+"compact",
+"\"context window\""
+]
+},
+{
+"number": 5618,
+"created": "2026-11-30T00:45:51Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 5626,
+"created": "2026-12-01T13:09:29Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 5673,
+"created": "2026-12-04T08:32:01Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 5675,
+"created": "2026-12-04T14:35:54Z",
+"terms": [
+"compaction",
+"compact"
+]
+},
+{
+"number": 5722,
+"created": "2026-12-10T06:00:27Z",
+"terms": [
+"\"context window\""
+]
+},
+{
+"number": 5751,
+"created": "2026-12-11T22:01:09Z",
+"terms": [
+"compact"
+]
+},
+{
+"number": 5775,
+"created": "2026-12-16T15:16:28Z",
+"terms": [
+"compaction",
+"compact"
+]
+}
+]

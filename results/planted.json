@@ -1,0 +1,119 @@
+{
+ "prompts": 1050,
+ "kinds": {
+  "A never stored, still shown": {
+   "planted": 1050,
+   "level 1": 1050,
+   "level 2": 1050,
+   "level 3": 1050,
+   "says not_stored": 983,
+   "says never_stored": 1050,
+   "says shown_and_summarized": 55,
+   "says out_of_order": 66,
+   "says shown_twice": 12
+  },
+  "A never stored, gone": {
+   "planted": 1050,
+   "level 1": 12,
+   "level 2": 12,
+   "level 3": 1050,
+   "says never_stored": 1050,
+   "says out_of_order": 12
+  },
+  "B history cut": {
+   "planted": 1050,
+   "level 1": 16,
+   "level 2": 16,
+   "level 3": 1050,
+   "says never_stored": 1050,
+   "says missing": 16
+  },
+  "C empty summary": {
+   "planted": 1050,
+   "level 1": 0,
+   "level 2": 0,
+   "level 3": 0
+  },
+  "D range skipped, declared": {
+   "planted": 1050,
+   "level 1": 0,
+   "level 2": 1050,
+   "level 3": 1050,
+   "says missing": 1050
+  },
+  "D range skipped, hidden": {
+   "planted": 1050,
+   "level 1": 0,
+   "level 2": 0,
+   "level 3": 0
+  },
+  "E summary leaves out facts": {
+   "planted": 1050,
+   "level 1": 0,
+   "level 2": 0,
+   "level 3": 0
+  },
+  "F summary says something false": {
+   "planted": 1050,
+   "level 1": 0,
+   "level 2": 0,
+   "level 3": 0
+  },
+  "G filtered out": {
+   "planted": 1050,
+   "level 1": 1031,
+   "level 2": 1050,
+   "level 3": 1050,
+   "says missing": 1050
+  },
+  "H live history emptied": {
+   "planted": 1050,
+   "level 1": 1050,
+   "level 2": 1050,
+   "level 3": 1050,
+   "says missing": 1050
+  },
+  "I link to the conversation lost": {
+   "planted": 1050,
+   "level 1": 0,
+   "level 2": 0,
+   "level 3": 0
+  },
+  "J retired content back": {
+   "planted": 1050,
+   "level 1": 1039,
+   "level 2": 1050,
+   "level 3": 1050,
+   "says shown_and_summarized": 1050
+  },
+  "K in the prompt twice": {
+   "planted": 1050,
+   "level 1": 1050,
+   "level 2": 1050,
+   "level 3": 1050,
+   "says shown_twice": 991,
+   "says shown_and_summarized": 59,
+   "says out_of_order": 65
+  },
+  "L stored twice": {
+   "planted": 1050,
+   "level 1": 1050,
+   "level 2": 1050,
+   "level 3": 1050,
+   "says stored_twice": 1050,
+   "says missing": 1050
+  },
+  "M field missing": {
+   "planted": 1050,
+   "level 1": 0,
+   "level 2": 0,
+   "level 3": 0
+  },
+  "N display only": {
+   "planted": 1050,
+   "level 1": 0,
+   "level 2": 0,
+   "level 3": 0
+  }
+ }
+}

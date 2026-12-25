@@ -1,0 +1,133 @@
+[
+ {
+  "repository": "qwen-code",
+  "ids": [
+   "N0176",
+   "N0107"
+  ],
+  "certainty": "stated in the reports",
+  "shared_bug": "Updating the VS Code extension from v0.21.x to v0.23.x hides all earlier conversations: the new history list shows only VS Code-attributed daemon sessions, and older sessions were not migrated or attributed."
+ },
+ {
+  "repository": "qwen-code",
+  "ids": [
+   "N0369",
+   "N0296"
+  ],
+  "certainty": "stated in the reports",
+  "shared_bug": "A session's transcript file is moved or deleted while a writer still holds the session; the writer's next append recreates the live file without its beginning, with a dangling parentUuid, leaving a degraded session with a history gap."
+ },
+ {
+  "repository": "t3code",
+  "ids": [
+   "N0059",
+   "N0341"
+  ],
+  "certainty": "stated in the reports",
+  "shared_bug": "Codex auto-compaction loop inside one turn, attributed to #33701 (managed Codex catalog refresh/token expiry, 401, leading to near-per-tool-call compaction)."
+ },
+ {
+  "repository": "t3code",
+  "ids": [
+   "N0215",
+   "N0219"
+  ],
+  "certainty": "same symptom and same cause",
+  "shared_bug": "Claude Agent SDK forkSession gives copied messages new UUIDs but leaves the UUIDs in compactMetadata.preservedSegment/preservedMessages unchanged, so a fork of a compacted thread cannot be relinked."
+ },
+ {
+  "repository": "kilocode",
+  "ids": [
+   "N0187",
+   "N0304"
+  ],
+  "certainty": "same symptom and same cause",
+  "shared_bug": "Session history disappears in the new VS Code extension because of Windows filename normalization; fixed in 7.1.11."
+ },
+ {
+  "repository": "kilocode",
+  "ids": [
+   "N0246",
+   "N0297",
+   "N0108"
+  ],
+  "certainty": "stated in the reports",
+  "shared_bug": "Automatic compaction does not work with the Hy3 model from Kilo Gateway on 7.4.5, so long sessions stall or fail."
+ },
+ {
+  "repository": "kilocode",
+  "ids": [
+   "N0055",
+   "N0392",
+   "N0330",
+   "N0151",
+   "N0129"
+  ],
+  "certainty": "same symptom, cause not shown",
+  "shared_bug": "Auto-compaction fails with ContextOverflowError 'Compaction exhausted: context still exceeds model limits after 3 attempts'."
+ },
+ {
+  "repository": "kilocode",
+  "ids": [
+   "N0076",
+   "N0164"
+  ],
+  "certainty": "stated in the reports",
+  "shared_bug": "Compaction loops: an unknown context window gives one summary call per message, interrupted compactions are re-run, and failed summaries act as prune boundaries. Fixed in v1 PR #15479."
+ },
+ {
+  "repository": "kilocode",
+  "ids": [
+   "N0336",
+   "N0356"
+  ],
+  "certainty": "stated in the reports",
+  "shared_bug": "After automatic compaction the agent does not resume the task from the compacted state: it compacts again or replays the last user message. Both were closed by PR #13374."
+ },
+ {
+  "repository": "kilocode",
+  "ids": [
+   "N0264",
+   "N0223"
+  ],
+  "certainty": "stated in the reports",
+  "shared_bug": "Chunked compaction workers are capped at 2,048 output tokens, so thinking uses up the budget and the summary comes back empty or cut off. Fixed in v1 PR #14976."
+ },
+ {
+  "repository": "kilocode",
+  "ids": [
+   "N0111",
+   "N0195"
+  ],
+  "certainty": "same symptom and same cause",
+  "shared_bug": "Requests ask for 32,000 output tokens regardless of input size, so input plus output exceeds the model window and compaction is rejected by the provider."
+ },
+ {
+  "repository": "copilot-cli",
+  "ids": [
+   "N0387",
+   "N0028"
+  ],
+  "certainty": "stated in the reports",
+  "shared_bug": "The automatic compaction summarizer exceeds a fixed 300-second deadline on very large contexts, its summary is discarded, and compaction keeps failing while the context grows."
+ },
+ {
+  "repository": "copilot-cli",
+  "ids": [
+   "N0365",
+   "N0003"
+  ],
+  "certainty": "stated in the reports",
+  "shared_bug": "Context window rollover is refused because checkpoint.md is absent for the agent, which ends the turn instead of falling back to compaction."
+ },
+ {
+  "repository": "copilot-cli",
+  "ids": [
+   "N0102",
+   "N0171",
+   "N0214"
+  ],
+  "certainty": "same symptom and same cause",
+  "shared_bug": "Static context that compaction cannot remove (instruction files or tool definitions) fills most or all of the token budget, so auto-compaction fires again almost immediately and loops."
+ }
+]

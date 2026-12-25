@@ -1,0 +1,10219 @@
+{
+"F0001": {
+"repo": "lcm-x",
+"number": 1488,
+"created": "2026-10-17T19:58:21Z",
+"closed": "2026-11-06T16:02:28Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0002": {
+"repo": "codex",
+"number": 57806,
+"created": "2026-10-28T18:33:07Z",
+"closed": "2026-11-24T21:30:01Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0003": {
+"repo": "pi",
+"number": 5420,
+"created": "2026-06-05T05:17:01Z",
+"closed": "2026-06-09T10:30:18Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0004": {
+"repo": "claude-code",
+"number": 50204,
+"created": "2026-04-17T22:37:19Z",
+"closed": "2026-04-21T09:36:32Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0005": {
+"repo": "pi",
+"number": 10604,
+"created": "2026-10-07T11:07:55Z",
+"closed": "2026-10-07T11:08:06Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0006": {
+"repo": "claude-code",
+"number": 50724,
+"created": "2026-04-19T11:30:43Z",
+"closed": "2026-07-12T22:22:27Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0007": {
+"repo": "lcm-x",
+"number": 922,
+"created": "2026-10-06T07:48:32Z",
+"closed": "2026-10-07T13:13:31Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0008": {
+"repo": "cline",
+"number": 6456,
+"created": "2025-09-25T16:04:05Z",
+"closed": "2025-10-04T03:35:48Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0009": {
+"repo": "goose",
+"number": 3944,
+"created": "2025-08-08T11:51:32Z",
+"closed": "2025-10-17T18:07:54Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0010": {
+"repo": "lcm-x",
+"number": 1158,
+"created": "2026-10-13T16:59:02Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0011": {
+"repo": "opencode",
+"number": 6535,
+"created": "2025-12-31T16:16:05Z",
+"closed": "2026-03-28T03:01:04Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0012": {
+"repo": "opencode",
+"number": 62218,
+"created": "2026-11-06T00:18:04Z",
+"closed": "2026-11-07T00:19:21Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0013": {
+"repo": "hermes",
+"number": 92699,
+"created": "2026-08-23T04:30:32Z",
+"closed": "2026-08-23T07:57:06Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0014": {
+"repo": "claude-code",
+"number": 30300,
+"created": "2026-03-03T05:44:02Z",
+"closed": "2026-03-03T05:56:40Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0015": {
+"repo": "claude-code",
+"number": 1449,
+"created": "2025-05-30T20:33:21Z",
+"closed": "2025-05-30T23:00:38Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0016": {
+"repo": "cline",
+"number": 5559,
+"created": "2025-08-14T06:00:06Z",
+"closed": "2025-08-15T22:02:42Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0017": {
+"repo": "lossless-claw",
+"number": 1296,
+"created": "2026-11-07T07:54:47Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0018": {
+"repo": "gemini-cli",
+"number": 964,
+"created": "2025-06-12T00:46:07Z",
+"closed": "2025-06-13T22:12:04Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0019": {
+"repo": "lcm-x",
+"number": 2997,
+"created": "2026-11-20T04:07:10Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0020": {
+"repo": "lcm-x",
+"number": 288,
+"created": "2026-08-20T12:55:41Z",
+"closed": "2026-10-01T10:23:55Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0021": {
+"repo": "cline",
+"number": 5790,
+"created": "2025-08-24T06:08:58Z",
+"closed": "2026-05-09T09:59:01Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0022": {
+"repo": "goose",
+"number": 10807,
+"created": "2026-07-30T02:13:55Z",
+"closed": "2026-11-24T05:46:00Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": [
+null
+]
+},
+"F0023": {
+"repo": "goose",
+"number": 13865,
+"created": "2026-11-27T11:10:43Z",
+"closed": "2026-11-30T09:23:22Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0024": {
+"repo": "lossless-claw",
+"number": 1229,
+"created": "2026-10-05T15:30:58Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0025": {
+"repo": "cline",
+"number": 15229,
+"created": "2026-10-20T22:12:12Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0026": {
+"repo": "pi",
+"number": 4129,
+"created": "2026-05-03T08:20:38Z",
+"closed": "2026-05-03T08:20:46Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0027": {
+"repo": "opencode",
+"number": 27631,
+"created": "2026-05-15T00:33:31Z",
+"closed": "2026-06-12T05:23:36Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0028": {
+"repo": "claude-code",
+"number": 96316,
+"created": "2026-09-23T10:54:14Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0029": {
+"repo": "hermes",
+"number": 129963,
+"created": "2026-10-01T03:56:32Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0030": {
+"repo": "hermes",
+"number": 173616,
+"created": "2026-12-20T13:23:15Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0031": {
+"repo": "opencode",
+"number": 15530,
+"created": "2026-03-01T05:10:53Z",
+"closed": "2026-05-01T03:05:14Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0032": {
+"repo": "codex",
+"number": 11315,
+"created": "2026-02-10T14:14:26Z",
+"closed": "2026-05-14T04:50:44Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0033": {
+"repo": "cline",
+"number": 827,
+"created": "2024-11-26T03:17:51Z",
+"closed": "2025-06-21T22:21:22Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0034": {
+"repo": "hermes",
+"number": 34703,
+"created": "2026-05-29T15:55:42Z",
+"closed": "2026-05-29T19:27:51Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0035": {
+"repo": "openclaw",
+"number": 61369,
+"created": "2026-04-05T14:02:41Z",
+"closed": "2026-04-25T14:01:45Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0036": {
+"repo": "cline",
+"number": 5992,
+"created": "2025-09-04T04:07:24Z",
+"closed": "2026-03-22T13:05:27Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0037": {
+"repo": "goose",
+"number": 11049,
+"created": "2026-08-08T11:36:14Z",
+"closed": "2026-08-20T23:49:51Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0038": {
+"repo": "goose",
+"number": 4134,
+"created": "2025-08-16T14:51:55Z",
+"closed": "2025-08-16T14:54:01Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0039": {
+"repo": "opencode",
+"number": 59542,
+"created": "2026-10-27T07:41:05Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0040": {
+"repo": "hermes",
+"number": 72513,
+"created": "2026-07-27T06:38:42Z",
+"closed": "2026-07-30T13:10:56Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0041": {
+"repo": "opencode",
+"number": 45168,
+"created": "2026-08-26T05:55:38Z",
+"closed": "2026-09-03T07:29:05Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0042": {
+"repo": "gemini-cli",
+"number": 18978,
+"created": "2026-02-13T08:36:06Z",
+"closed": "2026-07-25T02:18:48Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0043": {
+"repo": "hermes",
+"number": 175373,
+"created": "2026-12-23T19:01:28Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0044": {
+"repo": "gemini-cli",
+"number": 22521,
+"created": "2026-03-15T11:58:25Z",
+"closed": "2026-08-05T02:20:32Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0045": {
+"repo": "lossless-claw",
+"number": 95,
+"created": "2026-03-16T06:35:39Z",
+"closed": "2026-03-18T06:40:48Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0046": {
+"repo": "cline",
+"number": 7772,
+"created": "2025-11-30T23:47:47Z",
+"closed": "2026-03-22T13:05:27Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0047": {
+"repo": "gemini-cli",
+"number": 20803,
+"created": "2026-03-02T06:54:55Z",
+"closed": "2026-03-16T09:12:07Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0048": {
+"repo": "gemini-cli",
+"number": 27633,
+"created": "2026-06-02T15:29:27Z",
+"closed": "2026-08-17T02:04:13Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0049": {
+"repo": "hermes",
+"number": 228,
+"created": "2026-03-01T00:07:41Z",
+"closed": "2026-03-02T12:22:43Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0050": {
+"repo": "claude-code",
+"number": 25067,
+"created": "2026-02-11T19:33:45Z",
+"closed": "2026-02-12T02:15:06Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0051": {
+"repo": "cline",
+"number": 9207,
+"created": "2026-02-09T21:09:38Z",
+"closed": "2026-04-16T11:06:03Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0052": {
+"repo": "goose",
+"number": 13849,
+"created": "2026-11-26T16:33:38Z",
+"closed": "2026-12-17T09:41:13Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0053": {
+"repo": "lossless-claw",
+"number": 316,
+"created": "2026-04-07T16:39:09Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0054": {
+"repo": "hermes",
+"number": 149138,
+"created": "2026-11-04T22:41:58Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0055": {
+"repo": "pi",
+"number": 6217,
+"created": "2026-07-01T10:56:50Z",
+"closed": "2026-07-01T10:57:01Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0056": {
+"repo": "pi",
+"number": 9945,
+"created": "2026-09-23T07:26:47Z",
+"closed": "2026-09-23T07:29:24Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0057": {
+"repo": "pi",
+"number": 10465,
+"created": "2026-10-05T00:33:43Z",
+"closed": "2026-10-05T00:33:53Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0058": {
+"repo": "openclaw",
+"number": 46674,
+"created": "2026-03-15T00:21:33Z",
+"closed": "2026-04-26T03:16:38Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0059": {
+"repo": "opencode",
+"number": 67347,
+"created": "2026-11-30T14:12:38Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0060": {
+"repo": "cline",
+"number": 5453,
+"created": "2025-08-08T17:52:40Z",
+"closed": "2025-08-12T05:21:03Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0061": {
+"repo": "pi",
+"number": 13070,
+"created": "2026-12-12T23:09:16Z",
+"closed": "2026-12-12T23:09:25Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0062": {
+"repo": "openclaw",
+"number": 7618,
+"created": "2026-02-03T01:32:33Z",
+"closed": "2026-04-24T16:53:25Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0063": {
+"repo": "goose",
+"number": 12964,
+"created": "2026-10-16T18:21:36Z",
+"closed": "2026-10-29T16:11:50Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0064": {
+"repo": "lossless-claw",
+"number": 269,
+"created": "2026-04-04T17:55:41Z",
+"closed": "2026-04-08T20:40:30Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0065": {
+"repo": "lcm-x",
+"number": 926,
+"created": "2026-10-06T08:40:47Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0066": {
+"repo": "codex",
+"number": 42782,
+"created": "2026-09-04T14:50:28Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0067": {
+"repo": "opencode",
+"number": 46969,
+"created": "2026-09-03T03:10:04Z",
+"closed": "2026-10-11T18:45:00Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0068": {
+"repo": "codex",
+"number": 23694,
+"created": "2026-05-20T13:49:39Z",
+"closed": "2026-06-05T18:05:09Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0069": {
+"repo": "opencode",
+"number": 50338,
+"created": "2026-09-21T10:23:02Z",
+"closed": "2026-10-20T04:57:47Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0070": {
+"repo": "hermes",
+"number": 149380,
+"created": "2026-11-05T09:00:54Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0071": {
+"repo": "pi",
+"number": 10583,
+"created": "2026-10-07T02:48:51Z",
+"closed": null,
+"state": "OPEN",
+"reason": "REOPENED",
+"prs": []
+},
+"F0072": {
+"repo": "claude-code",
+"number": 79665,
+"created": "2026-07-21T05:04:36Z",
+"closed": "2026-10-10T10:16:04Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0073": {
+"repo": "opencode",
+"number": 71439,
+"created": "2026-12-15T19:55:58Z",
+"closed": "2026-12-16T02:03:56Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0074": {
+"repo": "codex",
+"number": 19439,
+"created": "2026-04-24T20:41:54Z",
+"closed": "2026-04-24T21:39:55Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0075": {
+"repo": "cline",
+"number": 7383,
+"created": "2025-11-09T17:24:43Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0076": {
+"repo": "lcm-x",
+"number": 549,
+"created": "2026-09-26T07:05:26Z",
+"closed": "2026-10-01T08:11:47Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0077": {
+"repo": "cline",
+"number": 15783,
+"created": "2026-11-18T21:26:34Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0078": {
+"repo": "pi",
+"number": 6937,
+"created": "2026-07-22T03:38:25Z",
+"closed": "2026-07-22T03:38:33Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0079": {
+"repo": "lcm-x",
+"number": 3802,
+"created": "2026-12-23T13:26:36Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0080": {
+"repo": "openclaw",
+"number": 4994,
+"created": "2026-01-30T22:53:23Z",
+"closed": "2026-02-02T13:11:05Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0081": {
+"repo": "pi",
+"number": 9822,
+"created": "2026-09-21T02:59:15Z",
+"closed": "2026-09-21T15:14:24Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0082": {
+"repo": "codex",
+"number": 21198,
+"created": "2026-05-05T14:01:50Z",
+"closed": "2026-05-09T02:17:28Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0083": {
+"repo": "codex",
+"number": 49961,
+"created": "2026-10-01T11:14:37Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0084": {
+"repo": "codex",
+"number": 43902,
+"created": "2026-09-08T20:15:39Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0085": {
+"repo": "lossless-claw",
+"number": 942,
+"created": "2026-06-28T17:44:01Z",
+"closed": "2026-07-28T23:54:28Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0086": {
+"repo": "goose",
+"number": 11115,
+"created": "2026-08-10T21:59:16Z",
+"closed": "2026-09-14T17:08:43Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0087": {
+"repo": "cline",
+"number": 12703,
+"created": "2026-07-29T21:14:15Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0088": {
+"repo": "openclaw",
+"number": 17444,
+"created": "2026-02-15T19:23:39Z",
+"closed": "2026-03-13T01:59:59Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0089": {
+"repo": "codex",
+"number": 14404,
+"created": "2026-03-11T22:28:56Z",
+"closed": "2026-10-12T06:18:56Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0090": {
+"repo": "gemini-cli",
+"number": 7784,
+"created": "2025-09-05T08:33:04Z",
+"closed": "2025-09-08T21:35:00Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0091": {
+"repo": "gemini-cli",
+"number": 11550,
+"created": "2025-10-21T02:14:34Z",
+"closed": "2026-01-25T00:33:25Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0092": {
+"repo": "lossless-claw",
+"number": 262,
+"created": "2026-04-04T06:07:00Z",
+"closed": "2026-04-08T22:26:09Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0093": {
+"repo": "gemini-cli",
+"number": 25031,
+"created": "2026-04-09T15:20:27Z",
+"closed": "2026-04-09T16:31:57Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0094": {
+"repo": "claude-code",
+"number": 64428,
+"created": "2026-06-01T08:10:32Z",
+"closed": "2026-07-20T11:08:13Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0095": {
+"repo": "pi",
+"number": 12854,
+"created": "2026-12-05T20:07:58Z",
+"closed": "2026-12-05T20:08:08Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0096": {
+"repo": "goose",
+"number": 13369,
+"created": "2026-11-08T07:20:37Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0097": {
+"repo": "gemini-cli",
+"number": 24719,
+"created": "2026-04-05T19:55:53Z",
+"closed": "2026-04-10T22:00:46Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0098": {
+"repo": "opencode",
+"number": 18136,
+"created": "2026-03-18T21:37:29Z",
+"closed": "2026-07-03T03:16:08Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0099": {
+"repo": "claude-code",
+"number": 95203,
+"created": "2026-09-17T17:51:24Z",
+"closed": "2026-11-15T09:04:32Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0100": {
+"repo": "openclaw",
+"number": 120593,
+"created": "2026-08-08T13:21:21Z",
+"closed": "2026-09-23T15:25:19Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0101": {
+"repo": "openclaw",
+"number": 13616,
+"created": "2026-02-10T18:59:51Z",
+"closed": "2026-10-22T17:28:01Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0102": {
+"repo": "gemini-cli",
+"number": 5910,
+"created": "2025-08-10T04:33:48Z",
+"closed": "2025-08-22T18:46:26Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0103": {
+"repo": "cline",
+"number": 1782,
+"created": "2025-02-13T14:16:02Z",
+"closed": "2025-12-16T20:06:06Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0104": {
+"repo": "gemini-cli",
+"number": 25838,
+"created": "2026-04-23T00:31:06Z",
+"closed": "2026-07-23T02:21:39Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0105": {
+"repo": "codex",
+"number": 10956,
+"created": "2026-02-07T00:19:32Z",
+"closed": "2026-03-20T06:21:46Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0106": {
+"repo": "openclaw",
+"number": 22674,
+"created": "2026-02-21T13:55:31Z",
+"closed": "2026-03-27T04:17:59Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0107": {
+"repo": "cline",
+"number": 15099,
+"created": "2026-10-14T20:59:43Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0108": {
+"repo": "codex",
+"number": 34017,
+"created": "2026-07-18T13:14:08Z",
+"closed": "2026-07-18T15:49:09Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0109": {
+"repo": "goose",
+"number": 13897,
+"created": "2026-11-28T21:34:40Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0110": {
+"repo": "claude-code",
+"number": 16261,
+"created": "2026-01-04T15:44:39Z",
+"closed": "2026-01-04T15:51:32Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0111": {
+"repo": "cline",
+"number": 11858,
+"created": "2026-06-26T02:41:11Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0112": {
+"repo": "claude-code",
+"number": 27881,
+"created": "2026-02-23T13:32:20Z",
+"closed": "2026-03-23T22:13:28Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0113": {
+"repo": "hermes",
+"number": 149034,
+"created": "2026-11-04T18:51:35Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0114": {
+"repo": "codex",
+"number": 54934,
+"created": "2026-10-17T21:06:55Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0115": {
+"repo": "lossless-claw",
+"number": 304,
+"created": "2026-04-07T02:14:46Z",
+"closed": "2026-04-14T02:17:40Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0116": {
+"repo": "lcm-x",
+"number": 6,
+"created": "2026-08-13T12:58:09Z",
+"closed": "2026-08-13T19:44:27Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0117": {
+"repo": "codex",
+"number": 61822,
+"created": "2026-11-16T14:42:20Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0118": {
+"repo": "goose",
+"number": 8479,
+"created": "2026-04-11T13:38:43Z",
+"closed": "2026-04-16T08:08:49Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0119": {
+"repo": "gemini-cli",
+"number": 18912,
+"created": "2026-02-12T15:41:58Z",
+"closed": "2026-05-05T18:02:14Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0120": {
+"repo": "lcm-x",
+"number": 2833,
+"created": "2026-11-18T03:01:52Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0121": {
+"repo": "gemini-cli",
+"number": 16028,
+"created": "2026-01-06T22:35:20Z",
+"closed": "2026-04-12T00:43:48Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0122": {
+"repo": "cline",
+"number": 12996,
+"created": "2026-08-06T07:30:32Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0123": {
+"repo": "hermes",
+"number": 73990,
+"created": "2026-07-29T08:12:34Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0124": {
+"repo": "openclaw",
+"number": 132586,
+"created": "2026-08-29T12:29:57Z",
+"closed": "2026-08-29T15:02:53Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0125": {
+"repo": "lcm-x",
+"number": 328,
+"created": "2026-08-22T15:23:32Z",
+"closed": "2026-09-04T18:58:27Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0126": {
+"repo": "lossless-claw",
+"number": 496,
+"created": "2026-04-25T06:29:20Z",
+"closed": "2026-04-28T01:19:14Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0127": {
+"repo": "codex",
+"number": 29811,
+"created": "2026-06-24T05:59:20Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0128": {
+"repo": "lossless-claw",
+"number": 183,
+"created": "2026-03-25T06:29:51Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0129": {
+"repo": "lossless-claw",
+"number": 650,
+"created": "2026-05-10T15:50:04Z",
+"closed": "2026-05-11T16:18:09Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0130": {
+"repo": "opencode",
+"number": 48596,
+"created": "2026-09-12T03:53:02Z",
+"closed": "2026-12-13T17:58:50Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0131": {
+"repo": "openclaw",
+"number": 76419,
+"created": "2026-05-03T03:38:57Z",
+"closed": "2026-05-03T14:04:04Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0132": {
+"repo": "lossless-claw",
+"number": 1289,
+"created": "2026-11-06T23:40:21Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0133": {
+"repo": "openclaw",
+"number": 77561,
+"created": "2026-05-04T22:08:19Z",
+"closed": "2026-06-14T19:11:05Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0134": {
+"repo": "claude-code",
+"number": 103442,
+"created": "2026-10-19T12:17:54Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0135": {
+"repo": "pi",
+"number": 4484,
+"created": "2026-05-13T17:35:36Z",
+"closed": "2026-05-17T19:00:02Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0136": {
+"repo": "codex",
+"number": 43294,
+"created": "2026-09-06T22:06:45Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0137": {
+"repo": "lcm-x",
+"number": 107,
+"created": "2026-08-15T20:20:02Z",
+"closed": "2026-08-15T20:20:06Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0138": {
+"repo": "cline",
+"number": 14735,
+"created": "2026-10-01T12:07:43Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0139": {
+"repo": "lossless-claw",
+"number": 233,
+"created": "2026-04-02T01:06:04Z",
+"closed": "2026-04-10T21:53:43Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0140": {
+"repo": "opencode",
+"number": 69387,
+"created": "2026-12-09T11:23:29Z",
+"closed": "2026-12-09T17:24:56Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0141": {
+"repo": "openclaw",
+"number": 208542,
+"created": "2026-11-29T19:31:11Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0142": {
+"repo": "cline",
+"number": 14328,
+"created": "2026-09-20T13:21:53Z",
+"closed": "2026-09-27T22:34:08Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0143": {
+"repo": "lcm-x",
+"number": 517,
+"created": "2026-09-25T08:52:32Z",
+"closed": "2026-09-25T09:38:21Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0144": {
+"repo": "codex",
+"number": 53464,
+"created": "2026-10-12T19:53:53Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0145": {
+"repo": "gemini-cli",
+"number": 6563,
+"created": "2025-08-19T13:51:13Z",
+"closed": "2025-08-19T21:13:48Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0146": {
+"repo": "goose",
+"number": 11390,
+"created": "2026-08-20T10:22:51Z",
+"closed": "2026-08-20T13:47:05Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0147": {
+"repo": "codex",
+"number": 63094,
+"created": "2026-11-22T07:52:47Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0148": {
+"repo": "claude-code",
+"number": 61798,
+"created": "2026-05-23T13:19:57Z",
+"closed": "2026-06-24T11:08:07Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0149": {
+"repo": "pi",
+"number": 6072,
+"created": "2026-06-25T13:22:42Z",
+"closed": "2026-06-25T13:22:51Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0150": {
+"repo": "codex",
+"number": 9857,
+"created": "2026-01-25T14:32:48Z",
+"closed": "2026-01-25T18:20:38Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0151": {
+"repo": "claude-code",
+"number": 36760,
+"created": "2026-03-20T17:48:18Z",
+"closed": "2026-03-24T09:24:18Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0152": {
+"repo": "cline",
+"number": 11927,
+"created": "2026-06-27T21:42:33Z",
+"closed": "2026-07-16T00:55:32Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0153": {
+"repo": "hermes",
+"number": 102707,
+"created": "2026-09-04T05:50:24Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0154": {
+"repo": "lossless-claw",
+"number": 848,
+"created": "2026-06-08T07:47:27Z",
+"closed": "2026-08-21T23:33:02Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0155": {
+"repo": "gemini-cli",
+"number": 17112,
+"created": "2026-01-20T18:58:53Z",
+"closed": "2026-02-17T20:10:14Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0156": {
+"repo": "lossless-claw",
+"number": 746,
+"created": "2026-05-23T07:55:39Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0157": {
+"repo": "gemini-cli",
+"number": 556,
+"created": "2025-05-26T21:55:04Z",
+"closed": "2025-05-28T04:33:54Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0158": {
+"repo": "openclaw",
+"number": 73786,
+"created": "2026-04-28T20:12:09Z",
+"closed": "2026-04-30T14:59:08Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0159": {
+"repo": "lossless-claw",
+"number": 203,
+"created": "2026-03-28T15:33:25Z",
+"closed": "2026-04-08T22:28:15Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0160": {
+"repo": "openclaw",
+"number": 53646,
+"created": "2026-03-24T11:34:06Z",
+"closed": "2026-03-24T17:58:12Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0161": {
+"repo": "opencode",
+"number": 13533,
+"created": "2026-02-13T21:54:22Z",
+"closed": "2026-07-03T03:22:18Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0162": {
+"repo": "gemini-cli",
+"number": 25211,
+"created": "2026-04-12T10:28:51Z",
+"closed": "2026-05-19T20:58:53Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0163": {
+"repo": "goose",
+"number": 12289,
+"created": "2026-09-21T13:06:33Z",
+"closed": "2026-09-21T16:55:29Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0164": {
+"repo": "lcm-x",
+"number": 3506,
+"created": "2026-12-12T16:15:29Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0165": {
+"repo": "hermes",
+"number": 72737,
+"created": "2026-07-27T15:56:25Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0166": {
+"repo": "hermes",
+"number": 64987,
+"created": "2026-07-15T13:10:54Z",
+"closed": "2026-07-16T04:27:07Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0167": {
+"repo": "lcm-x",
+"number": 485,
+"created": "2026-09-24T09:40:00Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0168": {
+"repo": "pi",
+"number": 3342,
+"created": "2026-04-17T14:34:15Z",
+"closed": "2026-04-20T14:23:21Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0169": {
+"repo": "openclaw",
+"number": 53703,
+"created": "2026-03-24T13:16:24Z",
+"closed": "2026-03-28T02:26:13Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0170": {
+"repo": "pi",
+"number": 11706,
+"created": "2026-11-02T19:01:48Z",
+"closed": "2026-11-02T19:01:58Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0171": {
+"repo": "pi",
+"number": 5236,
+"created": "2026-05-30T23:49:54Z",
+"closed": "2026-05-31T22:05:02Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0172": {
+"repo": "lossless-claw",
+"number": 359,
+"created": "2026-04-10T12:29:02Z",
+"closed": "2026-04-12T02:28:01Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0173": {
+"repo": "cline",
+"number": 10980,
+"created": "2026-05-22T04:09:10Z",
+"closed": "2026-11-16T08:59:36Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0174": {
+"repo": "codex",
+"number": 21343,
+"created": "2026-05-06T10:51:26Z",
+"closed": "2026-06-29T17:23:51Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0175": {
+"repo": "lossless-claw",
+"number": 87,
+"created": "2026-03-15T17:53:16Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0176": {
+"repo": "cline",
+"number": 13989,
+"created": "2026-09-09T14:44:10Z",
+"closed": "2026-10-09T11:50:26Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0177": {
+"repo": "cline",
+"number": 6900,
+"created": "2025-10-16T01:01:24Z",
+"closed": "2026-03-23T13:07:40Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0178": {
+"repo": "hermes",
+"number": 88197,
+"created": "2026-08-17T06:17:47Z",
+"closed": "2026-08-31T16:58:17Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0179": {
+"repo": "goose",
+"number": 1865,
+"created": "2025-03-26T10:30:13Z",
+"closed": "2025-11-03T20:29:26Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0180": {
+"repo": "codex",
+"number": 27984,
+"created": "2026-06-12T23:59:42Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0181": {
+"repo": "lossless-claw",
+"number": 529,
+"created": "2026-04-29T04:58:28Z",
+"closed": "2026-05-09T16:28:38Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0182": {
+"repo": "cline",
+"number": 1880,
+"created": "2025-02-20T12:58:36Z",
+"closed": "2025-02-21T08:25:20Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0183": {
+"repo": "pi",
+"number": 2567,
+"created": "2026-03-24T09:45:01Z",
+"closed": "2026-03-24T09:45:11Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0184": {
+"repo": "hermes",
+"number": 18260,
+"created": "2026-05-01T05:46:09Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0185": {
+"repo": "goose",
+"number": 9675,
+"created": "2026-06-08T10:28:00Z",
+"closed": "2026-07-13T14:58:22Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0186": {
+"repo": "gemini-cli",
+"number": 11080,
+"created": "2025-10-14T02:48:44Z",
+"closed": "2025-10-14T04:10:58Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0187": {
+"repo": "pi",
+"number": 3647,
+"created": "2026-04-24T11:51:23Z",
+"closed": "2026-04-24T11:51:32Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0188": {
+"repo": "cline",
+"number": 6455,
+"created": "2025-09-25T16:03:25Z",
+"closed": "2026-01-30T16:37:23Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0189": {
+"repo": "claude-code",
+"number": 47914,
+"created": "2026-04-14T13:02:50Z",
+"closed": "2026-04-18T09:23:52Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0190": {
+"repo": "claude-code",
+"number": 38791,
+"created": "2026-03-25T14:38:27Z",
+"closed": "2026-03-25T14:43:55Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0191": {
+"repo": "gemini-cli",
+"number": 10601,
+"created": "2025-10-06T17:03:17Z",
+"closed": "2025-12-01T01:01:27Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0192": {
+"repo": "goose",
+"number": 10943,
+"created": "2026-08-04T21:15:29Z",
+"closed": "2026-08-12T15:22:46Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0193": {
+"repo": "lcm-x",
+"number": 937,
+"created": "2026-10-07T03:44:55Z",
+"closed": "2026-10-07T10:17:44Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0194": {
+"repo": "goose",
+"number": 11871,
+"created": "2026-09-05T03:21:58Z",
+"closed": "2026-09-22T03:25:08Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0195": {
+"repo": "gemini-cli",
+"number": 10400,
+"created": "2025-10-02T11:06:04Z",
+"closed": "2025-10-02T16:22:33Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0196": {
+"repo": "hermes",
+"number": 628,
+"created": "2026-03-08T01:17:04Z",
+"closed": "2026-03-08T04:10:01Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0197": {
+"repo": "claude-code",
+"number": 30443,
+"created": "2026-03-03T16:29:30Z",
+"closed": "2026-03-31T22:18:44Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0198": {
+"repo": "lossless-claw",
+"number": 985,
+"created": "2026-07-11T07:10:51Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0199": {
+"repo": "pi",
+"number": 12263,
+"created": "2026-11-17T14:16:45Z",
+"closed": null,
+"state": "OPEN",
+"reason": "REOPENED",
+"prs": []
+},
+"F0200": {
+"repo": "gemini-cli",
+"number": 30561,
+"created": "2026-12-01T13:11:45Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0201": {
+"repo": "openclaw",
+"number": 65660,
+"created": "2026-04-13T02:19:37Z",
+"closed": "2026-04-26T04:57:36Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0202": {
+"repo": "lossless-claw",
+"number": 1125,
+"created": "2026-08-27T09:45:09Z",
+"closed": "2026-08-27T22:31:01Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0203": {
+"repo": "pi",
+"number": 10904,
+"created": "2026-10-13T21:19:57Z",
+"closed": "2026-10-14T09:47:28Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0204": {
+"repo": "opencode",
+"number": 61372,
+"created": "2026-11-03T10:06:49Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0205": {
+"repo": "goose",
+"number": 9042,
+"created": "2026-05-05T22:34:49Z",
+"closed": "2026-05-07T12:54:05Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0206": {
+"repo": "claude-code",
+"number": 16390,
+"created": "2026-01-05T21:21:14Z",
+"closed": "2026-02-19T22:13:45Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0207": {
+"repo": "hermes",
+"number": 170657,
+"created": "2026-12-15T21:08:27Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0208": {
+"repo": "lcm-x",
+"number": 620,
+"created": "2026-09-29T02:05:04Z",
+"closed": "2026-09-30T02:33:03Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0209": {
+"repo": "goose",
+"number": 11099,
+"created": "2026-08-10T15:41:25Z",
+"closed": "2026-08-20T11:29:47Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0210": {
+"repo": "lossless-claw",
+"number": 1235,
+"created": "2026-10-08T13:57:46Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0211": {
+"repo": "lcm-x",
+"number": 2624,
+"created": "2026-11-11T11:41:19Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0212": {
+"repo": "openclaw",
+"number": 72157,
+"created": "2026-04-26T12:36:33Z",
+"closed": "2026-04-29T05:17:35Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0213": {
+"repo": "opencode",
+"number": 66602,
+"created": "2026-11-26T13:53:17Z",
+"closed": "2026-12-17T00:46:49Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0214": {
+"repo": "lcm-x",
+"number": 3761,
+"created": "2026-12-22T05:28:25Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0215": {
+"repo": "codex",
+"number": 11444,
+"created": "2026-02-11T13:09:48Z",
+"closed": "2026-02-11T17:02:32Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0216": {
+"repo": "goose",
+"number": 3978,
+"created": "2025-08-09T01:50:50Z",
+"closed": "2025-08-12T22:13:01Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0217": {
+"repo": "hermes",
+"number": 125019,
+"created": "2026-09-27T09:04:40Z",
+"closed": "2026-09-27T12:50:43Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0218": {
+"repo": "gemini-cli",
+"number": 22979,
+"created": "2026-03-18T18:06:54Z",
+"closed": "2026-05-28T02:21:53Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0219": {
+"repo": "lossless-claw",
+"number": 426,
+"created": "2026-04-13T18:08:35Z",
+"closed": "2026-04-13T23:06:52Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0220": {
+"repo": "claude-code",
+"number": 17669,
+"created": "2026-01-12T11:18:27Z",
+"closed": "2026-01-16T09:09:21Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0221": {
+"repo": "openclaw",
+"number": 191716,
+"created": "2026-11-03T06:24:07Z",
+"closed": "2026-12-04T04:35:36Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0222": {
+"repo": "lcm-x",
+"number": 457,
+"created": "2026-09-08T08:20:57Z",
+"closed": "2026-09-25T17:02:50Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0223": {
+"repo": "cline",
+"number": 15661,
+"created": "2026-11-11T14:44:38Z",
+"closed": "2026-11-13T14:02:09Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0224": {
+"repo": "codex",
+"number": 46186,
+"created": "2026-09-17T10:36:57Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0225": {
+"repo": "lossless-claw",
+"number": 941,
+"created": "2026-06-28T15:28:02Z",
+"closed": "2026-07-31T17:20:42Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0226": {
+"repo": "hermes",
+"number": 174173,
+"created": "2026-12-21T16:47:58Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0227": {
+"repo": "lossless-claw",
+"number": 360,
+"created": "2026-04-10T12:29:34Z",
+"closed": "2026-11-27T13:36:56Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0228": {
+"repo": "hermes",
+"number": 165251,
+"created": "2026-12-07T01:42:24Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0229": {
+"repo": "lcm-x",
+"number": 2630,
+"created": "2026-11-11T19:32:38Z",
+"closed": "2026-12-05T18:07:59Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0230": {
+"repo": "opencode",
+"number": 24446,
+"created": "2026-04-26T07:50:26Z",
+"closed": "2026-07-04T03:03:43Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0231": {
+"repo": "openclaw",
+"number": 46637,
+"created": "2026-03-14T23:11:23Z",
+"closed": "2026-05-10T09:09:06Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0232": {
+"repo": "opencode",
+"number": 43399,
+"created": "2026-08-19T09:26:43Z",
+"closed": "2026-10-19T02:12:23Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0233": {
+"repo": "pi",
+"number": 7678,
+"created": "2026-08-05T16:09:36Z",
+"closed": "2026-08-05T16:09:47Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0234": {
+"repo": "lcm-x",
+"number": 901,
+"created": "2026-10-05T12:31:43Z",
+"closed": "2026-11-06T15:54:08Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0235": {
+"repo": "lcm-x",
+"number": 3807,
+"created": "2026-12-23T16:41:53Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0236": {
+"repo": "cline",
+"number": 9323,
+"created": "2026-02-14T20:06:41Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0237": {
+"repo": "pi",
+"number": 7579,
+"created": "2026-08-04T04:49:10Z",
+"closed": "2026-08-04T10:38:50Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0238": {
+"repo": "claude-code",
+"number": 92837,
+"created": "2026-09-08T12:05:38Z",
+"closed": "2026-11-13T22:11:07Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0239": {
+"repo": "opencode",
+"number": 51073,
+"created": "2026-09-24T08:12:04Z",
+"closed": "2026-10-29T06:02:45Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0240": {
+"repo": "hermes",
+"number": 131412,
+"created": "2026-10-02T10:25:43Z",
+"closed": "2026-10-03T12:08:05Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0241": {
+"repo": "hermes",
+"number": 64238,
+"created": "2026-07-14T06:47:33Z",
+"closed": "2026-11-09T23:03:02Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0242": {
+"repo": "pi",
+"number": 12242,
+"created": "2026-11-17T00:01:26Z",
+"closed": null,
+"state": "OPEN",
+"reason": "REOPENED",
+"prs": []
+},
+"F0243": {
+"repo": "claude-code",
+"number": 118299,
+"created": "2026-12-17T21:13:39Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0244": {
+"repo": "pi",
+"number": 9216,
+"created": "2026-09-05T21:54:58Z",
+"closed": null,
+"state": "OPEN",
+"reason": "REOPENED",
+"prs": []
+},
+"F0245": {
+"repo": "codex",
+"number": 16437,
+"created": "2026-04-01T13:52:13Z",
+"closed": "2026-04-02T02:50:38Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0246": {
+"repo": "pi",
+"number": 10806,
+"created": "2026-10-11T17:18:14Z",
+"closed": "2026-10-11T17:18:25Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0247": {
+"repo": "claude-code",
+"number": 13656,
+"created": "2025-12-11T07:56:44Z",
+"closed": "2025-12-14T09:05:31Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0248": {
+"repo": "hermes",
+"number": 24140,
+"created": "2026-05-12T03:19:08Z",
+"closed": "2026-05-17T07:35:30Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0249": {
+"repo": "codex",
+"number": 32556,
+"created": "2026-07-12T10:46:47Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0250": {
+"repo": "hermes",
+"number": 3240,
+"created": "2026-03-26T19:27:55Z",
+"closed": "2026-07-02T12:10:33Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null,
+null
+]
+},
+"F0251": {
+"repo": "lossless-claw",
+"number": 96,
+"created": "2026-03-16T06:36:53Z",
+"closed": "2026-03-16T20:37:32Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0252": {
+"repo": "hermes",
+"number": 175334,
+"created": "2026-12-23T17:38:47Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0253": {
+"repo": "gemini-cli",
+"number": 11185,
+"created": "2025-10-15T05:14:44Z",
+"closed": "2026-01-18T00:33:31Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0254": {
+"repo": "opencode",
+"number": 76002,
+"created": "2026-12-24T20:07:14Z",
+"closed": "2026-12-24T20:08:52Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0255": {
+"repo": "opencode",
+"number": 62374,
+"created": "2026-11-06T16:03:31Z",
+"closed": "2026-12-15T12:22:13Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0256": {
+"repo": "pi",
+"number": 9101,
+"created": "2026-09-04T02:19:15Z",
+"closed": "2026-09-04T02:19:25Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0257": {
+"repo": "openclaw",
+"number": 113694,
+"created": "2026-07-25T13:25:49Z",
+"closed": "2026-07-25T13:40:53Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0258": {
+"repo": "openclaw",
+"number": 17068,
+"created": "2026-02-15T11:05:03Z",
+"closed": "2026-04-24T19:03:06Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0259": {
+"repo": "goose",
+"number": 10679,
+"created": "2026-07-24T20:07:41Z",
+"closed": "2026-08-05T17:49:50Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0260": {
+"repo": "gemini-cli",
+"number": 9910,
+"created": "2025-09-26T09:27:40Z",
+"closed": "2025-09-26T09:28:46Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0261": {
+"repo": "lcm-x",
+"number": 668,
+"created": "2026-09-30T08:28:07Z",
+"closed": "2026-10-01T04:45:22Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0262": {
+"repo": "claude-code",
+"number": 113068,
+"created": "2026-11-30T06:11:49Z",
+"closed": "2026-12-05T16:42:52Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0263": {
+"repo": "gemini-cli",
+"number": 3488,
+"created": "2025-07-07T22:18:05Z",
+"closed": "2025-08-22T17:44:49Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0264": {
+"repo": "hermes",
+"number": 37470,
+"created": "2026-06-02T15:25:52Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0265": {
+"repo": "goose",
+"number": 10032,
+"created": "2026-06-26T02:36:21Z",
+"closed": "2026-07-31T11:37:07Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0266": {
+"repo": "claude-code",
+"number": 25107,
+"created": "2026-02-11T21:57:08Z",
+"closed": "2026-02-15T09:11:27Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0267": {
+"repo": "openclaw",
+"number": 3452,
+"created": "2026-01-28T16:35:57Z",
+"closed": "2026-02-01T00:29:52Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0268": {
+"repo": "lossless-claw",
+"number": 472,
+"created": "2026-04-19T16:19:16Z",
+"closed": "2026-05-31T16:14:18Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0269": {
+"repo": "hermes",
+"number": 86831,
+"created": "2026-08-15T08:43:49Z",
+"closed": "2026-08-16T08:04:32Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0270": {
+"repo": "opencode",
+"number": 50159,
+"created": "2026-09-20T11:57:02Z",
+"closed": "2026-10-11T19:29:33Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0271": {
+"repo": "pi",
+"number": 6262,
+"created": "2026-07-02T17:59:40Z",
+"closed": "2026-07-02T18:40:05Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0272": {
+"repo": "claude-code",
+"number": 22201,
+"created": "2026-01-31T17:12:00Z",
+"closed": "2026-02-04T09:18:36Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0273": {
+"repo": "lossless-claw",
+"number": 963,
+"created": "2026-07-04T08:25:46Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0274": {
+"repo": "lossless-claw",
+"number": 1171,
+"created": "2026-09-15T16:04:18Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0275": {
+"repo": "hermes",
+"number": 160114,
+"created": "2026-11-25T17:32:05Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0276": {
+"repo": "cline",
+"number": 15749,
+"created": "2026-11-16T17:31:12Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0277": {
+"repo": "openclaw",
+"number": 26193,
+"created": "2026-02-25T06:14:16Z",
+"closed": "2026-02-25T06:18:10Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0278": {
+"repo": "pi",
+"number": 9381,
+"created": "2026-09-09T12:28:42Z",
+"closed": "2026-09-09T12:30:02Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0279": {
+"repo": "gemini-cli",
+"number": 16070,
+"created": "2026-01-07T15:00:54Z",
+"closed": "2026-01-07T16:33:56Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0280": {
+"repo": "opencode",
+"number": 9889,
+"created": "2026-01-21T21:30:58Z",
+"closed": "2026-03-28T03:01:52Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0281": {
+"repo": "claude-code",
+"number": 8656,
+"created": "2025-10-01T15:08:46Z",
+"closed": "2026-01-18T10:09:43Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0282": {
+"repo": "hermes",
+"number": 16617,
+"created": "2026-04-27T15:31:42Z",
+"closed": "2026-07-12T18:55:29Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0283": {
+"repo": "claude-code",
+"number": 93458,
+"created": "2026-09-10T19:50:08Z",
+"closed": "2026-11-16T22:12:36Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0284": {
+"repo": "lcm-x",
+"number": 3129,
+"created": "2026-11-28T13:15:59Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0285": {
+"repo": "lcm-x",
+"number": 626,
+"created": "2026-09-29T11:23:26Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0286": {
+"repo": "gemini-cli",
+"number": 10746,
+"created": "2025-10-08T20:16:46Z",
+"closed": "2026-01-11T00:33:00Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0287": {
+"repo": "lcm-x",
+"number": 1139,
+"created": "2026-10-13T02:47:00Z",
+"closed": "2026-10-13T03:23:23Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0288": {
+"repo": "opencode",
+"number": 72710,
+"created": "2026-12-18T06:52:16Z",
+"closed": "2026-12-18T06:54:11Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0289": {
+"repo": "gemini-cli",
+"number": 494,
+"created": "2025-05-22T20:50:21Z",
+"closed": "2025-06-03T20:17:28Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0290": {
+"repo": "opencode",
+"number": 63439,
+"created": "2026-11-12T02:45:15Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0291": {
+"repo": "cline",
+"number": 12111,
+"created": "2026-07-07T06:42:19Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0292": {
+"repo": "gemini-cli",
+"number": 6106,
+"created": "2025-08-13T02:18:14Z",
+"closed": "2025-09-20T18:07:15Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0293": {
+"repo": "openclaw",
+"number": 115414,
+"created": "2026-07-28T21:19:48Z",
+"closed": "2026-08-02T14:47:50Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0294": {
+"repo": "pi",
+"number": 12866,
+"created": "2026-12-06T13:16:16Z",
+"closed": "2026-12-06T13:16:25Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0295": {
+"repo": "opencode",
+"number": 31152,
+"created": "2026-06-06T21:31:21Z",
+"closed": "2026-08-31T02:10:54Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0296": {
+"repo": "gemini-cli",
+"number": 24902,
+"created": "2026-04-08T08:03:44Z",
+"closed": "2026-05-05T21:30:49Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0297": {
+"repo": "hermes",
+"number": 145256,
+"created": "2026-10-26T21:56:26Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0298": {
+"repo": "cline",
+"number": 1585,
+"created": "2025-02-01T07:07:50Z",
+"closed": "2025-06-23T04:39:12Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0299": {
+"repo": "opencode",
+"number": 1266,
+"created": "2025-07-24T00:11:36Z",
+"closed": "2025-12-28T01:05:15Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0300": {
+"repo": "opencode",
+"number": 20246,
+"created": "2026-03-31T10:33:37Z",
+"closed": "2026-07-04T03:08:07Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0301": {
+"repo": "gemini-cli",
+"number": 5160,
+"created": "2025-07-30T02:44:18Z",
+"closed": "2025-12-03T22:18:36Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0302": {
+"repo": "claude-code",
+"number": 12646,
+"created": "2025-11-28T19:04:43Z",
+"closed": "2025-12-02T09:08:23Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0303": {
+"repo": "opencode",
+"number": 63287,
+"created": "2026-11-11T09:18:15Z",
+"closed": "2026-11-12T09:19:47Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0304": {
+"repo": "lossless-claw",
+"number": 552,
+"created": "2026-05-02T16:10:03Z",
+"closed": "2026-11-07T08:26:16Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0305": {
+"repo": "lossless-claw",
+"number": 763,
+"created": "2026-05-28T12:48:32Z",
+"closed": "2026-06-08T15:28:56Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0306": {
+"repo": "opencode",
+"number": 69515,
+"created": "2026-12-09T20:10:34Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0307": {
+"repo": "gemini-cli",
+"number": 16213,
+"created": "2026-01-09T00:52:04Z",
+"closed": "2026-01-19T06:48:49Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0308": {
+"repo": "lossless-claw",
+"number": 346,
+"created": "2026-04-09T17:49:34Z",
+"closed": "2026-04-09T19:02:22Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0309": {
+"repo": "lossless-claw",
+"number": 1340,
+"created": "2026-11-24T02:06:22Z",
+"closed": "2026-11-25T08:01:53Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0310": {
+"repo": "hermes",
+"number": 33256,
+"created": "2026-05-27T13:35:13Z",
+"closed": "2026-06-12T22:05:02Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0311": {
+"repo": "openclaw",
+"number": 160861,
+"created": "2026-09-29T01:22:01Z",
+"closed": "2026-10-22T03:45:18Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0312": {
+"repo": "openclaw",
+"number": 1577,
+"created": "2026-01-24T08:52:21Z",
+"closed": "2026-01-28T16:00:39Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0313": {
+"repo": "claude-code",
+"number": 57541,
+"created": "2026-05-09T05:41:00Z",
+"closed": "2026-05-12T09:56:42Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0314": {
+"repo": "opencode",
+"number": 11497,
+"created": "2026-01-31T16:52:51Z",
+"closed": "2026-04-03T03:03:27Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0315": {
+"repo": "goose",
+"number": 6140,
+"created": "2025-12-16T17:24:44Z",
+"closed": "2025-12-23T10:24:48Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0316": {
+"repo": "gemini-cli",
+"number": 20564,
+"created": "2026-02-27T15:28:49Z",
+"closed": "2026-04-07T17:12:50Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0317": {
+"repo": "pi",
+"number": 4477,
+"created": "2026-05-13T14:31:05Z",
+"closed": "2026-05-13T14:31:23Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0318": {
+"repo": "opencode",
+"number": 72446,
+"created": "2026-12-17T22:36:35Z",
+"closed": "2026-12-24T14:48:27Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0319": {
+"repo": "opencode",
+"number": 51638,
+"created": "2026-09-27T09:36:58Z",
+"closed": "2026-12-18T09:19:48Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0320": {
+"repo": "claude-code",
+"number": 32311,
+"created": "2026-03-09T03:48:00Z",
+"closed": "2026-05-01T10:37:31Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0321": {
+"repo": "hermes",
+"number": 48621,
+"created": "2026-06-18T20:21:07Z",
+"closed": "2026-07-06T19:46:21Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0322": {
+"repo": "codex",
+"number": 29551,
+"created": "2026-06-23T03:57:05Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0323": {
+"repo": "pi",
+"number": 2646,
+"created": "2026-03-27T18:33:44Z",
+"closed": "2026-03-28T20:33:53Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0324": {
+"repo": "claude-code",
+"number": 113245,
+"created": "2026-12-01T07:46:46Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0325": {
+"repo": "goose",
+"number": 13569,
+"created": "2026-11-16T16:52:00Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0326": {
+"repo": "lossless-claw",
+"number": 902,
+"created": "2026-06-16T19:08:32Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0327": {
+"repo": "goose",
+"number": 3485,
+"created": "2025-07-17T20:51:39Z",
+"closed": "2025-09-29T14:28:34Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0328": {
+"repo": "lossless-claw",
+"number": 409,
+"created": "2026-04-12T07:50:01Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0329": {
+"repo": "openclaw",
+"number": 32106,
+"created": "2026-03-02T19:44:28Z",
+"closed": "2026-04-12T04:27:06Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0330": {
+"repo": "codex",
+"number": 17335,
+"created": "2026-04-10T13:23:40Z",
+"closed": "2026-06-29T17:19:44Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0331": {
+"repo": "pi",
+"number": 10330,
+"created": "2026-10-02T04:59:25Z",
+"closed": "2026-10-30T10:57:10Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0332": {
+"repo": "goose",
+"number": 12699,
+"created": "2026-10-06T00:21:32Z",
+"closed": "2026-11-18T18:24:27Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0333": {
+"repo": "lcm-x",
+"number": 2879,
+"created": "2026-11-18T23:47:54Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0334": {
+"repo": "openclaw",
+"number": 88561,
+"created": "2026-05-31T08:28:59Z",
+"closed": "2026-06-03T22:34:29Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0335": {
+"repo": "gemini-cli",
+"number": 16500,
+"created": "2026-01-13T10:43:50Z",
+"closed": "2026-01-20T08:53:45Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0336": {
+"repo": "codex",
+"number": 45630,
+"created": "2026-09-15T07:13:58Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0337": {
+"repo": "lcm-x",
+"number": 2982,
+"created": "2026-11-19T18:20:54Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0338": {
+"repo": "lcm-x",
+"number": 2130,
+"created": "2026-11-01T00:15:53Z",
+"closed": "2026-11-03T13:49:21Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0339": {
+"repo": "lcm-x",
+"number": 592,
+"created": "2026-09-28T11:45:25Z",
+"closed": "2026-10-01T10:24:18Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0340": {
+"repo": "openclaw",
+"number": 26010,
+"created": "2026-02-25T02:28:48Z",
+"closed": "2026-03-24T04:15:31Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0341": {
+"repo": "pi",
+"number": 3189,
+"created": "2026-04-14T22:51:35Z",
+"closed": "2026-04-16T10:05:47Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0342": {
+"repo": "goose",
+"number": 13336,
+"created": "2026-11-05T14:16:01Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0343": {
+"repo": "lossless-claw",
+"number": 992,
+"created": "2026-07-11T22:01:48Z",
+"closed": "2026-07-12T15:08:09Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0344": {
+"repo": "lossless-claw",
+"number": 439,
+"created": "2026-04-14T21:20:52Z",
+"closed": "2026-06-23T16:59:25Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0345": {
+"repo": "hermes",
+"number": 143829,
+"created": "2026-10-24T01:28:34Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0346": {
+"repo": "codex",
+"number": 40778,
+"created": "2026-08-26T03:55:07Z",
+"closed": "2026-12-19T20:33:11Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0347": {
+"repo": "opencode",
+"number": 2945,
+"created": "2025-10-03T08:51:03Z",
+"closed": "2026-03-25T03:45:14Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0348": {
+"repo": "hermes",
+"number": 112072,
+"created": "2026-09-15T16:32:59Z",
+"closed": "2026-09-16T02:10:56Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0349": {
+"repo": "opencode",
+"number": 31048,
+"created": "2026-06-06T01:02:14Z",
+"closed": "2026-09-21T02:12:52Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0350": {
+"repo": "pi",
+"number": 6484,
+"created": "2026-07-10T07:25:27Z",
+"closed": "2026-07-10T07:25:35Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0351": {
+"repo": "lcm-x",
+"number": 2733,
+"created": "2026-11-14T21:42:26Z",
+"closed": "2026-11-18T07:53:06Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0352": {
+"repo": "lcm-x",
+"number": 3006,
+"created": "2026-11-21T01:03:06Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0353": {
+"repo": "pi",
+"number": 6464,
+"created": "2026-07-09T16:57:50Z",
+"closed": "2026-07-09T19:45:28Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0354": {
+"repo": "goose",
+"number": 10402,
+"created": "2026-07-12T09:24:51Z",
+"closed": "2026-08-24T14:09:16Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0355": {
+"repo": "openclaw",
+"number": 39573,
+"created": "2026-03-08T07:05:13Z",
+"closed": "2026-04-26T02:01:57Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0356": {
+"repo": "cline",
+"number": 3095,
+"created": "2025-04-24T11:49:30Z",
+"closed": "2025-09-22T02:08:36Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0357": {
+"repo": "goose",
+"number": 3200,
+"created": "2025-07-01T18:26:40Z",
+"closed": "2025-07-02T20:42:34Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0358": {
+"repo": "claude-code",
+"number": 408,
+"created": "2025-03-09T16:12:37Z",
+"closed": "2025-03-10T02:51:24Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0359": {
+"repo": "gemini-cli",
+"number": 3342,
+"created": "2025-07-05T23:23:55Z",
+"closed": "2025-12-03T21:38:58Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0360": {
+"repo": "cline",
+"number": 14812,
+"created": "2026-10-03T21:01:35Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0361": {
+"repo": "lcm-x",
+"number": 255,
+"created": "2026-08-20T06:04:34Z",
+"closed": "2026-08-20T06:34:20Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0362": {
+"repo": "claude-code",
+"number": 36434,
+"created": "2026-03-20T02:01:05Z",
+"closed": "2026-03-23T09:26:43Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0363": {
+"repo": "lcm-x",
+"number": 788,
+"created": "2026-10-01T15:57:05Z",
+"closed": "2026-11-06T18:52:19Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0364": {
+"repo": "claude-code",
+"number": 31949,
+"created": "2026-03-07T22:26:05Z",
+"closed": "2026-04-05T22:14:01Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0365": {
+"repo": "opencode",
+"number": 40614,
+"created": "2026-08-05T09:10:14Z",
+"closed": "2026-10-06T02:13:24Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0366": {
+"repo": "codex",
+"number": 14559,
+"created": "2026-03-13T06:52:31Z",
+"closed": "2026-06-29T17:10:44Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0367": {
+"repo": "gemini-cli",
+"number": 30495,
+"created": "2026-11-27T10:31:04Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0368": {
+"repo": "lossless-claw",
+"number": 71,
+"created": "2026-03-15T01:41:49Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0369": {
+"repo": "pi",
+"number": 10033,
+"created": "2026-09-25T08:14:46Z",
+"closed": "2026-09-28T19:53:20Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0370": {
+"repo": "lcm-x",
+"number": 1165,
+"created": "2026-10-13T18:43:06Z",
+"closed": "2026-11-06T16:00:28Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0371": {
+"repo": "lossless-claw",
+"number": 226,
+"created": "2026-03-31T14:16:17Z",
+"closed": "2026-04-08T22:27:52Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0372": {
+"repo": "cline",
+"number": 10519,
+"created": "2026-05-03T01:13:03Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0373": {
+"repo": "claude-code",
+"number": 14810,
+"created": "2025-12-20T02:03:11Z",
+"closed": "2025-12-23T09:08:03Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0374": {
+"repo": "gemini-cli",
+"number": 30333,
+"created": "2026-11-17T12:05:12Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0375": {
+"repo": "goose",
+"number": 10828,
+"created": "2026-07-30T17:57:33Z",
+"closed": "2026-08-10T21:17:01Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0376": {
+"repo": "pi",
+"number": 9740,
+"created": "2026-09-18T08:17:54Z",
+"closed": "2026-09-18T11:38:50Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0377": {
+"repo": "lcm-x",
+"number": 3484,
+"created": "2026-12-11T12:59:16Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0378": {
+"repo": "lcm-x",
+"number": 1162,
+"created": "2026-10-13T18:42:55Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0379": {
+"repo": "opencode",
+"number": 298,
+"created": "2025-06-21T17:54:49Z",
+"closed": "2025-06-22T11:29:05Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0380": {
+"repo": "openclaw",
+"number": 167762,
+"created": "2026-10-09T09:55:34Z",
+"closed": "2026-11-14T03:30:53Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0381": {
+"repo": "openclaw",
+"number": 19608,
+"created": "2026-02-18T01:06:48Z",
+"closed": "2026-02-19T12:39:53Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0382": {
+"repo": "lossless-claw",
+"number": 1310,
+"created": "2026-11-07T07:55:52Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0383": {
+"repo": "openclaw",
+"number": 150489,
+"created": "2026-09-17T01:48:49Z",
+"closed": "2026-09-17T18:44:47Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0384": {
+"repo": "claude-code",
+"number": 109773,
+"created": "2026-11-14T03:56:01Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0385": {
+"repo": "hermes",
+"number": 12440,
+"created": "2026-04-19T07:03:23Z",
+"closed": "2026-06-10T09:01:07Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0386": {
+"repo": "codex",
+"number": 28736,
+"created": "2026-06-17T14:06:26Z",
+"closed": "2026-07-20T19:03:43Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0387": {
+"repo": "openclaw",
+"number": 22914,
+"created": "2026-02-21T20:28:21Z",
+"closed": "2026-03-21T04:08:03Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0388": {
+"repo": "gemini-cli",
+"number": 7003,
+"created": "2025-08-25T15:56:04Z",
+"closed": "2025-09-12T14:59:36Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0389": {
+"repo": "opencode",
+"number": 17065,
+"created": "2026-03-11T16:36:15Z",
+"closed": "2026-03-11T17:02:41Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0390": {
+"repo": "pi",
+"number": 8371,
+"created": "2026-08-19T16:07:25Z",
+"closed": "2026-08-19T16:07:36Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0391": {
+"repo": "lossless-claw",
+"number": 134,
+"created": "2026-03-19T15:14:49Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0392": {
+"repo": "gemini-cli",
+"number": 5731,
+"created": "2025-08-06T23:23:34Z",
+"closed": "2025-08-06T23:53:10Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0393": {
+"repo": "pi",
+"number": 7140,
+"created": "2026-07-26T12:34:00Z",
+"closed": "2026-07-26T12:34:09Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0394": {
+"repo": "cline",
+"number": 15867,
+"created": "2026-11-25T12:25:12Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0395": {
+"repo": "opencode",
+"number": 4315,
+"created": "2025-11-14T03:48:25Z",
+"closed": "2026-01-13T18:43:17Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0396": {
+"repo": "claude-code",
+"number": 18264,
+"created": "2026-01-15T02:03:42Z",
+"closed": "2026-07-02T22:28:06Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0397": {
+"repo": "cline",
+"number": 15483,
+"created": "2026-11-01T13:15:42Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0398": {
+"repo": "codex",
+"number": 36057,
+"created": "2026-07-30T01:47:24Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0399": {
+"repo": "gemini-cli",
+"number": 4570,
+"created": "2025-07-21T01:39:23Z",
+"closed": "2025-08-04T00:10:30Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0400": {
+"repo": "gemini-cli",
+"number": 19475,
+"created": "2026-02-18T21:49:38Z",
+"closed": "2026-04-09T16:34:34Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0401": {
+"repo": "claude-code",
+"number": 19277,
+"created": "2026-01-19T16:31:30Z",
+"closed": "2026-01-19T16:34:31Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0402": {
+"repo": "lcm-x",
+"number": 2469,
+"created": "2026-11-07T22:09:05Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0403": {
+"repo": "openclaw",
+"number": 87728,
+"created": "2026-05-28T17:31:36Z",
+"closed": "2026-05-28T17:36:53Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0404": {
+"repo": "claude-code",
+"number": 59842,
+"created": "2026-05-16T23:06:24Z",
+"closed": "2026-06-15T12:08:49Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0405": {
+"repo": "lcm-x",
+"number": 3081,
+"created": "2026-11-23T21:56:18Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0406": {
+"repo": "hermes",
+"number": 97488,
+"created": "2026-08-28T22:37:37Z",
+"closed": "2026-08-31T02:46:24Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0407": {
+"repo": "gemini-cli",
+"number": 22942,
+"created": "2026-03-18T14:45:58Z",
+"closed": "2026-07-24T02:19:23Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0408": {
+"repo": "lossless-claw",
+"number": 206,
+"created": "2026-03-29T04:20:27Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0409": {
+"repo": "lossless-claw",
+"number": 1293,
+"created": "2026-11-07T07:54:40Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0410": {
+"repo": "codex",
+"number": 52009,
+"created": "2026-10-08T08:28:53Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0411": {
+"repo": "openclaw",
+"number": 110075,
+"created": "2026-07-17T16:08:17Z",
+"closed": "2026-07-31T17:01:53Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0412": {
+"repo": "lossless-claw",
+"number": 1311,
+"created": "2026-11-07T07:55:54Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0413": {
+"repo": "openclaw",
+"number": 74907,
+"created": "2026-04-30T06:27:59Z",
+"closed": "2026-06-14T05:08:11Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0414": {
+"repo": "lcm-x",
+"number": 499,
+"created": "2026-09-24T16:18:27Z",
+"closed": "2026-10-01T08:11:22Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0415": {
+"repo": "opencode",
+"number": 56296,
+"created": "2026-10-17T03:28:36Z",
+"closed": "2026-10-22T16:45:28Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0416": {
+"repo": "pi",
+"number": 8596,
+"created": "2026-08-25T03:17:26Z",
+"closed": "2026-08-25T03:17:33Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0417": {
+"repo": "gemini-cli",
+"number": 20508,
+"created": "2026-02-26T23:18:06Z",
+"closed": "2026-04-08T14:58:45Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0418": {
+"repo": "claude-code",
+"number": 9353,
+"created": "2025-10-11T06:37:53Z",
+"closed": "2025-10-19T03:53:25Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0419": {
+"repo": "lcm-x",
+"number": 559,
+"created": "2026-09-27T02:50:45Z",
+"closed": "2026-09-27T03:16:02Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0420": {
+"repo": "claude-code",
+"number": 19567,
+"created": "2026-01-20T21:31:46Z",
+"closed": "2026-03-01T22:07:26Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0421": {
+"repo": "opencode",
+"number": 28611,
+"created": "2026-05-21T08:17:38Z",
+"closed": "2026-07-21T03:02:29Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0422": {
+"repo": "codex",
+"number": 61759,
+"created": "2026-11-16T06:35:19Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0423": {
+"repo": "pi",
+"number": 6553,
+"created": "2026-07-11T21:02:29Z",
+"closed": "2026-07-11T21:02:37Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0424": {
+"repo": "opencode",
+"number": 52409,
+"created": "2026-10-01T01:47:08Z",
+"closed": "2026-10-01T03:26:13Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0425": {
+"repo": "cline",
+"number": 15911,
+"created": "2026-11-29T10:44:08Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0426": {
+"repo": "lcm-x",
+"number": 2321,
+"created": "2026-11-06T17:21:20Z",
+"closed": "2026-11-07T23:36:25Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0427": {
+"repo": "hermes",
+"number": 139599,
+"created": "2026-10-16T03:37:00Z",
+"closed": "2026-12-01T17:24:51Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0428": {
+"repo": "goose",
+"number": 13475,
+"created": "2026-11-12T19:17:33Z",
+"closed": "2026-11-12T21:33:33Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0429": {
+"repo": "hermes",
+"number": 8548,
+"created": "2026-04-12T18:51:51Z",
+"closed": "2026-04-12T18:54:44Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0430": {
+"repo": "openclaw",
+"number": 221871,
+"created": "2026-12-13T22:10:50Z",
+"closed": "2026-12-15T09:46:44Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0431": {
+"repo": "cline",
+"number": 9594,
+"created": "2026-02-27T21:45:30Z",
+"closed": "2026-07-29T09:59:57Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0432": {
+"repo": "goose",
+"number": 13544,
+"created": "2026-11-15T08:27:39Z",
+"closed": "2026-12-02T17:24:53Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0433": {
+"repo": "gemini-cli",
+"number": 14445,
+"created": "2025-12-03T13:24:54Z",
+"closed": "2026-01-28T00:27:10Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0434": {
+"repo": "gemini-cli",
+"number": 4706,
+"created": "2025-07-23T06:59:32Z",
+"closed": "2025-07-24T13:34:02Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0435": {
+"repo": "openclaw",
+"number": 227234,
+"created": "2026-12-18T15:58:26Z",
+"closed": "2026-12-18T16:38:50Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0436": {
+"repo": "opencode",
+"number": 54690,
+"created": "2026-10-12T04:18:22Z",
+"closed": "2026-10-13T04:21:37Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0437": {
+"repo": "goose",
+"number": 11187,
+"created": "2026-08-12T22:31:05Z",
+"closed": "2026-08-19T22:55:27Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0438": {
+"repo": "gemini-cli",
+"number": 15188,
+"created": "2025-12-17T10:06:02Z",
+"closed": "2025-12-17T20:40:46Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0439": {
+"repo": "goose",
+"number": 13084,
+"created": "2026-10-22T15:57:53Z",
+"closed": "2026-10-29T15:24:25Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0440": {
+"repo": "claude-code",
+"number": 81702,
+"created": "2026-07-27T16:23:34Z",
+"closed": "2026-09-06T22:15:22Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0441": {
+"repo": "lossless-claw",
+"number": 1153,
+"created": "2026-09-07T08:49:34Z",
+"closed": "2026-09-07T09:47:55Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0442": {
+"repo": "goose",
+"number": 11881,
+"created": "2026-09-06T08:09:19Z",
+"closed": "2026-09-09T22:11:27Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0443": {
+"repo": "lcm-x",
+"number": 3093,
+"created": "2026-11-25T13:58:14Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0444": {
+"repo": "pi",
+"number": 103,
+"created": "2025-12-03T16:25:53Z",
+"closed": "2025-12-03T21:05:27Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0445": {
+"repo": "goose",
+"number": 14145,
+"created": "2026-12-09T15:41:40Z",
+"closed": "2026-12-15T09:12:49Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0446": {
+"repo": "openclaw",
+"number": 81520,
+"created": "2026-05-13T19:59:14Z",
+"closed": "2026-06-14T02:14:18Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0447": {
+"repo": "hermes",
+"number": 23767,
+"created": "2026-05-11T12:45:31Z",
+"closed": "2026-06-21T18:44:33Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0448": {
+"repo": "claude-code",
+"number": 105017,
+"created": "2026-10-25T14:39:26Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0449": {
+"repo": "opencode",
+"number": 35905,
+"created": "2026-07-08T12:40:30Z",
+"closed": "2026-10-01T13:19:34Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0450": {
+"repo": "lcm-x",
+"number": 753,
+"created": "2026-10-01T10:23:28Z",
+"closed": "2026-10-28T00:49:20Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0451": {
+"repo": "pi",
+"number": 6100,
+"created": "2026-06-26T21:39:14Z",
+"closed": "2026-06-26T23:02:25Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0452": {
+"repo": "openclaw",
+"number": 77738,
+"created": "2026-05-05T07:37:12Z",
+"closed": "2026-05-14T10:58:01Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0453": {
+"repo": "codex",
+"number": 67674,
+"created": "2026-12-13T12:33:51Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0454": {
+"repo": "gemini-cli",
+"number": 8108,
+"created": "2025-09-09T20:01:33Z",
+"closed": "2025-12-14T00:32:10Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0455": {
+"repo": "codex",
+"number": 59377,
+"created": "2026-11-04T10:27:39Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0456": {
+"repo": "goose",
+"number": 9529,
+"created": "2026-05-31T00:28:05Z",
+"closed": "2026-06-16T19:16:40Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0457": {
+"repo": "hermes",
+"number": 121121,
+"created": "2026-09-24T06:11:34Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0458": {
+"repo": "goose",
+"number": 8724,
+"created": "2026-04-21T12:54:14Z",
+"closed": "2026-05-15T18:02:56Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0459": {
+"repo": "claude-code",
+"number": 103977,
+"created": "2026-10-21T10:48:18Z",
+"closed": "2026-12-08T22:21:16Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0460": {
+"repo": "hermes",
+"number": 147331,
+"created": "2026-10-31T21:07:09Z",
+"closed": "2026-12-05T04:33:39Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0461": {
+"repo": "gemini-cli",
+"number": 16488,
+"created": "2026-01-13T06:19:32Z",
+"closed": "2026-04-19T00:45:30Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0462": {
+"repo": "lossless-claw",
+"number": 1177,
+"created": "2026-09-17T00:56:37Z",
+"closed": "2026-09-18T23:08:46Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0463": {
+"repo": "openclaw",
+"number": 180394,
+"created": "2026-10-22T07:04:52Z",
+"closed": "2026-10-22T07:12:33Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0464": {
+"repo": "cline",
+"number": 15159,
+"created": "2026-10-17T10:22:11Z",
+"closed": "2026-10-20T23:56:18Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0465": {
+"repo": "pi",
+"number": 10982,
+"created": "2026-10-15T08:57:39Z",
+"closed": null,
+"state": "OPEN",
+"reason": "REOPENED",
+"prs": []
+},
+"F0466": {
+"repo": "lcm-x",
+"number": 806,
+"created": "2026-10-01T19:21:20Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0467": {
+"repo": "pi",
+"number": 12417,
+"created": "2026-11-23T06:38:55Z",
+"closed": "2026-11-23T06:39:04Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0468": {
+"repo": "lcm-x",
+"number": 659,
+"created": "2026-09-30T07:42:46Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0469": {
+"repo": "gemini-cli",
+"number": 30547,
+"created": "2026-11-30T02:41:03Z",
+"closed": "2026-12-16T06:25:35Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0470": {
+"repo": "lossless-claw",
+"number": 272,
+"created": "2026-04-05T03:56:37Z",
+"closed": "2026-04-08T22:06:04Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0471": {
+"repo": "openclaw",
+"number": 204771,
+"created": "2026-11-24T16:39:22Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0472": {
+"repo": "lossless-claw",
+"number": 313,
+"created": "2026-04-07T15:37:21Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0473": {
+"repo": "opencode",
+"number": 18037,
+"created": "2026-03-18T05:14:35Z",
+"closed": "2026-07-03T03:16:39Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0474": {
+"repo": "gemini-cli",
+"number": 2554,
+"created": "2025-06-29T08:49:38Z",
+"closed": "2025-08-22T16:36:35Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0475": {
+"repo": "hermes",
+"number": 135649,
+"created": "2026-10-09T14:07:36Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0476": {
+"repo": "hermes",
+"number": 76352,
+"created": "2026-08-01T18:57:25Z",
+"closed": "2026-08-01T19:03:17Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0477": {
+"repo": "claude-code",
+"number": 72223,
+"created": "2026-06-29T08:13:53Z",
+"closed": "2026-08-16T10:10:50Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0478": {
+"repo": "pi",
+"number": 13428,
+"created": "2026-12-21T07:03:25Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0479": {
+"repo": "goose",
+"number": 12897,
+"created": "2026-10-14T19:27:26Z",
+"closed": "2026-10-15T01:14:47Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0480": {
+"repo": "pi",
+"number": 2574,
+"created": "2026-03-24T18:39:25Z",
+"closed": "2026-03-24T18:39:36Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0481": {
+"repo": "lossless-claw",
+"number": 888,
+"created": "2026-06-12T12:44:36Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0482": {
+"repo": "pi",
+"number": 6879,
+"created": "2026-07-20T19:53:09Z",
+"closed": "2026-08-28T11:41:01Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null,
+null
+]
+},
+"F0483": {
+"repo": "pi",
+"number": 8638,
+"created": "2026-08-25T16:24:55Z",
+"closed": "2026-08-26T09:24:01Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0484": {
+"repo": "gemini-cli",
+"number": 20785,
+"created": "2026-03-01T20:16:27Z",
+"closed": "2026-04-16T19:23:14Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0485": {
+"repo": "lossless-claw",
+"number": 1391,
+"created": "2026-12-20T14:40:56Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0486": {
+"repo": "pi",
+"number": 8498,
+"created": "2026-08-22T22:30:02Z",
+"closed": "2026-08-22T22:30:14Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0487": {
+"repo": "hermes",
+"number": 175972,
+"created": "2026-12-24T18:54:49Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0488": {
+"repo": "openclaw",
+"number": 15008,
+"created": "2026-02-12T21:34:17Z",
+"closed": "2026-02-13T15:10:31Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0489": {
+"repo": "openclaw",
+"number": 41432,
+"created": "2026-03-09T20:51:56Z",
+"closed": "2026-04-24T21:10:38Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0490": {
+"repo": "pi",
+"number": 4959,
+"created": "2026-05-25T01:12:49Z",
+"closed": "2026-05-25T01:12:58Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0491": {
+"repo": "pi",
+"number": 2305,
+"created": "2026-03-17T17:01:21Z",
+"closed": "2026-03-17T23:08:59Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0492": {
+"repo": "claude-code",
+"number": 26698,
+"created": "2026-02-18T21:40:12Z",
+"closed": "2026-02-22T09:10:58Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0493": {
+"repo": "claude-code",
+"number": 56102,
+"created": "2026-05-04T19:16:32Z",
+"closed": "2026-05-04T19:20:15Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0494": {
+"repo": "goose",
+"number": 14417,
+"created": "2026-12-20T12:50:34Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0495": {
+"repo": "cline",
+"number": 5740,
+"created": "2025-08-21T18:34:19Z",
+"closed": "2026-01-07T20:55:30Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0496": {
+"repo": "hermes",
+"number": 160156,
+"created": "2026-11-25T19:28:21Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0497": {
+"repo": "claude-code",
+"number": 10010,
+"created": "2025-10-20T22:30:02Z",
+"closed": "2026-02-12T10:26:29Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0498": {
+"repo": "lossless-claw",
+"number": 282,
+"created": "2026-04-06T01:49:55Z",
+"closed": "2026-04-08T22:06:03Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0499": {
+"repo": "openclaw",
+"number": 84857,
+"created": "2026-05-21T06:48:32Z",
+"closed": "2026-05-24T00:00:57Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0500": {
+"repo": "cline",
+"number": 7379,
+"created": "2025-11-09T10:00:03Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0501": {
+"repo": "cline",
+"number": 15926,
+"created": "2026-12-01T11:06:05Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0502": {
+"repo": "gemini-cli",
+"number": 20070,
+"created": "2026-02-23T20:50:21Z",
+"closed": "2026-03-03T09:32:39Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0503": {
+"repo": "lossless-claw",
+"number": 544,
+"created": "2026-04-30T21:20:05Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0504": {
+"repo": "lossless-claw",
+"number": 1366,
+"created": "2026-12-03T19:36:49Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0505": {
+"repo": "codex",
+"number": 60808,
+"created": "2026-11-11T14:08:09Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0506": {
+"repo": "claude-code",
+"number": 68877,
+"created": "2026-06-16T17:11:07Z",
+"closed": "2026-07-28T22:28:05Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0507": {
+"repo": "opencode",
+"number": 16400,
+"created": "2026-03-06T21:43:07Z",
+"closed": "2026-03-06T21:45:22Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0508": {
+"repo": "openclaw",
+"number": 12170,
+"created": "2026-02-08T23:18:23Z",
+"closed": "2026-02-23T02:13:44Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0509": {
+"repo": "opencode",
+"number": 8791,
+"created": "2026-01-16T03:03:26Z",
+"closed": "2026-02-15T21:33:02Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0510": {
+"repo": "openclaw",
+"number": 132162,
+"created": "2026-08-28T22:24:00Z",
+"closed": "2026-08-28T22:25:40Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0511": {
+"repo": "hermes",
+"number": 146561,
+"created": "2026-10-29T16:40:25Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0512": {
+"repo": "opencode",
+"number": 69272,
+"created": "2026-12-09T01:40:13Z",
+"closed": "2026-12-10T20:08:57Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0513": {
+"repo": "gemini-cli",
+"number": 16310,
+"created": "2026-01-10T11:08:14Z",
+"closed": "2026-04-12T00:44:28Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0514": {
+"repo": "claude-code",
+"number": 105316,
+"created": "2026-10-26T23:57:11Z",
+"closed": "2026-11-27T09:24:42Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0515": {
+"repo": "codex",
+"number": 18052,
+"created": "2026-04-16T02:58:14Z",
+"closed": "2026-06-29T17:16:10Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0516": {
+"repo": "gemini-cli",
+"number": 24509,
+"created": "2026-04-02T07:38:15Z",
+"closed": "2026-04-03T18:11:41Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0517": {
+"repo": "gemini-cli",
+"number": 10858,
+"created": "2025-10-09T22:25:37Z",
+"closed": "2026-01-11T00:33:48Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0518": {
+"repo": "pi",
+"number": 12265,
+"created": "2026-11-17T16:28:07Z",
+"closed": null,
+"state": "OPEN",
+"reason": "REOPENED",
+"prs": []
+},
+"F0519": {
+"repo": "opencode",
+"number": 30609,
+"created": "2026-06-03T18:37:53Z",
+"closed": "2026-08-09T02:41:51Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0520": {
+"repo": "claude-code",
+"number": 26290,
+"created": "2026-02-17T11:38:40Z",
+"closed": "2026-02-17T12:18:29Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0521": {
+"repo": "lossless-claw",
+"number": 290,
+"created": "2026-04-06T12:49:03Z",
+"closed": "2026-04-08T22:25:04Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0522": {
+"repo": "hermes",
+"number": 140652,
+"created": "2026-10-17T17:23:24Z",
+"closed": "2026-10-18T07:33:08Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0523": {
+"repo": "cline",
+"number": 13457,
+"created": "2026-08-21T11:03:54Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0524": {
+"repo": "cline",
+"number": 6564,
+"created": "2025-09-30T03:41:59Z",
+"closed": "2025-12-30T21:07:27Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0525": {
+"repo": "goose",
+"number": 13912,
+"created": "2026-11-29T20:21:11Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0526": {
+"repo": "claude-code",
+"number": 63848,
+"created": "2026-05-30T03:13:52Z",
+"closed": "2026-07-03T10:59:29Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0527": {
+"repo": "gemini-cli",
+"number": 14817,
+"created": "2025-12-09T12:31:10Z",
+"closed": "2025-12-09T15:25:31Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0528": {
+"repo": "codex",
+"number": 37030,
+"created": "2026-08-05T05:20:55Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0529": {
+"repo": "opencode",
+"number": 62710,
+"created": "2026-11-08T06:58:21Z",
+"closed": "2026-12-15T16:55:56Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0530": {
+"repo": "hermes",
+"number": 117093,
+"created": "2026-09-20T08:16:41Z",
+"closed": "2026-09-21T03:41:33Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0531": {
+"repo": "gemini-cli",
+"number": 16973,
+"created": "2026-01-18T14:57:41Z",
+"closed": "2026-01-28T04:07:45Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0532": {
+"repo": "lcm-x",
+"number": 1067,
+"created": "2026-10-10T12:01:47Z",
+"closed": "2026-11-06T15:59:41Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0533": {
+"repo": "claude-code",
+"number": 67893,
+"created": "2026-06-12T12:28:08Z",
+"closed": "2026-07-27T22:27:32Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0534": {
+"repo": "pi",
+"number": 1937,
+"created": "2026-03-07T20:54:17Z",
+"closed": "2026-03-07T23:18:32Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0535": {
+"repo": "lcm-x",
+"number": 1074,
+"created": "2026-10-10T14:22:33Z",
+"closed": "2026-11-06T15:59:44Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0536": {
+"repo": "codex",
+"number": 45393,
+"created": "2026-09-14T09:21:31Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0537": {
+"repo": "opencode",
+"number": 66692,
+"created": "2026-11-26T22:59:39Z",
+"closed": "2026-11-26T23:00:51Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0538": {
+"repo": "opencode",
+"number": 16786,
+"created": "2026-03-09T17:10:18Z",
+"closed": "2026-07-04T03:12:16Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0539": {
+"repo": "hermes",
+"number": 126021,
+"created": "2026-09-28T05:33:08Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0540": {
+"repo": "opencode",
+"number": 52954,
+"created": "2026-10-03T14:40:44Z",
+"closed": "2026-11-27T13:57:38Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0541": {
+"repo": "hermes",
+"number": 62732,
+"created": "2026-07-11T16:16:05Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0542": {
+"repo": "goose",
+"number": 1208,
+"created": "2025-02-12T21:15:23Z",
+"closed": "2025-06-17T05:16:07Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0543": {
+"repo": "pi",
+"number": 12664,
+"created": "2026-11-29T10:36:07Z",
+"closed": null,
+"state": "OPEN",
+"reason": "REOPENED",
+"prs": []
+},
+"F0544": {
+"repo": "codex",
+"number": 21569,
+"created": "2026-05-07T17:49:23Z",
+"closed": "2026-06-29T17:12:35Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0545": {
+"repo": "openclaw",
+"number": 79390,
+"created": "2026-05-08T12:25:43Z",
+"closed": "2026-06-14T22:30:01Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0546": {
+"repo": "codex",
+"number": 54226,
+"created": "2026-10-15T07:56:55Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0547": {
+"repo": "codex",
+"number": 24014,
+"created": "2026-05-22T06:03:00Z",
+"closed": "2026-06-12T20:29:44Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0548": {
+"repo": "gemini-cli",
+"number": 15643,
+"created": "2025-12-28T16:44:05Z",
+"closed": "2026-03-29T00:42:38Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0549": {
+"repo": "hermes",
+"number": 144167,
+"created": "2026-10-24T22:12:08Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0550": {
+"repo": "goose",
+"number": 4136,
+"created": "2025-08-16T14:55:05Z",
+"closed": "2025-10-11T18:36:42Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0551": {
+"repo": "lcm-x",
+"number": 3799,
+"created": "2026-12-23T13:11:59Z",
+"closed": "2026-12-24T04:02:20Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0552": {
+"repo": "goose",
+"number": 7091,
+"created": "2026-02-09T16:04:49Z",
+"closed": "2026-03-11T19:59:01Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0553": {
+"repo": "pi",
+"number": 4739,
+"created": "2026-05-19T06:45:28Z",
+"closed": "2026-05-19T06:45:38Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0554": {
+"repo": "openclaw",
+"number": 47729,
+"created": "2026-03-16T01:20:25Z",
+"closed": "2026-04-25T02:56:41Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0555": {
+"repo": "codex",
+"number": 32533,
+"created": "2026-07-12T07:07:41Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0556": {
+"repo": "goose",
+"number": 11676,
+"created": "2026-08-29T19:52:24Z",
+"closed": "2026-09-01T17:24:19Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0557": {
+"repo": "hermes",
+"number": 106645,
+"created": "2026-09-09T14:27:15Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0558": {
+"repo": "cline",
+"number": 1730,
+"created": "2025-02-10T10:31:31Z",
+"closed": "2025-06-23T06:12:55Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0559": {
+"repo": "lcm-x",
+"number": 263,
+"created": "2026-08-20T09:33:47Z",
+"closed": "2026-08-20T17:48:08Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0560": {
+"repo": "opencode",
+"number": 75474,
+"created": "2026-12-23T00:29:22Z",
+"closed": "2026-12-24T10:09:51Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0561": {
+"repo": "claude-code",
+"number": 46028,
+"created": "2026-04-10T02:26:09Z",
+"closed": "2026-05-22T22:34:16Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0562": {
+"repo": "claude-code",
+"number": 71794,
+"created": "2026-06-27T11:59:26Z",
+"closed": "2026-08-13T10:28:20Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0563": {
+"repo": "codex",
+"number": 64435,
+"created": "2026-11-28T08:43:33Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0564": {
+"repo": "lcm-x",
+"number": 2855,
+"created": "2026-11-18T14:54:36Z",
+"closed": "2026-11-22T09:52:47Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0565": {
+"repo": "openclaw",
+"number": 11057,
+"created": "2026-02-07T10:23:55Z",
+"closed": "2026-04-29T09:08:16Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0566": {
+"repo": "codex",
+"number": 70343,
+"created": "2026-12-23T15:19:00Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0567": {
+"repo": "lossless-claw",
+"number": 566,
+"created": "2026-05-03T13:31:40Z",
+"closed": "2026-05-03T21:57:37Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null,
+null
+]
+},
+"F0568": {
+"repo": "hermes",
+"number": 146968,
+"created": "2026-10-30T19:14:36Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0569": {
+"repo": "pi",
+"number": 92,
+"created": "2025-12-02T15:01:18Z",
+"closed": "2025-12-03T23:26:06Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0570": {
+"repo": "codex",
+"number": 46057,
+"created": "2026-09-16T23:29:39Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0571": {
+"repo": "openclaw",
+"number": 216412,
+"created": "2026-12-08T23:28:45Z",
+"closed": "2026-12-14T20:26:42Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0572": {
+"repo": "openclaw",
+"number": 63865,
+"created": "2026-04-09T17:21:27Z",
+"closed": "2026-04-26T04:42:53Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0573": {
+"repo": "gemini-cli",
+"number": 10116,
+"created": "2025-09-28T21:24:40Z",
+"closed": "2025-10-01T17:43:23Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0574": {
+"repo": "openclaw",
+"number": 39282,
+"created": "2026-03-08T00:14:53Z",
+"closed": "2026-04-24T20:29:48Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0575": {
+"repo": "codex",
+"number": 13627,
+"created": "2026-03-05T21:57:47Z",
+"closed": "2026-03-06T07:19:13Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0576": {
+"repo": "opencode",
+"number": 37551,
+"created": "2026-07-17T19:48:48Z",
+"closed": "2026-09-16T02:09:58Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0577": {
+"repo": "claude-code",
+"number": 53839,
+"created": "2026-04-27T09:24:10Z",
+"closed": "2026-06-11T22:41:50Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0578": {
+"repo": "codex",
+"number": 27341,
+"created": "2026-06-10T07:54:19Z",
+"closed": "2026-06-16T09:56:47Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0579": {
+"repo": "lcm-x",
+"number": 2827,
+"created": "2026-11-17T23:56:41Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0580": {
+"repo": "opencode",
+"number": 37,
+"created": "2025-05-18T19:02:04Z",
+"closed": "2025-05-19T11:18:08Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0581": {
+"repo": "codex",
+"number": 33910,
+"created": "2026-07-17T21:36:13Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0582": {
+"repo": "lossless-claw",
+"number": 605,
+"created": "2026-05-05T07:31:31Z",
+"closed": "2026-06-04T23:01:06Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0583": {
+"repo": "claude-code",
+"number": 91460,
+"created": "2026-09-02T10:18:45Z",
+"closed": "2026-11-10T22:13:56Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0584": {
+"repo": "pi",
+"number": 8991,
+"created": "2026-09-02T07:21:17Z",
+"closed": "2026-09-02T07:21:27Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0585": {
+"repo": "codex",
+"number": 5366,
+"created": "2025-10-20T05:33:49Z",
+"closed": "2025-12-14T01:53:05Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0586": {
+"repo": "goose",
+"number": 13914,
+"created": "2026-11-29T20:34:40Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0587": {
+"repo": "hermes",
+"number": 140226,
+"created": "2026-10-17T01:27:43Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0588": {
+"repo": "pi",
+"number": 8651,
+"created": "2026-08-25T23:20:28Z",
+"closed": "2026-08-25T23:20:38Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0589": {
+"repo": "claude-code",
+"number": 70477,
+"created": "2026-06-24T01:18:42Z",
+"closed": "2026-11-02T22:13:14Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0590": {
+"repo": "goose",
+"number": 13919,
+"created": "2026-11-30T10:30:27Z",
+"closed": "2026-12-14T17:51:56Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0591": {
+"repo": "lcm-x",
+"number": 483,
+"created": "2026-09-24T08:09:52Z",
+"closed": "2026-09-24T11:52:13Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0592": {
+"repo": "codex",
+"number": 54467,
+"created": "2026-10-16T01:43:57Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0593": {
+"repo": "opencode",
+"number": 36714,
+"created": "2026-07-13T17:33:50Z",
+"closed": "2026-07-13T19:19:01Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0594": {
+"repo": "codex",
+"number": 3416,
+"created": "2025-09-10T14:03:07Z",
+"closed": "2025-09-27T06:52:42Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0595": {
+"repo": "claude-code",
+"number": 65336,
+"created": "2026-06-04T10:07:15Z",
+"closed": "2026-07-09T22:38:13Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0596": {
+"repo": "codex",
+"number": 24432,
+"created": "2026-05-25T09:44:42Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0597": {
+"repo": "claude-code",
+"number": 87561,
+"created": "2026-08-18T07:32:29Z",
+"closed": "2026-09-20T22:14:31Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0598": {
+"repo": "claude-code",
+"number": 110435,
+"created": "2026-11-16T14:41:46Z",
+"closed": "2026-12-15T10:16:33Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0599": {
+"repo": "codex",
+"number": 44020,
+"created": "2026-09-09T02:43:28Z",
+"closed": "2026-09-09T02:43:34Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0600": {
+"repo": "pi",
+"number": 5845,
+"created": "2026-06-17T15:24:57Z",
+"closed": "2026-06-17T15:25:11Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0601": {
+"repo": "goose",
+"number": 13817,
+"created": "2026-11-25T14:15:00Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0602": {
+"repo": "lossless-claw",
+"number": 1127,
+"created": "2026-08-27T17:10:27Z",
+"closed": "2026-08-27T18:12:00Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0603": {
+"repo": "lossless-claw",
+"number": 1303,
+"created": "2026-11-07T07:55:26Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0604": {
+"repo": "opencode",
+"number": 53153,
+"created": "2026-10-04T13:50:51Z",
+"closed": "2026-10-04T16:48:32Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0605": {
+"repo": "claude-code",
+"number": 107906,
+"created": "2026-11-06T11:27:07Z",
+"closed": "2026-12-11T22:23:02Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0606": {
+"repo": "gemini-cli",
+"number": 24634,
+"created": "2026-04-03T20:25:00Z",
+"closed": "2026-04-09T03:43:46Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0607": {
+"repo": "hermes",
+"number": 29152,
+"created": "2026-05-20T07:01:45Z",
+"closed": "2026-07-13T08:48:35Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0608": {
+"repo": "hermes",
+"number": 123923,
+"created": "2026-09-26T12:20:32Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0609": {
+"repo": "lcm-x",
+"number": 89,
+"created": "2026-08-15T20:16:31Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0610": {
+"repo": "opencode",
+"number": 28355,
+"created": "2026-05-19T14:37:30Z",
+"closed": "2026-08-07T03:00:56Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0611": {
+"repo": "openclaw",
+"number": 84193,
+"created": "2026-05-19T15:05:37Z",
+"closed": "2026-06-15T01:11:49Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0612": {
+"repo": "goose",
+"number": 11505,
+"created": "2026-08-23T13:26:53Z",
+"closed": "2026-09-14T21:17:30Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0613": {
+"repo": "codex",
+"number": 58192,
+"created": "2026-10-29T23:44:21Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0614": {
+"repo": "goose",
+"number": 13691,
+"created": "2026-11-20T09:34:58Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0615": {
+"repo": "opencode",
+"number": 62075,
+"created": "2026-11-05T13:44:06Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0616": {
+"repo": "codex",
+"number": 28150,
+"created": "2026-06-14T03:16:44Z",
+"closed": "2026-06-29T17:11:05Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0617": {
+"repo": "pi",
+"number": 4497,
+"created": "2026-05-13T21:46:02Z",
+"closed": "2026-05-13T21:46:19Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0618": {
+"repo": "claude-code",
+"number": 50385,
+"created": "2026-04-18T13:07:14Z",
+"closed": "2026-04-18T14:39:56Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0619": {
+"repo": "codex",
+"number": 16328,
+"created": "2026-03-31T12:43:26Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0620": {
+"repo": "pi",
+"number": 6832,
+"created": "2026-07-19T17:22:28Z",
+"closed": "2026-07-19T17:22:36Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0621": {
+"repo": "lossless-claw",
+"number": 108,
+"created": "2026-03-17T17:10:23Z",
+"closed": "2026-03-20T22:33:24Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0622": {
+"repo": "cline",
+"number": 5637,
+"created": "2025-08-17T05:50:13Z",
+"closed": "2025-08-28T11:54:44Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0623": {
+"repo": "codex",
+"number": 57608,
+"created": "2026-10-28T00:51:45Z",
+"closed": "2026-10-31T16:44:29Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0624": {
+"repo": "cline",
+"number": 13950,
+"created": "2026-09-08T12:31:03Z",
+"closed": "2026-12-01T01:40:43Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0625": {
+"repo": "claude-code",
+"number": 30556,
+"created": "2026-03-04T00:01:05Z",
+"closed": "2026-03-07T09:09:40Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0626": {
+"repo": "lcm-x",
+"number": 104,
+"created": "2026-08-15T20:19:33Z",
+"closed": "2026-08-15T20:19:47Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0627": {
+"repo": "gemini-cli",
+"number": 4077,
+"created": "2025-07-14T00:53:38Z",
+"closed": "2025-07-14T13:33:34Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0628": {
+"repo": "lossless-claw",
+"number": 73,
+"created": "2026-03-15T01:41:52Z",
+"closed": "2026-04-08T22:32:42Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0629": {
+"repo": "gemini-cli",
+"number": 18715,
+"created": "2026-02-10T07:17:10Z",
+"closed": "2026-03-02T21:27:13Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0630": {
+"repo": "gemini-cli",
+"number": 24053,
+"created": "2026-03-27T20:47:22Z",
+"closed": "2026-05-05T18:02:22Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0631": {
+"repo": "claude-code",
+"number": 44005,
+"created": "2026-04-05T23:51:05Z",
+"closed": "2026-04-09T09:32:37Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0632": {
+"repo": "opencode",
+"number": 40476,
+"created": "2026-08-04T15:03:23Z",
+"closed": "2026-08-04T16:10:01Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0633": {
+"repo": "pi",
+"number": 6006,
+"created": "2026-06-23T14:01:06Z",
+"closed": "2026-06-23T14:01:25Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0634": {
+"repo": "hermes",
+"number": 118240,
+"created": "2026-09-21T14:25:57Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0635": {
+"repo": "gemini-cli",
+"number": 11706,
+"created": "2025-10-22T20:37:46Z",
+"closed": "2026-01-25T00:34:20Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0636": {
+"repo": "lossless-claw",
+"number": 1152,
+"created": "2026-09-07T08:49:17Z",
+"closed": "2026-09-07T09:00:01Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0637": {
+"repo": "lcm-x",
+"number": 777,
+"created": "2026-10-01T14:20:34Z",
+"closed": "2026-10-01T23:30:14Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0638": {
+"repo": "claude-code",
+"number": 45849,
+"created": "2026-04-09T17:19:31Z",
+"closed": "2026-05-28T11:25:16Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0639": {
+"repo": "opencode",
+"number": 50063,
+"created": "2026-09-19T23:58:29Z",
+"closed": "2026-10-31T10:01:49Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0640": {
+"repo": "gemini-cli",
+"number": 3351,
+"created": "2025-07-06T03:18:17Z",
+"closed": "2025-08-04T00:11:26Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0641": {
+"repo": "codex",
+"number": 42693,
+"created": "2026-09-04T07:25:25Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0642": {
+"repo": "goose",
+"number": 1530,
+"created": "2025-03-05T16:11:38Z",
+"closed": "2025-07-31T12:01:57Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0643": {
+"repo": "gemini-cli",
+"number": 29707,
+"created": "2026-10-10T21:03:53Z",
+"closed": "2026-11-03T22:27:04Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null,
+null
+]
+},
+"F0644": {
+"repo": "goose",
+"number": 13151,
+"created": "2026-10-26T18:33:09Z",
+"closed": "2026-11-20T18:50:46Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0645": {
+"repo": "opencode",
+"number": 51869,
+"created": "2026-09-28T13:36:40Z",
+"closed": "2026-10-20T00:15:56Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0646": {
+"repo": "goose",
+"number": 10763,
+"created": "2026-07-28T15:38:13Z",
+"closed": "2026-08-12T10:20:29Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0647": {
+"repo": "openclaw",
+"number": 125028,
+"created": "2026-08-17T04:01:48Z",
+"closed": "2026-08-17T04:41:10Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0648": {
+"repo": "codex",
+"number": 22593,
+"created": "2026-05-14T02:50:05Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0649": {
+"repo": "opencode",
+"number": 37627,
+"created": "2026-07-18T11:30:35Z",
+"closed": "2026-09-18T02:09:10Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0650": {
+"repo": "goose",
+"number": 11072,
+"created": "2026-08-09T16:44:12Z",
+"closed": "2026-09-22T18:59:25Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0651": {
+"repo": "opencode",
+"number": 18962,
+"created": "2026-03-24T15:15:09Z",
+"closed": "2026-03-25T23:46:28Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0652": {
+"repo": "claude-code",
+"number": 96950,
+"created": "2026-09-25T02:54:15Z",
+"closed": "2026-12-11T22:15:31Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0653": {
+"repo": "codex",
+"number": 44458,
+"created": "2026-09-10T07:43:42Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0654": {
+"repo": "goose",
+"number": 4635,
+"created": "2025-09-14T13:51:43Z",
+"closed": "2025-10-20T02:40:59Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0655": {
+"repo": "openclaw",
+"number": 39536,
+"created": "2026-03-08T06:10:24Z",
+"closed": "2026-04-24T20:32:11Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0656": {
+"repo": "codex",
+"number": 7952,
+"created": "2025-12-12T22:51:14Z",
+"closed": "2025-12-12T23:05:17Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0657": {
+"repo": "cline",
+"number": 10637,
+"created": "2026-05-11T14:26:23Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0658": {
+"repo": "gemini-cli",
+"number": 11947,
+"created": "2025-10-24T14:46:37Z",
+"closed": "2026-01-07T16:37:32Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0659": {
+"repo": "pi",
+"number": 179,
+"created": "2025-12-13T11:56:36Z",
+"closed": "2025-12-16T14:15:53Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0660": {
+"repo": "openclaw",
+"number": 215946,
+"created": "2026-12-08T14:24:01Z",
+"closed": "2026-12-09T12:01:28Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0661": {
+"repo": "gemini-cli",
+"number": 12469,
+"created": "2025-11-03T06:05:18Z",
+"closed": "2025-11-04T15:03:10Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0662": {
+"repo": "lossless-claw",
+"number": 89,
+"created": "2026-03-15T20:31:49Z",
+"closed": "2026-03-18T06:56:25Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0663": {
+"repo": "lossless-claw",
+"number": 850,
+"created": "2026-06-08T19:31:39Z",
+"closed": "2026-06-10T21:25:08Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0664": {
+"repo": "goose",
+"number": 12472,
+"created": "2026-09-23T16:54:41Z",
+"closed": "2026-09-23T16:58:11Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0665": {
+"repo": "opencode",
+"number": 25457,
+"created": "2026-05-02T18:51:51Z",
+"closed": "2026-05-02T20:18:41Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0666": {
+"repo": "claude-code",
+"number": 16259,
+"created": "2026-01-04T15:21:27Z",
+"closed": "2026-01-08T09:10:07Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0667": {
+"repo": "gemini-cli",
+"number": 24507,
+"created": "2026-04-02T07:30:44Z",
+"closed": "2026-05-05T18:02:01Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0668": {
+"repo": "pi",
+"number": 9727,
+"created": "2026-09-18T03:17:25Z",
+"closed": "2026-09-18T03:17:35Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0669": {
+"repo": "pi",
+"number": 5713,
+"created": "2026-06-14T08:12:11Z",
+"closed": "2026-06-14T08:12:20Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0670": {
+"repo": "pi",
+"number": 12279,
+"created": "2026-11-18T06:54:45Z",
+"closed": "2026-11-20T20:14:20Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0671": {
+"repo": "goose",
+"number": 14524,
+"created": "2026-12-24T17:22:21Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0672": {
+"repo": "opencode",
+"number": 40291,
+"created": "2026-08-03T14:15:01Z",
+"closed": "2026-08-03T14:20:51Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0673": {
+"repo": "goose",
+"number": 12690,
+"created": "2026-10-05T15:33:18Z",
+"closed": null,
+"state": "OPEN",
+"reason": "REOPENED",
+"prs": []
+},
+"F0674": {
+"repo": "codex",
+"number": 37558,
+"created": "2026-08-08T08:36:54Z",
+"closed": "2026-08-08T08:37:49Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0675": {
+"repo": "opencode",
+"number": 35990,
+"created": "2026-07-09T00:58:09Z",
+"closed": "2026-07-10T04:06:32Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0676": {
+"repo": "lossless-claw",
+"number": 711,
+"created": "2026-05-19T09:49:22Z",
+"closed": "2026-05-19T20:55:59Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0677": {
+"repo": "hermes",
+"number": 124170,
+"created": "2026-09-26T17:30:27Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0678": {
+"repo": "opencode",
+"number": 47485,
+"created": "2026-09-05T13:10:11Z",
+"closed": "2026-10-20T08:15:29Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0679": {
+"repo": "lcm-x",
+"number": 1166,
+"created": "2026-10-13T18:43:08Z",
+"closed": "2026-11-06T16:12:54Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0680": {
+"repo": "lossless-claw",
+"number": 930,
+"created": "2026-06-22T13:15:14Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0681": {
+"repo": "hermes",
+"number": 57532,
+"created": "2026-07-03T04:51:23Z",
+"closed": "2026-07-22T16:16:29Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0682": {
+"repo": "hermes",
+"number": 157416,
+"created": "2026-11-18T13:24:54Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0683": {
+"repo": "lcm-x",
+"number": 735,
+"created": "2026-10-01T09:20:37Z",
+"closed": "2026-10-03T07:41:58Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0684": {
+"repo": "openclaw",
+"number": 65701,
+"created": "2026-04-13T04:09:11Z",
+"closed": "2026-04-25T17:24:56Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0685": {
+"repo": "lossless-claw",
+"number": 1200,
+"created": "2026-09-23T21:23:09Z",
+"closed": "2026-09-28T17:14:46Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0686": {
+"repo": "hermes",
+"number": 69107,
+"created": "2026-07-22T04:36:47Z",
+"closed": "2026-08-15T22:37:44Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0687": {
+"repo": "lcm-x",
+"number": 582,
+"created": "2026-09-28T06:12:59Z",
+"closed": "2026-09-29T03:22:28Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0688": {
+"repo": "hermes",
+"number": 102864,
+"created": "2026-09-04T11:54:59Z",
+"closed": "2026-09-06T17:41:15Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0689": {
+"repo": "pi",
+"number": 8196,
+"created": "2026-08-16T10:58:27Z",
+"closed": "2026-08-16T10:58:36Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0690": {
+"repo": "openclaw",
+"number": 111084,
+"created": "2026-07-19T00:44:35Z",
+"closed": "2026-08-06T09:42:20Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0691": {
+"repo": "goose",
+"number": 13934,
+"created": "2026-12-01T02:48:28Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0692": {
+"repo": "claude-code",
+"number": 95351,
+"created": "2026-09-18T12:02:08Z",
+"closed": "2026-12-25T01:57:47Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0693": {
+"repo": "lossless-claw",
+"number": 1316,
+"created": "2026-11-09T18:51:14Z",
+"closed": "2026-11-24T02:08:53Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0694": {
+"repo": "hermes",
+"number": 43083,
+"created": "2026-06-09T21:00:46Z",
+"closed": "2026-06-28T09:44:07Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0695": {
+"repo": "goose",
+"number": 5255,
+"created": "2025-10-18T16:43:58Z",
+"closed": "2026-03-10T22:48:33Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0696": {
+"repo": "hermes",
+"number": 130318,
+"created": "2026-10-01T10:58:12Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0697": {
+"repo": "cline",
+"number": 16066,
+"created": "2026-12-10T10:27:58Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0698": {
+"repo": "claude-code",
+"number": 29447,
+"created": "2026-02-27T23:23:03Z",
+"closed": "2026-02-27T23:41:49Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0699": {
+"repo": "codex",
+"number": 32851,
+"created": "2026-07-13T18:31:41Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0700": {
+"repo": "pi",
+"number": 6442,
+"created": "2026-07-09T06:15:12Z",
+"closed": "2026-07-09T06:15:23Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0701": {
+"repo": "codex",
+"number": 19486,
+"created": "2026-04-25T02:26:41Z",
+"closed": "2026-04-27T19:09:04Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0702": {
+"repo": "claude-code",
+"number": 24315,
+"created": "2026-02-09T02:46:21Z",
+"closed": "2026-03-10T22:11:26Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0703": {
+"repo": "hermes",
+"number": 57070,
+"created": "2026-07-02T12:54:02Z",
+"closed": "2026-07-22T16:16:26Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0704": {
+"repo": "cline",
+"number": 7814,
+"created": "2025-12-02T08:05:21Z",
+"closed": "2025-12-19T15:01:19Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0705": {
+"repo": "openclaw",
+"number": 39795,
+"created": "2026-03-08T12:02:11Z",
+"closed": "2026-04-24T20:34:31Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0706": {
+"repo": "hermes",
+"number": 114456,
+"created": "2026-09-17T22:12:49Z",
+"closed": "2026-09-20T05:37:47Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0707": {
+"repo": "hermes",
+"number": 111774,
+"created": "2026-09-15T09:29:06Z",
+"closed": "2026-09-15T20:22:07Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0708": {
+"repo": "openclaw",
+"number": 160743,
+"created": "2026-09-28T21:50:05Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0709": {
+"repo": "lcm-x",
+"number": 3449,
+"created": "2026-12-09T16:43:46Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0710": {
+"repo": "openclaw",
+"number": 61290,
+"created": "2026-04-05T10:26:50Z",
+"closed": "2026-04-26T09:21:42Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0711": {
+"repo": "opencode",
+"number": 23686,
+"created": "2026-04-21T12:38:31Z",
+"closed": "2026-06-23T18:13:16Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0712": {
+"repo": "hermes",
+"number": 167412,
+"created": "2026-12-10T11:24:23Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0713": {
+"repo": "cline",
+"number": 14551,
+"created": "2026-09-26T08:43:44Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0714": {
+"repo": "lcm-x",
+"number": 3353,
+"created": "2026-12-05T14:47:10Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0715": {
+"repo": "goose",
+"number": 12708,
+"created": "2026-10-06T04:12:07Z",
+"closed": "2026-10-09T09:35:12Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0716": {
+"repo": "cline",
+"number": 5710,
+"created": "2025-08-20T12:14:18Z",
+"closed": "2026-04-05T12:52:46Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0717": {
+"repo": "pi",
+"number": 13546,
+"created": "2026-12-23T02:11:16Z",
+"closed": "2026-12-23T02:11:29Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0718": {
+"repo": "cline",
+"number": 15550,
+"created": "2026-11-04T22:16:18Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0719": {
+"repo": "pi",
+"number": 9476,
+"created": "2026-09-11T09:24:55Z",
+"closed": "2026-09-11T09:25:05Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0720": {
+"repo": "lcm-x",
+"number": 798,
+"created": "2026-10-01T17:27:28Z",
+"closed": "2026-10-07T22:37:33Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0721": {
+"repo": "cline",
+"number": 6439,
+"created": "2025-09-24T20:58:43Z",
+"closed": "2025-09-24T21:54:27Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0722": {
+"repo": "goose",
+"number": 14307,
+"created": "2026-12-17T09:07:08Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0723": {
+"repo": "claude-code",
+"number": 10218,
+"created": "2025-10-24T03:48:27Z",
+"closed": "2026-01-13T10:11:39Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0724": {
+"repo": "hermes",
+"number": 160940,
+"created": "2026-11-27T23:21:38Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0725": {
+"repo": "hermes",
+"number": 117978,
+"created": "2026-09-21T07:35:13Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0726": {
+"repo": "cline",
+"number": 9181,
+"created": "2026-02-08T12:30:00Z",
+"closed": "2026-12-23T09:26:36Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0727": {
+"repo": "hermes",
+"number": 99568,
+"created": "2026-08-31T16:37:14Z",
+"closed": "2026-11-27T02:09:18Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0728": {
+"repo": "pi",
+"number": 5105,
+"created": "2026-05-28T04:06:10Z",
+"closed": "2026-05-28T04:06:19Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0729": {
+"repo": "lossless-claw",
+"number": 553,
+"created": "2026-05-02T16:10:04Z",
+"closed": "2026-06-07T05:35:01Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0730": {
+"repo": "goose",
+"number": 11926,
+"created": "2026-09-08T15:47:58Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0731": {
+"repo": "hermes",
+"number": 110799,
+"created": "2026-09-14T11:37:39Z",
+"closed": "2026-10-12T06:30:20Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0732": {
+"repo": "hermes",
+"number": 84001,
+"created": "2026-08-11T16:39:29Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0733": {
+"repo": "lcm-x",
+"number": 1587,
+"created": "2026-10-19T05:10:49Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0734": {
+"repo": "goose",
+"number": 14245,
+"created": "2026-12-15T00:57:18Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0735": {
+"repo": "gemini-cli",
+"number": 14515,
+"created": "2025-12-04T18:03:16Z",
+"closed": "2026-03-08T00:36:07Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0736": {
+"repo": "claude-code",
+"number": 36125,
+"created": "2026-03-19T09:28:13Z",
+"closed": "2026-04-16T10:38:07Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0737": {
+"repo": "openclaw",
+"number": 100640,
+"created": "2026-07-06T05:54:08Z",
+"closed": "2026-07-09T10:57:07Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0738": {
+"repo": "opencode",
+"number": 42363,
+"created": "2026-08-13T16:55:24Z",
+"closed": "2026-10-11T17:54:28Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0739": {
+"repo": "hermes",
+"number": 81233,
+"created": "2026-08-07T17:37:03Z",
+"closed": "2026-08-24T10:31:31Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null,
+null
+]
+},
+"F0740": {
+"repo": "openclaw",
+"number": 127367,
+"created": "2026-08-21T18:27:55Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0741": {
+"repo": "gemini-cli",
+"number": 24792,
+"created": "2026-04-06T22:11:27Z",
+"closed": "2026-04-06T22:16:15Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0742": {
+"repo": "lcm-x",
+"number": 1223,
+"created": "2026-10-15T09:11:17Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0743": {
+"repo": "codex",
+"number": 55008,
+"created": "2026-10-18T07:09:57Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0744": {
+"repo": "hermes",
+"number": 33778,
+"created": "2026-05-28T09:18:51Z",
+"closed": "2026-05-28T10:25:34Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0745": {
+"repo": "codex",
+"number": 36089,
+"created": "2026-07-30T05:36:16Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0746": {
+"repo": "codex",
+"number": 63518,
+"created": "2026-11-24T03:18:29Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0747": {
+"repo": "codex",
+"number": 33345,
+"created": "2026-07-15T14:00:35Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0748": {
+"repo": "lossless-claw",
+"number": 1390,
+"created": "2026-12-20T14:37:55Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0749": {
+"repo": "codex",
+"number": 26583,
+"created": "2026-06-05T10:20:18Z",
+"closed": "2026-06-06T03:04:56Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0750": {
+"repo": "openclaw",
+"number": 10649,
+"created": "2026-02-06T20:12:30Z",
+"closed": "2026-03-14T04:02:38Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0751": {
+"repo": "opencode",
+"number": 51949,
+"created": "2026-09-28T21:48:04Z",
+"closed": "2026-12-02T06:04:53Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0752": {
+"repo": "cline",
+"number": 11037,
+"created": "2026-05-25T16:28:46Z",
+"closed": "2026-05-26T19:05:32Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0753": {
+"repo": "hermes",
+"number": 43893,
+"created": "2026-06-11T01:39:13Z",
+"closed": "2026-08-17T06:18:17Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0754": {
+"repo": "cline",
+"number": 7222,
+"created": "2025-11-02T10:20:52Z",
+"closed": "2026-02-12T21:32:00Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0755": {
+"repo": "lcm-x",
+"number": 1836,
+"created": "2026-10-22T05:09:19Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0756": {
+"repo": "lossless-claw",
+"number": 160,
+"created": "2026-03-23T08:56:36Z",
+"closed": "2026-04-08T22:29:54Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0757": {
+"repo": "claude-code",
+"number": 99,
+"created": "2025-02-25T22:44:20Z",
+"closed": "2025-05-06T00:03:25Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0758": {
+"repo": "claude-code",
+"number": 71473,
+"created": "2026-06-25T23:15:53Z",
+"closed": "2026-07-08T09:41:35Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0759": {
+"repo": "cline",
+"number": 14788,
+"created": "2026-10-02T20:39:48Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0760": {
+"repo": "lossless-claw",
+"number": 1085,
+"created": "2026-08-14T23:18:16Z",
+"closed": "2026-08-17T23:53:59Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0761": {
+"repo": "hermes",
+"number": 153576,
+"created": "2026-11-11T15:09:24Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0762": {
+"repo": "cline",
+"number": 9541,
+"created": "2026-02-25T03:38:50Z",
+"closed": "2026-07-27T09:47:44Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0763": {
+"repo": "gemini-cli",
+"number": 19590,
+"created": "2026-02-20T00:06:58Z",
+"closed": "2026-08-04T02:18:22Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0764": {
+"repo": "lcm-x",
+"number": 1167,
+"created": "2026-10-13T18:43:11Z",
+"closed": "2026-11-06T16:00:33Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0765": {
+"repo": "openclaw",
+"number": 59080,
+"created": "2026-04-01T14:39:39Z",
+"closed": "2026-04-30T10:20:44Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0766": {
+"repo": "lcm-x",
+"number": 2851,
+"created": "2026-11-18T14:30:24Z",
+"closed": "2026-11-22T09:52:41Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0767": {
+"repo": "lcm-x",
+"number": 1595,
+"created": "2026-10-19T05:20:46Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0768": {
+"repo": "opencode",
+"number": 7781,
+"created": "2026-01-11T11:07:48Z",
+"closed": "2026-01-11T11:10:50Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0769": {
+"repo": "lcm-x",
+"number": 444,
+"created": "2026-09-07T14:37:32Z",
+"closed": "2026-10-01T09:12:08Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0770": {
+"repo": "goose",
+"number": 13372,
+"created": "2026-11-08T19:07:55Z",
+"closed": "2026-11-09T01:47:45Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0771": {
+"repo": "lcm-x",
+"number": 542,
+"created": "2026-09-26T04:10:15Z",
+"closed": "2026-10-01T08:47:46Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0772": {
+"repo": "opencode",
+"number": 16466,
+"created": "2026-03-07T11:38:00Z",
+"closed": "2026-07-10T03:04:30Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0773": {
+"repo": "openclaw",
+"number": 44031,
+"created": "2026-03-12T12:26:24Z",
+"closed": "2026-04-24T22:24:18Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0774": {
+"repo": "cline",
+"number": 10094,
+"created": "2026-04-01T22:52:47Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0775": {
+"repo": "cline",
+"number": 4434,
+"created": "2025-06-24T22:31:45Z",
+"closed": "2026-04-19T10:32:40Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0776": {
+"repo": "cline",
+"number": 10375,
+"created": "2026-04-23T16:39:31Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0777": {
+"repo": "lossless-claw",
+"number": 877,
+"created": "2026-06-11T03:51:43Z",
+"closed": "2026-06-14T12:49:28Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0778": {
+"repo": "lossless-claw",
+"number": 519,
+"created": "2026-04-28T16:15:35Z",
+"closed": "2026-04-28T21:32:02Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0779": {
+"repo": "lossless-claw",
+"number": 603,
+"created": "2026-05-04T21:56:08Z",
+"closed": "2026-05-31T16:11:24Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0780": {
+"repo": "opencode",
+"number": 64851,
+"created": "2026-11-19T10:58:55Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0781": {
+"repo": "goose",
+"number": 13431,
+"created": "2026-11-11T08:25:51Z",
+"closed": "2026-11-13T02:08:54Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0782": {
+"repo": "goose",
+"number": 6766,
+"created": "2026-01-28T06:46:47Z",
+"closed": "2026-07-09T22:08:37Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0783": {
+"repo": "lossless-claw",
+"number": 436,
+"created": "2026-04-14T15:18:20Z",
+"closed": "2026-05-09T16:28:37Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0784": {
+"repo": "claude-code",
+"number": 100431,
+"created": "2026-10-08T07:23:01Z",
+"closed": "2026-10-15T10:13:18Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0785": {
+"repo": "gemini-cli",
+"number": 10927,
+"created": "2025-10-10T20:59:55Z",
+"closed": "2025-10-14T16:01:01Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0786": {
+"repo": "openclaw",
+"number": 23215,
+"created": "2026-02-22T03:45:20Z",
+"closed": "2026-02-22T04:44:21Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0787": {
+"repo": "goose",
+"number": 12162,
+"created": "2026-09-16T22:43:11Z",
+"closed": "2026-09-21T17:00:22Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0788": {
+"repo": "cline",
+"number": 14393,
+"created": "2026-09-22T12:38:21Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0789": {
+"repo": "goose",
+"number": 9958,
+"created": "2026-06-23T12:14:13Z",
+"closed": "2026-08-08T08:37:39Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0790": {
+"repo": "openclaw",
+"number": 78911,
+"created": "2026-05-07T11:07:55Z",
+"closed": "2026-08-12T10:23:32Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0791": {
+"repo": "lossless-claw",
+"number": 1302,
+"created": "2026-11-07T07:55:13Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0792": {
+"repo": "lossless-claw",
+"number": 309,
+"created": "2026-04-07T08:30:15Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0793": {
+"repo": "gemini-cli",
+"number": 23165,
+"created": "2026-03-19T22:15:02Z",
+"closed": "2026-05-08T14:40:05Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0794": {
+"repo": "pi",
+"number": 13490,
+"created": "2026-12-22T08:13:46Z",
+"closed": "2026-12-22T08:14:01Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0795": {
+"repo": "lcm-x",
+"number": 3596,
+"created": "2026-12-14T15:50:12Z",
+"closed": "2026-12-18T13:29:51Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0796": {
+"repo": "claude-code",
+"number": 64085,
+"created": "2026-05-30T23:06:37Z",
+"closed": "2026-07-03T11:00:15Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0797": {
+"repo": "pi",
+"number": 1329,
+"created": "2026-02-06T13:20:50Z",
+"closed": "2026-02-06T17:37:27Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0798": {
+"repo": "openclaw",
+"number": 49939,
+"created": "2026-03-18T17:37:10Z",
+"closed": "2026-04-26T10:03:36Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0799": {
+"repo": "lcm-x",
+"number": 615,
+"created": "2026-09-28T18:37:05Z",
+"closed": "2026-11-06T18:52:11Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0800": {
+"repo": "openclaw",
+"number": 39013,
+"created": "2026-03-07T16:42:36Z",
+"closed": "2026-04-29T03:21:18Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0801": {
+"repo": "claude-code",
+"number": 102260,
+"created": "2026-10-15T03:24:40Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0802": {
+"repo": "opencode",
+"number": 27594,
+"created": "2026-05-14T19:44:33Z",
+"closed": "2026-06-09T18:08:16Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0803": {
+"repo": "lcm-x",
+"number": 909,
+"created": "2026-10-06T04:26:14Z",
+"closed": "2026-10-07T11:16:11Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0804": {
+"repo": "goose",
+"number": 9330,
+"created": "2026-05-19T22:33:41Z",
+"closed": "2026-06-10T18:02:54Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0805": {
+"repo": "codex",
+"number": 27588,
+"created": "2026-06-11T10:57:28Z",
+"closed": "2026-06-19T23:39:27Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0806": {
+"repo": "gemini-cli",
+"number": 3248,
+"created": "2025-07-04T16:24:55Z",
+"closed": "2025-07-04T16:38:09Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0807": {
+"repo": "codex",
+"number": 14365,
+"created": "2026-03-11T17:54:52Z",
+"closed": "2026-06-29T17:12:54Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0808": {
+"repo": "goose",
+"number": 10429,
+"created": "2026-07-13T20:50:36Z",
+"closed": "2026-08-05T17:49:45Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0809": {
+"repo": "openclaw",
+"number": 175739,
+"created": "2026-10-17T17:58:47Z",
+"closed": "2026-10-18T01:12:31Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0810": {
+"repo": "opencode",
+"number": 27037,
+"created": "2026-05-12T09:39:39Z",
+"closed": "2026-07-12T03:02:58Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0811": {
+"repo": "codex",
+"number": 23263,
+"created": "2026-05-18T07:16:53Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0812": {
+"repo": "opencode",
+"number": 32603,
+"created": "2026-06-16T20:57:50Z",
+"closed": "2026-08-16T02:27:42Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0813": {
+"repo": "gemini-cli",
+"number": 23740,
+"created": "2026-03-25T03:08:10Z",
+"closed": "2026-04-09T21:48:34Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0814": {
+"repo": "gemini-cli",
+"number": 18911,
+"created": "2026-02-12T15:40:05Z",
+"closed": "2026-05-05T18:02:18Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0815": {
+"repo": "pi",
+"number": 6492,
+"created": "2026-07-10T10:06:27Z",
+"closed": "2026-07-10T10:06:38Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0816": {
+"repo": "pi",
+"number": 13206,
+"created": "2026-12-15T13:46:02Z",
+"closed": "2026-12-15T13:46:12Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0817": {
+"repo": "gemini-cli",
+"number": 3271,
+"created": "2025-07-05T00:46:57Z",
+"closed": "2025-08-21T00:17:03Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0818": {
+"repo": "lcm-x",
+"number": 2854,
+"created": "2026-11-18T14:54:34Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0819": {
+"repo": "lossless-claw",
+"number": 192,
+"created": "2026-03-26T12:39:29Z",
+"closed": "2026-03-26T13:30:31Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0820": {
+"repo": "cline",
+"number": 3861,
+"created": "2025-05-28T00:24:55Z",
+"closed": "2025-12-30T21:14:27Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0821": {
+"repo": "codex",
+"number": 38860,
+"created": "2026-08-16T10:06:02Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0822": {
+"repo": "goose",
+"number": 13358,
+"created": "2026-11-07T09:50:13Z",
+"closed": "2026-11-17T20:31:50Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0823": {
+"repo": "codex",
+"number": 15105,
+"created": "2026-03-18T22:04:24Z",
+"closed": "2026-06-29T17:17:03Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0824": {
+"repo": "openclaw",
+"number": 609,
+"created": "2026-01-09T21:14:07Z",
+"closed": "2026-01-28T15:18:24Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0825": {
+"repo": "claude-code",
+"number": 27955,
+"created": "2026-02-23T18:30:13Z",
+"closed": "2026-02-27T09:18:55Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0826": {
+"repo": "claude-code",
+"number": 42650,
+"created": "2026-04-02T16:01:44Z",
+"closed": "2026-05-11T11:17:59Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0827": {
+"repo": "pi",
+"number": 12914,
+"created": "2026-12-08T10:00:24Z",
+"closed": "2026-12-08T10:00:37Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0828": {
+"repo": "opencode",
+"number": 22078,
+"created": "2026-04-11T20:01:21Z",
+"closed": "2026-07-04T03:05:19Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0829": {
+"repo": "hermes",
+"number": 116472,
+"created": "2026-09-19T23:05:06Z",
+"closed": "2026-09-21T07:05:36Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0830": {
+"repo": "openclaw",
+"number": 166272,
+"created": "2026-10-06T20:07:29Z",
+"closed": "2026-11-04T17:55:07Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0831": {
+"repo": "codex",
+"number": 33306,
+"created": "2026-07-15T10:05:13Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0832": {
+"repo": "codex",
+"number": 31172,
+"created": "2026-07-05T14:46:10Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0833": {
+"repo": "openclaw",
+"number": 134971,
+"created": "2026-09-01T07:36:27Z",
+"closed": "2026-09-01T14:09:55Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0834": {
+"repo": "opencode",
+"number": 24119,
+"created": "2026-04-24T07:31:08Z",
+"closed": "2026-06-11T16:34:50Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0835": {
+"repo": "opencode",
+"number": 67670,
+"created": "2026-12-02T04:43:38Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0836": {
+"repo": "codex",
+"number": 25619,
+"created": "2026-06-01T14:06:15Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0837": {
+"repo": "openclaw",
+"number": 133121,
+"created": "2026-08-30T06:34:48Z",
+"closed": "2026-09-22T18:31:54Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0838": {
+"repo": "pi",
+"number": 12327,
+"created": "2026-11-19T14:32:56Z",
+"closed": "2026-11-19T14:33:08Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0839": {
+"repo": "openclaw",
+"number": 94255,
+"created": "2026-06-17T18:21:55Z",
+"closed": "2026-06-19T06:09:50Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0840": {
+"repo": "openclaw",
+"number": 89868,
+"created": "2026-06-03T14:27:34Z",
+"closed": "2026-06-23T06:41:10Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0841": {
+"repo": "openclaw",
+"number": 203637,
+"created": "2026-11-22T20:07:54Z",
+"closed": "2026-11-23T01:30:14Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0842": {
+"repo": "lcm-x",
+"number": 561,
+"created": "2026-09-27T03:06:05Z",
+"closed": "2026-10-01T09:11:46Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0843": {
+"repo": "openclaw",
+"number": 66483,
+"created": "2026-04-14T10:11:04Z",
+"closed": "2026-04-26T05:05:59Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0844": {
+"repo": "lcm-x",
+"number": 1122,
+"created": "2026-10-12T16:45:36Z",
+"closed": "2026-10-17T02:01:16Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0845": {
+"repo": "pi",
+"number": 6424,
+"created": "2026-07-08T14:19:24Z",
+"closed": "2026-07-08T14:19:35Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0846": {
+"repo": "hermes",
+"number": 89989,
+"created": "2026-08-19T12:10:59Z",
+"closed": "2026-08-26T23:46:50Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0847": {
+"repo": "lossless-claw",
+"number": 1147,
+"created": "2026-09-01T23:28:34Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0848": {
+"repo": "hermes",
+"number": 81130,
+"created": "2026-08-07T15:24:44Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0849": {
+"repo": "hermes",
+"number": 64121,
+"created": "2026-07-14T03:22:58Z",
+"closed": "2026-07-16T01:54:54Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0850": {
+"repo": "codex",
+"number": 64124,
+"created": "2026-11-26T10:47:08Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0851": {
+"repo": "lossless-claw",
+"number": 1199,
+"created": "2026-09-23T20:59:24Z",
+"closed": "2026-10-11T06:20:11Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0852": {
+"repo": "gemini-cli",
+"number": 26524,
+"created": "2026-05-05T18:01:31Z",
+"closed": "2026-05-21T15:55:57Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0853": {
+"repo": "cline",
+"number": 9795,
+"created": "2026-03-13T17:06:14Z",
+"closed": "2026-03-30T07:39:33Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0854": {
+"repo": "gemini-cli",
+"number": 26029,
+"created": "2026-04-27T06:09:06Z",
+"closed": "2026-05-08T14:35:38Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0855": {
+"repo": "hermes",
+"number": 66273,
+"created": "2026-07-17T11:34:37Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0856": {
+"repo": "codex",
+"number": 43999,
+"created": "2026-09-09T02:31:43Z",
+"closed": "2026-09-09T02:31:50Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0857": {
+"repo": "lossless-claw",
+"number": 367,
+"created": "2026-04-10T14:54:43Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0858": {
+"repo": "claude-code",
+"number": 22195,
+"created": "2026-01-31T16:28:46Z",
+"closed": "2026-02-04T09:18:42Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0859": {
+"repo": "lcm-x",
+"number": 3719,
+"created": "2026-12-19T17:47:09Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0860": {
+"repo": "gemini-cli",
+"number": 6173,
+"created": "2025-08-13T19:42:58Z",
+"closed": "2025-08-14T10:55:08Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0861": {
+"repo": "openclaw",
+"number": 40227,
+"created": "2026-03-08T20:09:52Z",
+"closed": "2026-04-05T00:48:12Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0862": {
+"repo": "lossless-claw",
+"number": 407,
+"created": "2026-04-12T07:02:51Z",
+"closed": "2026-04-13T13:53:14Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0863": {
+"repo": "claude-code",
+"number": 20652,
+"created": "2026-01-24T19:53:51Z",
+"closed": "2026-03-01T22:09:03Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0864": {
+"repo": "hermes",
+"number": 93057,
+"created": "2026-08-23T16:55:18Z",
+"closed": "2026-08-24T01:25:21Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0865": {
+"repo": "lossless-claw",
+"number": 471,
+"created": "2026-04-19T09:42:35Z",
+"closed": "2026-05-31T13:11:54Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0866": {
+"repo": "cline",
+"number": 15579,
+"created": "2026-11-06T16:20:48Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0867": {
+"repo": "pi",
+"number": 1869,
+"created": "2026-03-06T09:07:24Z",
+"closed": "2026-03-06T09:09:17Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0868": {
+"repo": "hermes",
+"number": 128859,
+"created": "2026-09-30T03:20:57Z",
+"closed": "2026-10-05T15:13:11Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0869": {
+"repo": "codex",
+"number": 70450,
+"created": "2026-12-24T03:18:36Z",
+"closed": "2026-12-24T03:21:13Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0870": {
+"repo": "pi",
+"number": 4481,
+"created": "2026-05-13T16:32:11Z",
+"closed": "2026-05-13T16:32:25Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0871": {
+"repo": "hermes",
+"number": 173144,
+"created": "2026-12-19T12:38:07Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0872": {
+"repo": "cline",
+"number": 4419,
+"created": "2025-06-24T17:02:33Z",
+"closed": "2025-07-26T13:56:46Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0873": {
+"repo": "lossless-claw",
+"number": 1178,
+"created": "2026-09-17T00:59:13Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0874": {
+"repo": "openclaw",
+"number": 74548,
+"created": "2026-04-29T18:42:04Z",
+"closed": "2026-04-29T20:54:47Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0875": {
+"repo": "goose",
+"number": 13046,
+"created": "2026-10-21T15:01:45Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0876": {
+"repo": "codex",
+"number": 21777,
+"created": "2026-05-08T16:32:20Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0877": {
+"repo": "lossless-claw",
+"number": 1024,
+"created": "2026-07-22T13:23:35Z",
+"closed": "2026-09-14T22:26:22Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0878": {
+"repo": "gemini-cli",
+"number": 30413,
+"created": "2026-11-23T10:32:39Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0879": {
+"repo": "lossless-claw",
+"number": 1312,
+"created": "2026-11-07T07:55:56Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0880": {
+"repo": "opencode",
+"number": 31520,
+"created": "2026-06-09T13:59:19Z",
+"closed": "2026-06-09T16:56:11Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0881": {
+"repo": "cline",
+"number": 2950,
+"created": "2025-04-17T12:48:12Z",
+"closed": "2025-12-23T20:10:46Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0882": {
+"repo": "claude-code",
+"number": 102279,
+"created": "2026-10-15T05:01:12Z",
+"closed": "2026-11-15T08:41:25Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0883": {
+"repo": "gemini-cli",
+"number": 9952,
+"created": "2025-09-26T13:05:53Z",
+"closed": "2025-12-28T00:33:55Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0884": {
+"repo": "goose",
+"number": 12473,
+"created": "2026-09-23T16:54:44Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0885": {
+"repo": "goose",
+"number": 14466,
+"created": "2026-12-22T10:24:39Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0886": {
+"repo": "goose",
+"number": 13149,
+"created": "2026-10-26T17:42:50Z",
+"closed": "2026-10-29T18:15:04Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0887": {
+"repo": "pi",
+"number": 1796,
+"created": "2026-03-04T01:43:58Z",
+"closed": "2026-03-06T15:57:16Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0888": {
+"repo": "pi",
+"number": 9392,
+"created": "2026-09-09T16:46:23Z",
+"closed": "2026-09-09T16:46:32Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0889": {
+"repo": "pi",
+"number": 12476,
+"created": "2026-11-24T11:55:14Z",
+"closed": "2026-11-24T11:55:25Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0890": {
+"repo": "cline",
+"number": 13333,
+"created": "2026-08-18T04:12:32Z",
+"closed": "2026-08-18T05:36:54Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0891": {
+"repo": "goose",
+"number": 3259,
+"created": "2025-07-06T02:09:34Z",
+"closed": "2025-07-12T04:05:28Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0892": {
+"repo": "opencode",
+"number": 50816,
+"created": "2026-09-23T03:44:28Z",
+"closed": "2026-10-31T07:05:53Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0893": {
+"repo": "lcm-x",
+"number": 1371,
+"created": "2026-10-17T03:36:25Z",
+"closed": "2026-11-06T18:52:50Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0894": {
+"repo": "pi",
+"number": 11202,
+"created": "2026-10-21T05:33:48Z",
+"closed": null,
+"state": "OPEN",
+"reason": "REOPENED",
+"prs": []
+},
+"F0895": {
+"repo": "codex",
+"number": 53263,
+"created": "2026-10-12T04:03:42Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0896": {
+"repo": "opencode",
+"number": 67193,
+"created": "2026-11-29T21:41:54Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0897": {
+"repo": "cline",
+"number": 4368,
+"created": "2025-06-21T22:00:29Z",
+"closed": "2025-06-22T01:27:04Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0898": {
+"repo": "gemini-cli",
+"number": 2585,
+"created": "2025-06-29T15:24:21Z",
+"closed": "2025-06-30T01:26:02Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0899": {
+"repo": "opencode",
+"number": 24773,
+"created": "2026-04-28T10:51:36Z",
+"closed": "2026-04-28T13:04:07Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0900": {
+"repo": "codex",
+"number": 44001,
+"created": "2026-09-09T02:32:56Z",
+"closed": "2026-09-09T02:33:01Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0901": {
+"repo": "opencode",
+"number": 39658,
+"created": "2026-07-30T11:56:11Z",
+"closed": "2026-09-29T02:13:17Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0902": {
+"repo": "claude-code",
+"number": 112356,
+"created": "2026-11-25T23:33:38Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0903": {
+"repo": "claude-code",
+"number": 75241,
+"created": "2026-07-07T11:19:32Z",
+"closed": "2026-07-11T09:33:29Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0904": {
+"repo": "lcm-x",
+"number": 1880,
+"created": "2026-10-23T02:56:16Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0905": {
+"repo": "gemini-cli",
+"number": 9001,
+"created": "2025-09-20T15:02:23Z",
+"closed": "2025-12-21T00:33:34Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0906": {
+"repo": "cline",
+"number": 14902,
+"created": "2026-10-07T09:37:07Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0907": {
+"repo": "hermes",
+"number": 170436,
+"created": "2026-12-15T12:43:53Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0908": {
+"repo": "opencode",
+"number": 27706,
+"created": "2026-05-15T09:40:36Z",
+"closed": "2026-05-15T12:09:18Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0909": {
+"repo": "hermes",
+"number": 44641,
+"created": "2026-06-12T03:57:20Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0910": {
+"repo": "claude-code",
+"number": 42569,
+"created": "2026-04-02T13:20:25Z",
+"closed": "2026-05-22T22:36:44Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0911": {
+"repo": "cline",
+"number": 3125,
+"created": "2025-04-25T19:06:37Z",
+"closed": "2025-09-21T02:08:55Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0912": {
+"repo": "claude-code",
+"number": 6907,
+"created": "2025-08-31T08:45:40Z",
+"closed": "2026-02-02T10:24:10Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0913": {
+"repo": "lcm-x",
+"number": 1838,
+"created": "2026-10-22T05:09:27Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0914": {
+"repo": "gemini-cli",
+"number": 17710,
+"created": "2026-01-27T22:44:50Z",
+"closed": "2026-05-03T00:52:47Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0915": {
+"repo": "cline",
+"number": 9088,
+"created": "2026-02-04T06:08:07Z",
+"closed": "2026-02-04T06:53:33Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0916": {
+"repo": "cline",
+"number": 15496,
+"created": "2026-11-02T15:44:27Z",
+"closed": "2026-11-17T13:19:54Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0917": {
+"repo": "goose",
+"number": 11318,
+"created": "2026-08-18T12:52:53Z",
+"closed": "2026-09-18T17:54:55Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0918": {
+"repo": "codex",
+"number": 45497,
+"created": "2026-09-14T19:16:00Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0919": {
+"repo": "claude-code",
+"number": 56157,
+"created": "2026-05-05T00:04:12Z",
+"closed": "2026-05-17T01:43:53Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0920": {
+"repo": "cline",
+"number": 7298,
+"created": "2025-11-05T18:53:50Z",
+"closed": "2025-11-05T19:33:39Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0921": {
+"repo": "claude-code",
+"number": 102190,
+"created": "2026-10-14T22:03:26Z",
+"closed": "2026-11-20T13:15:20Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0922": {
+"repo": "goose",
+"number": 11048,
+"created": "2026-08-08T11:36:07Z",
+"closed": "2026-08-17T08:03:25Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0923": {
+"repo": "lcm-x",
+"number": 2440,
+"created": "2026-11-07T11:59:12Z",
+"closed": "2026-12-05T18:08:49Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0924": {
+"repo": "goose",
+"number": 1990,
+"created": "2025-04-01T20:50:15Z",
+"closed": "2025-06-18T23:34:16Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0925": {
+"repo": "cline",
+"number": 15005,
+"created": "2026-10-10T13:16:53Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0926": {
+"repo": "goose",
+"number": 10413,
+"created": "2026-07-13T06:55:11Z",
+"closed": "2026-07-31T17:24:05Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0927": {
+"repo": "goose",
+"number": 13192,
+"created": "2026-10-28T11:25:17Z",
+"closed": "2026-12-10T19:14:22Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0928": {
+"repo": "opencode",
+"number": 66734,
+"created": "2026-11-27T06:10:31Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0929": {
+"repo": "goose",
+"number": 13825,
+"created": "2026-11-25T22:05:52Z",
+"closed": "2026-11-29T01:10:20Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0930": {
+"repo": "hermes",
+"number": 63122,
+"created": "2026-07-12T10:14:09Z",
+"closed": "2026-07-28T21:18:29Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0931": {
+"repo": "openclaw",
+"number": 69016,
+"created": "2026-04-19T16:15:58Z",
+"closed": "2026-04-26T16:03:05Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0932": {
+"repo": "pi",
+"number": 5087,
+"created": "2026-05-27T19:25:37Z",
+"closed": "2026-05-27T19:25:46Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0933": {
+"repo": "openclaw",
+"number": 85712,
+"created": "2026-05-23T12:21:55Z",
+"closed": "2026-08-06T12:56:01Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0934": {
+"repo": "lossless-claw",
+"number": 358,
+"created": "2026-04-10T08:04:23Z",
+"closed": "2026-04-13T14:12:50Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0935": {
+"repo": "openclaw",
+"number": 134224,
+"created": "2026-08-31T15:37:08Z",
+"closed": "2026-08-31T17:02:09Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0936": {
+"repo": "opencode",
+"number": 52697,
+"created": "2026-10-02T07:57:43Z",
+"closed": "2026-10-05T08:00:29Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0937": {
+"repo": "goose",
+"number": 13101,
+"created": "2026-10-23T00:32:35Z",
+"closed": "2026-10-29T15:12:58Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0938": {
+"repo": "claude-code",
+"number": 34718,
+"created": "2026-03-15T18:50:51Z",
+"closed": "2026-04-18T04:16:32Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0939": {
+"repo": "lossless-claw",
+"number": 1124,
+"created": "2026-08-26T16:33:36Z",
+"closed": "2026-08-27T22:17:20Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0940": {
+"repo": "lcm-x",
+"number": 2450,
+"created": "2026-11-07T13:39:11Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0941": {
+"repo": "lcm-x",
+"number": 2344,
+"created": "2026-11-06T19:10:33Z",
+"closed": "2026-11-06T20:53:17Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0942": {
+"repo": "lcm-x",
+"number": 3393,
+"created": "2026-12-06T03:00:29Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0943": {
+"repo": "hermes",
+"number": 167448,
+"created": "2026-12-10T13:13:39Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0944": {
+"repo": "openclaw",
+"number": 160634,
+"created": "2026-09-28T18:19:30Z",
+"closed": "2026-10-22T03:45:03Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0945": {
+"repo": "lossless-claw",
+"number": 1336,
+"created": "2026-11-19T12:05:41Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0946": {
+"repo": "pi",
+"number": 12641,
+"created": "2026-11-28T08:52:31Z",
+"closed": "2026-11-28T08:52:41Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F0947": {
+"repo": "gemini-cli",
+"number": 26188,
+"created": "2026-04-29T12:54:23Z",
+"closed": "2026-07-23T02:20:06Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0948": {
+"repo": "hermes",
+"number": 160524,
+"created": "2026-11-26T18:12:45Z",
+"closed": "2026-12-01T03:14:39Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0949": {
+"repo": "lcm-x",
+"number": 1228,
+"created": "2026-10-15T11:08:22Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0950": {
+"repo": "gemini-cli",
+"number": 8183,
+"created": "2025-09-10T13:40:33Z",
+"closed": "2025-09-18T00:11:11Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0951": {
+"repo": "hermes",
+"number": 21919,
+"created": "2026-05-08T14:55:18Z",
+"closed": "2026-06-11T12:06:05Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0952": {
+"repo": "goose",
+"number": 8642,
+"created": "2026-04-18T21:34:14Z",
+"closed": "2026-06-17T01:36:24Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0953": {
+"repo": "pi",
+"number": 9657,
+"created": "2026-09-16T07:38:18Z",
+"closed": "2026-09-16T07:38:28Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0954": {
+"repo": "claude-code",
+"number": 104779,
+"created": "2026-10-24T06:25:48Z",
+"closed": "2026-12-09T10:20:11Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0955": {
+"repo": "codex",
+"number": 21288,
+"created": "2026-05-06T02:13:36Z",
+"closed": "2026-07-01T16:31:40Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0956": {
+"repo": "codex",
+"number": 24434,
+"created": "2026-05-25T10:06:13Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0957": {
+"repo": "cline",
+"number": 4576,
+"created": "2025-06-30T11:15:35Z",
+"closed": "2025-07-26T12:27:43Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0958": {
+"repo": "lcm-x",
+"number": 771,
+"created": "2026-10-01T13:24:47Z",
+"closed": "2026-12-15T19:32:22Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0959": {
+"repo": "openclaw",
+"number": 32955,
+"created": "2026-03-03T11:49:40Z",
+"closed": "2026-04-15T04:20:46Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0960": {
+"repo": "goose",
+"number": 4529,
+"created": "2025-09-05T00:51:31Z",
+"closed": "2025-10-20T02:32:54Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0961": {
+"repo": "claude-code",
+"number": 26042,
+"created": "2026-02-16T07:01:21Z",
+"closed": "2026-03-20T22:14:05Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0962": {
+"repo": "codex",
+"number": 1460,
+"created": "2025-07-04T05:28:36Z",
+"closed": "2025-07-29T02:36:28Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0963": {
+"repo": "lcm-x",
+"number": 3809,
+"created": "2026-12-23T17:45:40Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0964": {
+"repo": "codex",
+"number": 22220,
+"created": "2026-05-11T22:23:08Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0965": {
+"repo": "opencode",
+"number": 69634,
+"created": "2026-12-10T10:32:10Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0966": {
+"repo": "cline",
+"number": 4035,
+"created": "2025-06-04T21:00:33Z",
+"closed": "2025-06-27T06:23:47Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0967": {
+"repo": "claude-code",
+"number": 49816,
+"created": "2026-04-17T08:24:11Z",
+"closed": "2026-05-25T11:38:10Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0968": {
+"repo": "cline",
+"number": 9221,
+"created": "2026-02-10T05:47:32Z",
+"closed": "2026-02-16T21:43:03Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0969": {
+"repo": "codex",
+"number": 32453,
+"created": "2026-07-11T16:41:55Z",
+"closed": "2026-10-09T04:04:50Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0970": {
+"repo": "gemini-cli",
+"number": 18966,
+"created": "2026-02-12T23:30:37Z",
+"closed": "2026-02-17T15:29:42Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0971": {
+"repo": "opencode",
+"number": 16512,
+"created": "2026-03-07T20:20:42Z",
+"closed": "2026-07-08T03:02:51Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0972": {
+"repo": "lcm-x",
+"number": 145,
+"created": "2026-08-15T22:59:38Z",
+"closed": "2026-08-15T22:59:42Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0973": {
+"repo": "gemini-cli",
+"number": 19456,
+"created": "2026-02-18T19:13:11Z",
+"closed": "2026-05-02T14:33:49Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0974": {
+"repo": "goose",
+"number": 10558,
+"created": "2026-07-18T13:27:43Z",
+"closed": "2026-07-21T00:59:33Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0975": {
+"repo": "lossless-claw",
+"number": 1221,
+"created": "2026-10-01T17:20:08Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0976": {
+"repo": "codex",
+"number": 51962,
+"created": "2026-10-08T05:26:40Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0977": {
+"repo": "hermes",
+"number": 43547,
+"created": "2026-06-10T13:34:48Z",
+"closed": "2026-06-22T12:03:11Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0978": {
+"repo": "openclaw",
+"number": 17917,
+"created": "2026-02-16T09:16:36Z",
+"closed": "2026-03-14T04:14:04Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0979": {
+"repo": "goose",
+"number": 12521,
+"created": "2026-09-25T13:17:08Z",
+"closed": "2026-10-15T10:25:31Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0980": {
+"repo": "openclaw",
+"number": 84777,
+"created": "2026-05-21T03:20:43Z",
+"closed": "2026-07-07T03:18:21Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0981": {
+"repo": "pi",
+"number": 7586,
+"created": "2026-08-04T08:17:59Z",
+"closed": "2026-08-04T08:18:16Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0982": {
+"repo": "opencode",
+"number": 67296,
+"created": "2026-11-30T09:14:46Z",
+"closed": "2026-11-30T09:15:52Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0983": {
+"repo": "codex",
+"number": 69092,
+"created": "2026-12-18T08:49:45Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0984": {
+"repo": "hermes",
+"number": 97595,
+"created": "2026-08-29T02:15:35Z",
+"closed": "2026-11-19T08:40:15Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0985": {
+"repo": "goose",
+"number": 12933,
+"created": "2026-10-15T19:22:14Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0986": {
+"repo": "goose",
+"number": 12686,
+"created": "2026-10-05T15:05:33Z",
+"closed": "2026-10-09T03:16:44Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0987": {
+"repo": "cline",
+"number": 12512,
+"created": "2026-07-23T20:31:08Z",
+"closed": "2026-11-20T09:24:29Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0988": {
+"repo": "claude-code",
+"number": 5827,
+"created": "2025-08-15T09:10:19Z",
+"closed": "2026-01-07T10:18:26Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0989": {
+"repo": "pi",
+"number": 6706,
+"created": "2026-07-16T08:35:10Z",
+"closed": "2026-07-16T08:35:18Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0990": {
+"repo": "openclaw",
+"number": 24031,
+"created": "2026-02-23T01:07:35Z",
+"closed": "2026-03-26T04:19:30Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0991": {
+"repo": "opencode",
+"number": 17746,
+"created": "2026-03-16T08:02:14Z",
+"closed": "2026-03-16T15:25:26Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0992": {
+"repo": "goose",
+"number": 11316,
+"created": "2026-08-18T09:48:30Z",
+"closed": "2026-08-26T19:11:45Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0993": {
+"repo": "goose",
+"number": 14199,
+"created": "2026-12-11T10:06:22Z",
+"closed": "2026-12-18T12:53:38Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F0994": {
+"repo": "pi",
+"number": 5930,
+"created": "2026-06-21T08:27:32Z",
+"closed": "2026-06-21T10:23:40Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F0995": {
+"repo": "lossless-claw",
+"number": 861,
+"created": "2026-06-10T12:44:45Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0996": {
+"repo": "cline",
+"number": 10351,
+"created": "2026-04-22T06:05:16Z",
+"closed": "2026-06-03T00:44:27Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F0997": {
+"repo": "codex",
+"number": 59703,
+"created": "2026-11-05T17:02:38Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0998": {
+"repo": "lossless-claw",
+"number": 733,
+"created": "2026-05-20T14:34:29Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F0999": {
+"repo": "codex",
+"number": 37194,
+"created": "2026-08-06T01:53:56Z",
+"closed": "2026-08-06T01:58:23Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F1000": {
+"repo": "claude-code",
+"number": 114004,
+"created": "2026-12-04T13:03:28Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F1001": {
+"repo": "hermes",
+"number": 64122,
+"created": "2026-07-14T03:23:10Z",
+"closed": "2026-07-14T03:24:25Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F1002": {
+"repo": "cline",
+"number": 9548,
+"created": "2026-02-25T08:19:10Z",
+"closed": "2026-03-03T07:21:43Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F1003": {
+"repo": "lcm-x",
+"number": 1123,
+"created": "2026-10-12T22:53:36Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F1004": {
+"repo": "cline",
+"number": 15410,
+"created": "2026-10-28T16:04:51Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F1005": {
+"repo": "gemini-cli",
+"number": 5067,
+"created": "2025-07-28T20:11:51Z",
+"closed": "2025-08-03T22:08:20Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F1006": {
+"repo": "goose",
+"number": 5670,
+"created": "2025-11-11T11:07:53Z",
+"closed": "2025-11-11T19:48:46Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F1007": {
+"repo": "opencode",
+"number": 62777,
+"created": "2026-11-08T20:33:11Z",
+"closed": "2026-12-18T09:52:14Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F1008": {
+"repo": "claude-code",
+"number": 104981,
+"created": "2026-10-25T10:32:06Z",
+"closed": "2026-12-10T22:16:16Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F1009": {
+"repo": "gemini-cli",
+"number": 13487,
+"created": "2025-11-20T07:02:33Z",
+"closed": "2026-03-12T22:16:09Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F1010": {
+"repo": "lcm-x",
+"number": 1010,
+"created": "2026-10-09T05:44:58Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F1011": {
+"repo": "opencode",
+"number": 56783,
+"created": "2026-10-18T12:47:14Z",
+"closed": "2026-10-23T03:02:49Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F1012": {
+"repo": "gemini-cli",
+"number": 4205,
+"created": "2025-07-15T06:04:03Z",
+"closed": "2025-08-12T22:19:37Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F1013": {
+"repo": "lossless-claw",
+"number": 1255,
+"created": "2026-10-20T02:29:15Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F1014": {
+"repo": "codex",
+"number": 16140,
+"created": "2026-03-28T23:24:27Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F1015": {
+"repo": "goose",
+"number": 6146,
+"created": "2025-12-17T01:00:12Z",
+"closed": "2026-03-13T20:35:25Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F1016": {
+"repo": "openclaw",
+"number": 58758,
+"created": "2026-04-01T05:27:28Z",
+"closed": "2026-04-20T18:55:19Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F1017": {
+"repo": "lcm-x",
+"number": 3185,
+"created": "2026-11-30T13:12:55Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F1018": {
+"repo": "pi",
+"number": 6447,
+"created": "2026-07-09T08:45:04Z",
+"closed": "2026-07-09T08:45:14Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F1019": {
+"repo": "hermes",
+"number": 161907,
+"created": "2026-11-30T14:24:42Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F1020": {
+"repo": "lcm-x",
+"number": 2173,
+"created": "2026-11-03T11:58:52Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F1021": {
+"repo": "gemini-cli",
+"number": 15545,
+"created": "2025-12-25T02:39:27Z",
+"closed": "2026-03-29T00:41:48Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F1022": {
+"repo": "lossless-claw",
+"number": 1387,
+"created": "2026-12-19T20:17:56Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F1023": {
+"repo": "pi",
+"number": 7388,
+"created": "2026-07-31T15:20:28Z",
+"closed": "2026-07-31T15:20:45Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F1024": {
+"repo": "cline",
+"number": 5924,
+"created": "2025-09-01T10:44:41Z",
+"closed": "2026-02-16T20:37:50Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F1025": {
+"repo": "cline",
+"number": 831,
+"created": "2024-11-27T03:36:57Z",
+"closed": "2025-06-22T20:41:41Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F1026": {
+"repo": "opencode",
+"number": 25023,
+"created": "2026-04-30T00:17:06Z",
+"closed": "2026-07-03T03:04:19Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F1027": {
+"repo": "hermes",
+"number": 159799,
+"created": "2026-11-24T21:56:10Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F1028": {
+"repo": "cline",
+"number": 9011,
+"created": "2026-02-01T08:38:05Z",
+"closed": "2026-07-03T10:02:42Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F1029": {
+"repo": "cline",
+"number": 10926,
+"created": "2026-05-20T10:59:04Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F1030": {
+"repo": "opencode",
+"number": 40892,
+"created": "2026-08-06T16:54:23Z",
+"closed": "2026-10-05T14:34:44Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F1031": {
+"repo": "pi",
+"number": 7848,
+"created": "2026-08-09T06:21:53Z",
+"closed": "2026-08-09T06:22:04Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F1032": {
+"repo": "lossless-claw",
+"number": 639,
+"created": "2026-05-08T18:52:53Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F1033": {
+"repo": "lcm-x",
+"number": 78,
+"created": "2026-08-15T20:15:50Z",
+"closed": "2026-08-19T22:00:30Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F1034": {
+"repo": "lcm-x",
+"number": 2029,
+"created": "2026-10-28T10:53:19Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F1035": {
+"repo": "cline",
+"number": 12493,
+"created": "2026-07-23T04:54:59Z",
+"closed": "2026-07-25T01:44:53Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F1036": {
+"repo": "claude-code",
+"number": 32014,
+"created": "2026-03-08T03:22:36Z",
+"closed": "2026-03-11T09:18:03Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F1037": {
+"repo": "openclaw",
+"number": 120455,
+"created": "2026-08-08T03:49:15Z",
+"closed": "2026-08-25T07:53:51Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F1038": {
+"repo": "pi",
+"number": 12716,
+"created": "2026-12-01T07:15:23Z",
+"closed": "2026-12-01T07:15:33Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F1039": {
+"repo": "gemini-cli",
+"number": 20315,
+"created": "2026-02-25T17:21:11Z",
+"closed": "2026-02-26T22:51:08Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F1040": {
+"repo": "lossless-claw",
+"number": 604,
+"created": "2026-05-04T23:51:20Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F1041": {
+"repo": "gemini-cli",
+"number": 18002,
+"created": "2026-01-30T23:25:21Z",
+"closed": "2026-05-03T00:53:42Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F1042": {
+"repo": "pi",
+"number": 635,
+"created": "2026-01-11T20:01:05Z",
+"closed": "2026-01-11T21:35:31Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F1043": {
+"repo": "pi",
+"number": 13437,
+"created": "2026-12-21T14:01:58Z",
+"closed": "2026-12-21T14:02:14Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F1044": {
+"repo": "cline",
+"number": 8261,
+"created": "2025-12-22T21:47:16Z",
+"closed": "2025-12-30T00:00:54Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F1045": {
+"repo": "hermes",
+"number": 8785,
+"created": "2026-04-13T03:59:15Z",
+"closed": "2026-06-10T09:20:18Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F1046": {
+"repo": "opencode",
+"number": 9896,
+"created": "2026-01-21T22:15:26Z",
+"closed": "2026-04-18T03:03:13Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F1047": {
+"repo": "lossless-claw",
+"number": 368,
+"created": "2026-04-10T15:39:20Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F1048": {
+"repo": "pi",
+"number": 11004,
+"created": "2026-10-15T18:29:06Z",
+"closed": "2026-10-15T18:29:18Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F1049": {
+"repo": "lcm-x",
+"number": 1529,
+"created": "2026-10-18T07:53:06Z",
+"closed": "2026-10-20T18:39:11Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F1050": {
+"repo": "cline",
+"number": 3059,
+"created": "2025-04-22T15:20:50Z",
+"closed": "2025-07-06T02:12:40Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F1051": {
+"repo": "goose",
+"number": 5164,
+"created": "2025-10-14T16:27:55Z",
+"closed": "2025-10-17T18:07:22Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F1052": {
+"repo": "gemini-cli",
+"number": 14724,
+"created": "2025-12-08T17:11:59Z",
+"closed": "2026-12-09T23:16:13Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F1053": {
+"repo": "hermes",
+"number": 95906,
+"created": "2026-08-26T22:50:01Z",
+"closed": "2026-09-16T09:19:35Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F1054": {
+"repo": "lcm-x",
+"number": 3,
+"created": "2026-08-13T12:57:30Z",
+"closed": "2026-08-13T16:21:55Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F1055": {
+"repo": "lossless-claw",
+"number": 291,
+"created": "2026-04-06T15:06:47Z",
+"closed": "2026-04-06T22:27:03Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F1056": {
+"repo": "opencode",
+"number": 25746,
+"created": "2026-05-04T18:30:11Z",
+"closed": "2026-07-16T03:02:26Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F1057": {
+"repo": "opencode",
+"number": 5795,
+"created": "2025-12-19T13:22:48Z",
+"closed": "2026-03-25T03:45:19Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F1058": {
+"repo": "lcm-x",
+"number": 129,
+"created": "2026-08-15T22:52:42Z",
+"closed": "2026-08-15T22:52:46Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F1059": {
+"repo": "openclaw",
+"number": 188437,
+"created": "2026-10-30T14:55:37Z",
+"closed": "2026-11-15T11:21:38Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F1060": {
+"repo": "pi",
+"number": 8626,
+"created": "2026-08-25T13:06:05Z",
+"closed": "2026-08-25T13:06:14Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F1061": {
+"repo": "goose",
+"number": 13557,
+"created": "2026-11-16T02:28:53Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F1062": {
+"repo": "cline",
+"number": 13127,
+"created": "2026-08-10T01:07:10Z",
+"closed": "2026-08-10T22:20:47Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F1063": {
+"repo": "cline",
+"number": 16071,
+"created": "2026-12-10T20:50:37Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F1064": {
+"repo": "cline",
+"number": 14979,
+"created": "2026-10-09T12:39:36Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F1065": {
+"repo": "lossless-claw",
+"number": 245,
+"created": "2026-04-03T01:28:51Z",
+"closed": "2026-04-03T20:51:30Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F1066": {
+"repo": "gemini-cli",
+"number": 23250,
+"created": "2026-03-20T15:25:25Z",
+"closed": "2026-03-20T15:31:02Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F1067": {
+"repo": "codex",
+"number": 230,
+"created": "2025-04-17T12:20:45Z",
+"closed": "2025-08-07T18:18:35Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F1068": {
+"repo": "gemini-cli",
+"number": 954,
+"created": "2025-06-11T20:41:25Z",
+"closed": "2025-07-01T19:41:09Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F1069": {
+"repo": "lcm-x",
+"number": 554,
+"created": "2026-09-26T08:57:28Z",
+"closed": "2026-09-27T02:34:32Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F1070": {
+"repo": "codex",
+"number": 9666,
+"created": "2026-01-22T07:43:56Z",
+"closed": "2026-02-09T17:45:48Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F1071": {
+"repo": "codex",
+"number": 25779,
+"created": "2026-06-02T05:28:02Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F1072": {
+"repo": "openclaw",
+"number": 214340,
+"created": "2026-12-07T00:07:45Z",
+"closed": "2026-12-07T02:55:14Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F1073": {
+"repo": "hermes",
+"number": 123664,
+"created": "2026-09-26T07:26:10Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F1074": {
+"repo": "codex",
+"number": 59866,
+"created": "2026-11-06T09:26:18Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F1075": {
+"repo": "claude-code",
+"number": 25716,
+"created": "2026-02-14T08:51:26Z",
+"closed": "2026-03-15T10:12:23Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F1076": {
+"repo": "goose",
+"number": 3606,
+"created": "2025-07-23T15:55:18Z",
+"closed": "2025-10-11T19:08:01Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F1077": {
+"repo": "cline",
+"number": 9515,
+"created": "2026-02-24T07:03:11Z",
+"closed": "2026-07-25T09:43:05Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F1078": {
+"repo": "openclaw",
+"number": 115904,
+"created": "2026-07-29T13:18:43Z",
+"closed": "2026-09-27T03:56:57Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F1079": {
+"repo": "cline",
+"number": 14732,
+"created": "2026-10-01T05:47:31Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F1080": {
+"repo": "goose",
+"number": 12525,
+"created": "2026-09-25T16:47:35Z",
+"closed": "2026-11-03T18:05:17Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F1081": {
+"repo": "codex",
+"number": 21295,
+"created": "2026-05-06T03:09:28Z",
+"closed": "2026-05-06T04:39:21Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F1082": {
+"repo": "cline",
+"number": 6593,
+"created": "2025-10-01T21:58:43Z",
+"closed": "2025-12-30T20:44:20Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F1083": {
+"repo": "openclaw",
+"number": 227389,
+"created": "2026-12-18T19:22:52Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F1084": {
+"repo": "cline",
+"number": 13828,
+"created": "2026-09-04T13:28:01Z",
+"closed": "2026-10-09T10:44:43Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+},
+"F1085": {
+"repo": "goose",
+"number": 11853,
+"created": "2026-09-04T11:51:23Z",
+"closed": "2026-09-08T21:25:42Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F1086": {
+"repo": "cline",
+"number": 7726,
+"created": "2025-11-27T14:52:34Z",
+"closed": "2025-12-01T23:27:57Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F1087": {
+"repo": "openclaw",
+"number": 68663,
+"created": "2026-04-18T18:18:37Z",
+"closed": "2026-04-25T18:40:08Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F1088": {
+"repo": "openclaw",
+"number": 13351,
+"created": "2026-02-10T11:38:52Z",
+"closed": "2026-02-13T19:35:45Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F1089": {
+"repo": "cline",
+"number": 14512,
+"created": "2026-09-25T09:39:23Z",
+"closed": "2026-10-12T20:05:38Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F1090": {
+"repo": "claude-code",
+"number": 8017,
+"created": "2025-09-22T14:11:59Z",
+"closed": "2026-01-08T10:14:57Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F1091": {
+"repo": "goose",
+"number": 12687,
+"created": "2026-10-05T15:06:13Z",
+"closed": "2026-10-05T20:15:01Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F1092": {
+"repo": "pi",
+"number": 10092,
+"created": "2026-09-27T02:22:18Z",
+"closed": "2026-09-30T11:59:17Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F1093": {
+"repo": "cline",
+"number": 10148,
+"created": "2026-04-06T09:31:10Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F1094": {
+"repo": "lossless-claw",
+"number": 1063,
+"created": "2026-08-03T18:48:20Z",
+"closed": "2026-08-10T23:49:25Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": [
+null
+]
+},
+"F1095": {
+"repo": "cline",
+"number": 14045,
+"created": "2026-09-10T22:47:36Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F1096": {
+"repo": "cline",
+"number": 2073,
+"created": "2025-03-03T19:34:32Z",
+"closed": "2025-03-09T07:58:09Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F1097": {
+"repo": "claude-code",
+"number": 118720,
+"created": "2026-12-19T09:13:16Z",
+"closed": null,
+"state": "OPEN",
+"reason": null,
+"prs": []
+},
+"F1098": {
+"repo": "openclaw",
+"number": 64997,
+"created": "2026-04-11T20:15:59Z",
+"closed": "2026-04-25T16:27:47Z",
+"state": "CLOSED",
+"reason": "NOT_PLANNED",
+"prs": []
+},
+"F1099": {
+"repo": "gemini-cli",
+"number": 22877,
+"created": "2026-03-18T01:12:29Z",
+"closed": "2026-05-21T16:04:54Z",
+"state": "CLOSED",
+"reason": "COMPLETED",
+"prs": []
+},
+"F1100": {
+"repo": "lcm-x",
+"number": 59,
+"created": "2026-08-15T20:14:39Z",
+"closed": "2026-10-01T10:23:42Z",
+"state": "CLOSED",
+"reason": "DUPLICATE",
+"prs": []
+}
+}

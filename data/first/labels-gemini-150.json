@@ -1,0 +1,1502 @@
+{
+"F0669": {
+"id": "F0669",
+"eligible": "yes",
+"failure": "other",
+"trigger": "other",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "confusion_only",
+"rule": "none"
+},
+"F0818": {
+"id": "F0818",
+"eligible": "yes",
+"failure": "cost_wait",
+"trigger": "auto_compaction",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "money_or_time",
+"rule": "none"
+},
+"F0385": {
+"id": "F0385",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0466": {
+"id": "F0466",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "not_stated",
+"on_disk": "not_applicable",
+"consequence": "not_stated",
+"rule": "R5"
+},
+"F0623": {
+"id": "F0623",
+"eligible": "yes",
+"failure": "hidden",
+"trigger": "auto_compaction",
+"notice": "silent",
+"on_disk": "yes",
+"consequence": "work_lost_or_redone",
+"rule": "R3"
+},
+"F0980": {
+"id": "F0980",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "R5"
+},
+"F0298": {
+"id": "F0298",
+"eligible": "yes",
+"failure": "misaccounted",
+"trigger": "not_stated",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "not_stated",
+"rule": "R8"
+},
+"F0334": {
+"id": "F0334",
+"eligible": "yes",
+"failure": "malformed",
+"trigger": "model_switch",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "R4"
+},
+"F0861": {
+"id": "F0861",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0188": {
+"id": "F0188",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "R5"
+},
+"F0601": {
+"id": "F0601",
+"eligible": "yes",
+"failure": "hidden",
+"trigger": "undo_edit",
+"notice": "silent",
+"on_disk": "yes",
+"consequence": "work_lost_or_redone",
+"rule": "R7"
+},
+"F0682": {
+"id": "F0682",
+"eligible": "yes",
+"failure": "other",
+"trigger": "other",
+"notice": "silent",
+"on_disk": "yes",
+"consequence": "confusion_only",
+"rule": "none"
+},
+"F0577": {
+"id": "F0577",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0908": {
+"id": "F0908",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0811": {
+"id": "F0811",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "large_output",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "R5"
+},
+"F0105": {
+"id": "F0105",
+"eligible": "yes",
+"failure": "gone",
+"trigger": "other",
+"notice": "silent",
+"on_disk": "no",
+"consequence": "work_lost_or_redone",
+"rule": "R1"
+},
+"F0286": {
+"id": "F0286",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0278": {
+"id": "F0278",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F1005": {
+"id": "F1005",
+"eligible": "yes",
+"failure": "hidden",
+"trigger": "other",
+"notice": "not_stated",
+"on_disk": "not_stated",
+"consequence": "work_lost_or_redone",
+"rule": "none"
+},
+"F0768": {
+"id": "F0768",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0181": {
+"id": "F0181",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "money_or_time",
+"rule": "none"
+},
+"F0616": {
+"id": "F0616",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "large_output",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "none"
+},
+"F0986": {
+"id": "F0986",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "not_stated",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "not_stated",
+"rule": "none"
+},
+"F0705": {
+"id": "F0705",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0263": {
+"id": "F0263",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0027": {
+"id": "F0027",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "not_stated",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "R8"
+},
+"F0116": {
+"id": "F0116",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "R5"
+},
+"F0218": {
+"id": "F0218",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0289": {
+"id": "F0289",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0421": {
+"id": "F0421",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0557": {
+"id": "F0557",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F1012": {
+"id": "F1012",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0946": {
+"id": "F0946",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0059": {
+"id": "F0059",
+"eligible": "yes",
+"failure": "hidden",
+"trigger": "auto_compaction",
+"notice": "silent",
+"on_disk": "not_stated",
+"consequence": "work_lost_or_redone",
+"rule": "R7"
+},
+"F0936": {
+"id": "F0936",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "R5"
+},
+"F0350": {
+"id": "F0350",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "manual_compaction",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "not_stated",
+"rule": "none"
+},
+"F0463": {
+"id": "F0463",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0071": {
+"id": "F0071",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "money_or_time",
+"rule": "R8"
+},
+"F0612": {
+"id": "F0612",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "confusion_only",
+"rule": "none"
+},
+"F0914": {
+"id": "F0914",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0408": {
+"id": "F0408",
+"eligible": "yes",
+"failure": "repeated",
+"trigger": "branch_fork",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "R7"
+},
+"F0592": {
+"id": "F0592",
+"eligible": "yes",
+"failure": "misaccounted",
+"trigger": "other",
+"notice": "not_stated",
+"on_disk": "not_applicable",
+"consequence": "not_stated",
+"rule": "R8"
+},
+"F0244": {
+"id": "F0244",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "work_lost_or_redone",
+"rule": "R5"
+},
+"F0037": {
+"id": "F0037",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "R8"
+},
+"F0555": {
+"id": "F0555",
+"eligible": "yes",
+"failure": "malformed",
+"trigger": "other",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "R4"
+},
+"F0090": {
+"id": "F0090",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "manual_compaction",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "none"
+},
+"F1026": {
+"id": "F1026",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0270": {
+"id": "F0270",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "R5"
+},
+"F0150": {
+"id": "F0150",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0256": {
+"id": "F0256",
+"eligible": "yes",
+"failure": "misaccounted",
+"trigger": "other",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "R8"
+},
+"F0551": {
+"id": "F0551",
+"eligible": "yes",
+"failure": "cost_wait",
+"trigger": "not_stated",
+"notice": "not_stated",
+"on_disk": "not_applicable",
+"consequence": "money_or_time",
+"rule": "none"
+},
+"F0348": {
+"id": "F0348",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0552": {
+"id": "F0552",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0929": {
+"id": "F0929",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0780": {
+"id": "F0780",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0136": {
+"id": "F0136",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "work_lost_or_redone",
+"rule": "R5"
+},
+"F0143": {
+"id": "F0143",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "upgrade",
+"notice": "not_stated",
+"on_disk": "not_applicable",
+"consequence": "not_stated",
+"rule": "R2"
+},
+"F0726": {
+"id": "F0726",
+"eligible": "yes",
+"failure": "needless",
+"trigger": "auto_compaction",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "confusion_only",
+"rule": "R8"
+},
+"F0728": {
+"id": "F0728",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "none"
+},
+"F0354": {
+"id": "F0354",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "R8"
+},
+"F0872": {
+"id": "F0872",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "large_output",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "R5"
+},
+"F0309": {
+"id": "F0309",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "other",
+"notice": "not_stated",
+"on_disk": "not_applicable",
+"consequence": "not_stated",
+"rule": "R5"
+},
+"F0057": {
+"id": "F0057",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0197": {
+"id": "F0197",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "model_switch",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "R5"
+},
+"F0367": {
+"id": "F0367",
+"eligible": "yes",
+"failure": "other",
+"trigger": "undo_edit",
+"notice": "error_shown",
+"on_disk": "not_stated",
+"consequence": "wrong_action",
+"rule": "R7"
+},
+"F0556": {
+"id": "F0556",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0594": {
+"id": "F0594",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0771": {
+"id": "F0771",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "R2"
+},
+"F0825": {
+"id": "F0825",
+"eligible": "yes",
+"failure": "behaviour",
+"trigger": "auto_compaction",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "wrong_action",
+"rule": "R6"
+},
+"F0751": {
+"id": "F0751",
+"eligible": "yes",
+"failure": "behaviour",
+"trigger": "auto_compaction",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "none"
+},
+"F0280": {
+"id": "F0280",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0417": {
+"id": "F0417",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0621": {
+"id": "F0621",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "R5"
+},
+"F0036": {
+"id": "F0036",
+"eligible": "yes",
+"failure": "misaccounted",
+"trigger": "not_stated",
+"notice": "not_stated",
+"on_disk": "not_applicable",
+"consequence": "not_stated",
+"rule": "R8"
+},
+"F0176": {
+"id": "F0176",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "R8"
+},
+"F0894": {
+"id": "F0894",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "not_stated",
+"rule": "none"
+},
+"F0099": {
+"id": "F0099",
+"eligible": "yes",
+"failure": "gone",
+"trigger": "resume_restart",
+"notice": "silent",
+"on_disk": "no",
+"consequence": "work_lost_or_redone",
+"rule": "none"
+},
+"F0989": {
+"id": "F0989",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0814": {
+"id": "F0814",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0695": {
+"id": "F0695",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "not_stated",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "R5"
+},
+"F0591": {
+"id": "F0591",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "R2"
+},
+"F0242": {
+"id": "F0242",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "money_or_time",
+"rule": "R5"
+},
+"F0778": {
+"id": "F0778",
+"eligible": "yes",
+"failure": "malformed",
+"trigger": "auto_compaction",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "R4"
+},
+"F0051": {
+"id": "F0051",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0725": {
+"id": "F0725",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0816": {
+"id": "F0816",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "not_stated",
+"rule": "R5"
+},
+"F0371": {
+"id": "F0371",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "not_stated",
+"rule": "none"
+},
+"F1086": {
+"id": "F1086",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0132": {
+"id": "F0132",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "money_or_time",
+"rule": "R5"
+},
+"F0813": {
+"id": "F0813",
+"eligible": "yes",
+"failure": "other",
+"trigger": "other",
+"notice": "not_stated",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "none"
+},
+"F0610": {
+"id": "F0610",
+"eligible": "yes",
+"failure": "behaviour",
+"trigger": "auto_compaction",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "wrong_action",
+"rule": "none"
+},
+"F0094": {
+"id": "F0094",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0512": {
+"id": "F0512",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "not_stated",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "not_stated",
+"rule": "R5"
+},
+"F0934": {
+"id": "F0934",
+"eligible": "yes",
+"failure": "needless",
+"trigger": "model_switch",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "not_stated",
+"rule": "R8"
+},
+"F0939": {
+"id": "F0939",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "R5"
+},
+"F0978": {
+"id": "F0978",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0491": {
+"id": "F0491",
+"eligible": "yes",
+"failure": "misaccounted",
+"trigger": "model_switch",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "not_stated",
+"rule": "R8"
+},
+"F0305": {
+"id": "F0305",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "R5"
+},
+"F0853": {
+"id": "F0853",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "R5"
+},
+"F0363": {
+"id": "F0363",
+"eligible": "yes",
+"failure": "cost_wait",
+"trigger": "large_output",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "not_stated",
+"rule": "none"
+},
+"F0752": {
+"id": "F0752",
+"eligible": "yes",
+"failure": "needless",
+"trigger": "auto_compaction",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "money_or_time",
+"rule": "R8"
+},
+"F0707": {
+"id": "F0707",
+"eligible": "yes",
+"failure": "cost_wait",
+"trigger": "auto_compaction",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "money_or_time",
+"rule": "none"
+},
+"F0402": {
+"id": "F0402",
+"eligible": "yes",
+"failure": "other",
+"trigger": "auto_compaction",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "confusion_only",
+"rule": "none"
+},
+"F0225": {
+"id": "F0225",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "not_stated",
+"rule": "R5"
+},
+"F0007": {
+"id": "F0007",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "not_stated",
+"rule": "R5"
+},
+"F0029": {
+"id": "F0029",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "not_stated",
+"on_disk": "not_applicable",
+"consequence": "not_stated",
+"rule": "none"
+},
+"F0561": {
+"id": "F0561",
+"eligible": "yes",
+"failure": "behaviour",
+"trigger": "auto_compaction",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "wrong_action",
+"rule": "none"
+},
+"F0062": {
+"id": "F0062",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0232": {
+"id": "F0232",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "manual_compaction",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "R5"
+},
+"F0959": {
+"id": "F0959",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0030": {
+"id": "F0030",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0482": {
+"id": "F0482",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "R5"
+},
+"F0330": {
+"id": "F0330",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "not_stated",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "not_stated",
+"rule": "none"
+},
+"F0798": {
+"id": "F0798",
+"eligible": "yes",
+"failure": "misaccounted",
+"trigger": "other",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "not_stated",
+"rule": "R8"
+},
+"F0234": {
+"id": "F0234",
+"eligible": "yes",
+"failure": "hidden",
+"trigger": "auto_compaction",
+"notice": "silent",
+"on_disk": "yes",
+"consequence": "not_stated",
+"rule": "R6"
+},
+"F0372": {
+"id": "F0372",
+"eligible": "yes",
+"failure": "needless",
+"trigger": "auto_compaction",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "money_or_time",
+"rule": "R8"
+},
+"F1031": {
+"id": "F1031",
+"eligible": "yes",
+"failure": "behaviour",
+"trigger": "auto_compaction",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "not_stated",
+"rule": "none"
+},
+"F0558": {
+"id": "F0558",
+"eligible": "yes",
+"failure": "misaccounted",
+"trigger": "other",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "not_stated",
+"rule": "R8"
+},
+"F0598": {
+"id": "F0598",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0963": {
+"id": "F0963",
+"eligible": "yes",
+"failure": "hidden",
+"trigger": "branch_fork",
+"notice": "silent",
+"on_disk": "yes",
+"consequence": "not_stated",
+"rule": "R7"
+},
+"F0611": {
+"id": "F0611",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "R5"
+},
+"F0327": {
+"id": "F0327",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0208": {
+"id": "F0208",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "upgrade",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "not_stated",
+"rule": "none"
+},
+"F0151": {
+"id": "F0151",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0325": {
+"id": "F0325",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "R5"
+},
+"F0926": {
+"id": "F0926",
+"eligible": "yes",
+"failure": "hidden",
+"trigger": "other",
+"notice": "silent",
+"on_disk": "yes",
+"consequence": "confusion_only",
+"rule": "R8"
+},
+"F0686": {
+"id": "F0686",
+"eligible": "yes",
+"failure": "hidden",
+"trigger": "concurrency",
+"notice": "error_shown",
+"on_disk": "yes",
+"consequence": "work_lost_or_redone",
+"rule": "R7"
+},
+"F0996": {
+"id": "F0996",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0942": {
+"id": "F0942",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "auto_compaction",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "confusion_only",
+"rule": "none"
+},
+"F0162": {
+"id": "F0162",
+"eligible": "yes",
+"failure": "no_progress",
+"trigger": "other",
+"notice": "not_stated",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "none"
+},
+"F0770": {
+"id": "F0770",
+"eligible": "yes",
+"failure": "other",
+"trigger": "upgrade",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "money_or_time",
+"rule": "none"
+},
+"F0523": {
+"id": "F0523",
+"eligible": "yes",
+"failure": "needless",
+"trigger": "auto_compaction",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "not_stated",
+"rule": "R8"
+},
+"F0167": {
+"id": "F0167",
+"eligible": "yes",
+"failure": "repeated",
+"trigger": "auto_compaction",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "confusion_only",
+"rule": "R2"
+},
+"F0852": {
+"id": "F0852",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0655": {
+"id": "F0655",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0187": {
+"id": "F0187",
+"eligible": "yes",
+"failure": "misaccounted",
+"trigger": "auto_compaction",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "not_stated",
+"rule": "R8"
+},
+"F0875": {
+"id": "F0875",
+"eligible": "yes",
+"failure": "other",
+"trigger": "concurrency",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "none"
+},
+"F0657": {
+"id": "F0657",
+"eligible": "yes",
+"failure": "needless",
+"trigger": "auto_compaction",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "work_lost_or_redone",
+"rule": "R8"
+},
+"F0870": {
+"id": "F0870",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0238": {
+"id": "F0238",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0413": {
+"id": "F0413",
+"eligible": "yes",
+"failure": "malformed",
+"trigger": "other",
+"notice": "error_shown",
+"on_disk": "not_applicable",
+"consequence": "session_unusable",
+"rule": "R4"
+},
+"F0445": {
+"id": "F0445",
+"eligible": "yes",
+"failure": "dropped_by_summary",
+"trigger": "not_stated",
+"notice": "silent",
+"on_disk": "not_stated",
+"consequence": "wrong_action",
+"rule": "R3"
+},
+"F0982": {
+"id": "F0982",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0667": {
+"id": "F0667",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0015": {
+"id": "F0015",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0897": {
+"id": "F0897",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0424": {
+"id": "F0424",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0769": {
+"id": "F0769",
+"eligible": "no",
+"failure": "not_applicable",
+"trigger": "not_applicable",
+"notice": "not_applicable",
+"on_disk": "not_applicable",
+"consequence": "not_applicable",
+"rule": "not_applicable"
+},
+"F0276": {
+"id": "F0276",
+"eligible": "yes",
+"failure": "misaccounted",
+"trigger": "other",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "not_stated",
+"rule": "R8"
+},
+"F0118": {
+"id": "F0118",
+"eligible": "yes",
+"failure": "misaccounted",
+"trigger": "other",
+"notice": "silent",
+"on_disk": "not_applicable",
+"consequence": "not_stated",
+"rule": "R8"
+}
+}

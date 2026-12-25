@@ -1,0 +1,16 @@
+sampled by half-year [('2024b', 2), ('2025a', 31), ('2025b', 102), ('2026a', 391), ('2026b', 574)]
+eligible by quarter [('2024Q4', 1), ('2025Q1', 4), ('2025Q2', 8), ('2025Q3', 27), ('2025Q4', 25), ('2026Q1', 105), ('2026Q2', 151), ('2026Q3', 182), ('2026Q4', 226)]
+median date {'claude-code': '2026-04-17', 'cline': '2026-05-11', 'codex': '2026-06-24', 'gemini-cli': '2026-01-06', 'goose': '2026-09-06', 'hermes': '2026-09-19', 'lcm-x': '2026-10-13', 'lossless-claw': '2026-05-10', 'openclaw': '2026-05-03', 'opencode': '2026-08-26', 'pi': '2026-08-09'}
+error shown, content               earlier 16 (11/74) later 10 (10/100) change -6 [-17,4]
+error shown, stall                 earlier 38 (31/80) later 31 (22/69) change -7 [-22,8]
+error shown, failed                earlier 81 (50/64) later 77 (48/64) change -4 [-17,8]
+error shown, malformed             earlier 62 (12/19) later 59 (13/22) change -4 [-22,16]
+error shown, all                   earlier 38 (134/354) later 33 (121/375) change -5 [-12,2]
+share of reports, content          earlier 22 (74/354) later 28 (100/375) change +6 [-1,12]
+share of reports, stall            earlier 23 (80/354) later 18 (69/375) change -5 [-10,1]
+share of reports, failed           earlier 18 (64/354) later 17 (64/375) change -1 [-6,4]
+share of reports, malformed        earlier 5 (19/354) later 6 (22/375) change +0 [-3,4]
+open now, by kind {'content': '55/174', 'stall': '39/149', 'failed': '27/128', 'malformed': '12/41'}
+closed with a merged fix linked {'content': 0, 'stall': 0, 'failed': 0, 'malformed': 0}
+reasons [(('rest', 'CLOSED', 'COMPLETED'), 89), (('stall', 'CLOSED', 'COMPLETED'), 74), (('content', 'CLOSED', 'COMPLETED'), 73), (('failed', 'CLOSED', 'COMPLETED'), 65), (('rest', 'OPEN', None), 64), (('rest', 'CLOSED', 'NOT_PLANNED'), 60), (('content', 'OPEN', None), 55), (('stall', 'OPEN', None), 36), (('content', 'CLOSED', 'NOT_PLANNED'), 35), (('stall', 'CLOSED', 'NOT_PLANNED'), 27), (('failed', 'OPEN', None), 26), (('failed', 'CLOSED', 'NOT_PLANNED'), 24), (('rest', 'CLOSED', 'DUPLICATE'), 21), (('malformed', 'CLOSED', 'COMPLETED'), 16), (('malformed', 'CLOSED', 'NOT_PLANNED'), 13), (('failed', 'CLOSED', 'DUPLICATE'), 12), (('content', 'CLOSED', 'DUPLICATE'), 11), (('malformed', 'OPEN', None), 11), (('stall', 'CLOSED', 'DUPLICATE'), 9), (('stall', 'OPEN', 'REOPENED'), 3), (('rest', 'OPEN', 'REOPENED'), 3), (('malformed', 'OPEN', 'REOPENED'), 1), (('failed', 'OPEN', 'REOPENED'), 1)]
+frame per half-year [('2024b', 2), ('2025a', 123), ('2025b', 835), ('2026a', 4687), ('2026b', 4468)]

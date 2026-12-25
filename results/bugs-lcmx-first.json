@@ -1,0 +1,764 @@
+[
+ {
+  "rank": 7,
+  "side": "before",
+  "rc": 1,
+  "tests": {
+   "failed": 1
+  },
+  "checks": 2,
+  "skipped": 0,
+  "werr": [],
+  "codes": {
+   "level1": [
+    "missing"
+   ],
+   "level2": [
+    "missing"
+   ],
+   "door": [
+    "stored_twice"
+   ]
+  },
+  "tail": "1 failed, 113 warnings in 1.09s"
+ },
+ {
+  "rank": 7,
+  "side": "after",
+  "rc": 0,
+  "tests": {
+   "passed": 1
+  },
+  "checks": 2,
+  "skipped": 0,
+  "werr": [],
+  "codes": {
+   "level1": [
+    "missing"
+   ],
+   "level2": [
+    "missing"
+   ]
+  },
+  "tail": "1 passed, 114 warnings in 1.17s"
+ },
+ {
+  "rank": 10,
+  "side": "before",
+  "rc": 1,
+  "tests": {
+   "failed": 1
+  },
+  "checks": 3,
+  "skipped": 0,
+  "werr": [],
+  "codes": {
+   "level1": [
+    "missing"
+   ],
+   "level2": [
+    "missing"
+   ]
+  },
+  "tail": "1 failed, 77 warnings in 1.47s"
+ },
+ {
+  "rank": 10,
+  "side": "after",
+  "rc": 0,
+  "tests": {
+   "passed": 1
+  },
+  "checks": 3,
+  "skipped": 0,
+  "werr": [],
+  "codes": {
+   "level1": [
+    "missing",
+    "not_stored"
+   ],
+   "level2": [
+    "missing",
+    "not_stored"
+   ],
+   "door": [
+    "never_stored"
+   ]
+  },
+  "tail": "1 passed, 77 warnings in 1.46s"
+ },
+ {
+  "rank": 13,
+  "side": "before",
+  "rc": 1,
+  "tests": {
+   "failed": 6
+  },
+  "checks": 12,
+  "skipped": 0,
+  "werr": [],
+  "codes": {
+   "level1": [
+    "missing",
+    "not_stored",
+    "out_of_order"
+   ],
+   "level2": [
+    "missing",
+    "not_stored",
+    "out_of_order"
+   ],
+   "door": [
+    "stored_twice"
+   ]
+  },
+  "tail": "6 failed, 207 warnings in 4.96s"
+ },
+ {
+  "rank": 13,
+  "side": "after",
+  "rc": 0,
+  "tests": {
+   "passed": 6
+  },
+  "checks": 18,
+  "skipped": 0,
+  "werr": [],
+  "codes": {
+   "level1": [
+    "not_stored"
+   ],
+   "level2": [
+    "not_stored"
+   ]
+  },
+  "tail": "6 passed, 207 warnings in 5.05s"
+ },
+ {
+  "rank": 19,
+  "side": "before",
+  "rc": 1,
+  "tests": {
+   "failed": 3
+  },
+  "checks": 11,
+  "skipped": 0,
+  "werr": [],
+  "codes": {
+   "level1": [
+    "missing",
+    "result_without_call"
+   ],
+   "level2": [
+    "missing",
+    "result_without_call"
+   ]
+  },
+  "tail": "3 failed in 3.53s"
+ },
+ {
+  "rank": 19,
+  "side": "after",
+  "rc": 0,
+  "tests": {
+   "passed": 3
+  },
+  "checks": 20,
+  "skipped": 0,
+  "werr": [],
+  "codes": {
+   "level1": [
+    "missing",
+    "result_without_call"
+   ],
+   "level2": [
+    "missing",
+    "result_without_call"
+   ],
+   "door": [
+    "stored_twice"
+   ]
+  },
+  "tail": "3 passed in 3.64s"
+ },
+ {
+  "rank": 21,
+  "side": "before",
+  "rc": 1,
+  "tests": {
+   "failed": 1
+  },
+  "checks": 13,
+  "skipped": 0,
+  "werr": [],
+  "codes": {},
+  "tail": "1 failed in 4.28s"
+ },
+ {
+  "rank": 21,
+  "side": "after",
+  "rc": 0,
+  "tests": {
+   "passed": 1
+  },
+  "checks": 14,
+  "skipped": 0,
+  "werr": [],
+  "codes": {
+   "level1": [
+    "missing"
+   ],
+   "level2": [
+    "missing"
+   ],
+   "door": [
+    "stored_twice"
+   ]
+  },
+  "tail": "1 passed in 3.55s"
+ },
+ {
+  "rank": 30,
+  "side": "before",
+  "rc": 1,
+  "tests": {
+   "error": 1
+  },
+  "checks": 0,
+  "skipped": 0,
+  "werr": [],
+  "codes": {},
+  "tail": "129 warnings, 1 error in 1.15s"
+ },
+ {
+  "rank": 30,
+  "side": "after",
+  "rc": 1,
+  "tests": {
+   "error": 1
+  },
+  "checks": 0,
+  "skipped": 0,
+  "werr": [],
+  "codes": {},
+  "tail": "129 warnings, 1 error in 0.97s"
+ },
+ {
+  "rank": 34,
+  "side": "before",
+  "rc": 0,
+  "tests": {
+   "passed": 1
+  },
+  "checks": 3,
+  "skipped": 0,
+  "werr": [],
+  "codes": {
+   "level1": [
+    "not_stored",
+    "out_of_order"
+   ],
+   "level2": [
+    "missing",
+    "not_stored",
+    "out_of_order"
+   ]
+  },
+  "tail": "1 passed in 3.86s"
+ },
+ {
+  "rank": 34,
+  "side": "after",
+  "rc": 0,
+  "tests": {
+   "passed": 1
+  },
+  "checks": 3,
+  "skipped": 0,
+  "werr": [],
+  "codes": {
+   "level1": [
+    "not_stored",
+    "out_of_order"
+   ],
+   "level2": [
+    "missing",
+    "not_stored",
+    "out_of_order"
+   ]
+  },
+  "tail": "1 passed in 4.45s"
+ },
+ {
+  "rank": 35,
+  "side": "before",
+  "rc": 1,
+  "tests": {
+   "failed": 1
+  },
+  "checks": 12,
+  "skipped": 0,
+  "werr": [],
+  "codes": {
+   "level1": [
+    "missing"
+   ],
+   "level2": [
+    "missing"
+   ],
+   "door": [
+    "stored_twice"
+   ]
+  },
+  "tail": "1 failed in 6.44s"
+ },
+ {
+  "rank": 35,
+  "side": "after",
+  "rc": 0,
+  "tests": {
+   "passed": 1
+  },
+  "checks": 13,
+  "skipped": 0,
+  "werr": [],
+  "codes": {
+   "level1": [
+    "missing"
+   ],
+   "level2": [
+    "missing"
+   ]
+  },
+  "tail": "1 passed in 6.53s"
+ },
+ {
+  "rank": 41,
+  "side": "before",
+  "rc": 1,
+  "tests": {
+   "failed": 4
+  },
+  "checks": 68,
+  "skipped": 0,
+  "werr": [],
+  "codes": {
+   "level1": [
+    "not_stored"
+   ],
+   "level2": [
+    "missing",
+    "not_stored"
+   ],
+   "door": [
+    "never_stored"
+   ]
+  },
+  "tail": "4 failed, 113 warnings in 1.52s"
+ },
+ {
+  "rank": 41,
+  "side": "after",
+  "rc": 0,
+  "tests": {
+   "passed": 4
+  },
+  "checks": 68,
+  "skipped": 0,
+  "werr": [],
+  "codes": {
+   "level1": [
+    "not_stored"
+   ],
+   "level2": [
+    "missing",
+    "not_stored"
+   ],
+   "door": [
+    "never_stored"
+   ]
+  },
+  "tail": "4 passed, 113 warnings in 1.41s"
+ },
+ {
+  "rank": 42,
+  "side": "before",
+  "rc": 1,
+  "tests": {
+   "failed": 4
+  },
+  "checks": 20,
+  "skipped": 0,
+  "werr": [],
+  "codes": {
+   "level1": [
+    "missing"
+   ],
+   "level2": [
+    "missing"
+   ],
+   "door": [
+    "stored_twice"
+   ]
+  },
+  "tail": "4 failed, 113 warnings in 2.99s"
+ },
+ {
+  "rank": 42,
+  "side": "after",
+  "rc": 0,
+  "tests": {
+   "passed": 4
+  },
+  "checks": 20,
+  "skipped": 0,
+  "werr": [],
+  "codes": {},
+  "tail": "4 passed, 113 warnings in 2.94s"
+ },
+ {
+  "rank": 43,
+  "side": "before",
+  "rc": 1,
+  "tests": {
+   "failed": 2,
+   "passed": 1
+  },
+  "checks": 9,
+  "skipped": 0,
+  "werr": [],
+  "codes": {
+   "level1": [
+    "missing",
+    "not_stored",
+    "out_of_order",
+    "shown_twice"
+   ],
+   "level2": [
+    "missing",
+    "not_stored",
+    "out_of_order",
+    "shown_twice"
+   ],
+   "door": [
+    "stored_twice"
+   ]
+  },
+  "tail": "2 failed, 1 passed in 5.12s"
+ },
+ {
+  "rank": 43,
+  "side": "after",
+  "rc": 0,
+  "tests": {
+   "passed": 3
+  },
+  "checks": 9,
+  "skipped": 0,
+  "werr": [],
+  "codes": {
+   "level1": [
+    "missing",
+    "not_stored",
+    "out_of_order",
+    "shown_twice"
+   ],
+   "level2": [
+    "missing",
+    "not_stored",
+    "out_of_order",
+    "shown_twice"
+   ],
+   "door": [
+    "stored_twice"
+   ]
+  },
+  "tail": "3 passed in 4.45s"
+ },
+ {
+  "rank": 46,
+  "side": "before",
+  "rc": 1,
+  "tests": {
+   "failed": 1
+  },
+  "checks": 15,
+  "skipped": 0,
+  "werr": [],
+  "codes": {
+   "level2": [
+    "missing"
+   ],
+   "door": [
+    "stored_twice"
+   ]
+  },
+  "tail": "1 failed, 111 warnings in 1.93s"
+ },
+ {
+  "rank": 46,
+  "side": "after",
+  "rc": 0,
+  "tests": {
+   "passed": 1
+  },
+  "checks": 15,
+  "skipped": 0,
+  "werr": [],
+  "codes": {},
+  "tail": "1 passed, 111 warnings in 1.46s"
+ },
+ {
+  "rank": 47,
+  "side": "before",
+  "rc": 4,
+  "tests": {
+   "error": 1
+  },
+  "checks": 0,
+  "skipped": 0,
+  "werr": [],
+  "codes": {},
+  "tail": "ERROR: found no collectors for trees/lcmx-47-before/tests/test_issue_529_overflow_followups.py::test_system_ancho"
+ },
+ {
+  "rank": 47,
+  "side": "after",
+  "rc": 0,
+  "tests": {
+   "passed": 3
+  },
+  "checks": 0,
+  "skipped": 0,
+  "werr": [],
+  "codes": {},
+  "tail": "3 passed, 113 warnings in 1.69s"
+ },
+ {
+  "rank": 55,
+  "side": "before",
+  "rc": 1,
+  "tests": {
+   "failed": 4
+  },
+  "checks": 52,
+  "skipped": 0,
+  "werr": [],
+  "codes": {
+   "level2": [
+    "missing",
+    "out_of_order"
+   ],
+   "level1": [
+    "missing",
+    "out_of_order"
+   ]
+  },
+  "tail": "4 failed, 185 warnings in 7.13s"
+ },
+ {
+  "rank": 55,
+  "side": "after",
+  "rc": 0,
+  "tests": {
+   "passed": 4
+  },
+  "checks": 52,
+  "skipped": 0,
+  "werr": [],
+  "codes": {
+   "level1": [
+    "missing",
+    "not_stored"
+   ],
+   "level2": [
+    "missing",
+    "not_stored"
+   ]
+  },
+  "tail": "4 passed, 211 warnings in 7.54s"
+ },
+ {
+  "rank": 58,
+  "side": "before",
+  "rc": 1,
+  "tests": {
+   "failed": 2
+  },
+  "checks": 10,
+  "skipped": 0,
+  "werr": [],
+  "codes": {
+   "level1": [
+    "not_stored"
+   ],
+   "level2": [
+    "missing",
+    "not_stored"
+   ],
+   "door": [
+    "never_stored",
+    "stored_twice"
+   ]
+  },
+  "tail": "2 failed, 113 warnings in 2.84s"
+ },
+ {
+  "rank": 58,
+  "side": "after",
+  "rc": 0,
+  "tests": {
+   "passed": 2
+  },
+  "checks": 10,
+  "skipped": 0,
+  "werr": [],
+  "codes": {
+   "level1": [
+    "not_stored"
+   ],
+   "level2": [
+    "not_stored"
+   ],
+   "door": [
+    "never_stored"
+   ]
+  },
+  "tail": "2 passed, 113 warnings in 3.20s"
+ },
+ {
+  "rank": 63,
+  "side": "before",
+  "rc": 1,
+  "tests": {
+   "failed": 1
+  },
+  "checks": 1,
+  "skipped": 0,
+  "werr": [],
+  "codes": {},
+  "tail": "1 failed, 101 warnings in 6.60s"
+ },
+ {
+  "rank": 63,
+  "side": "after",
+  "rc": 0,
+  "tests": {
+   "passed": 1
+  },
+  "checks": 5,
+  "skipped": 0,
+  "werr": [],
+  "codes": {},
+  "tail": "1 passed, 101 warnings in 6.37s"
+ },
+ {
+  "rank": 71,
+  "side": "before",
+  "rc": 1,
+  "tests": {
+   "failed": 1
+  },
+  "checks": 14,
+  "skipped": 0,
+  "werr": [],
+  "codes": {},
+  "tail": "1 failed, 113 warnings in 2.32s"
+ },
+ {
+  "rank": 71,
+  "side": "after",
+  "rc": 0,
+  "tests": {
+   "passed": 1
+  },
+  "checks": 18,
+  "skipped": 0,
+  "werr": [],
+  "codes": {
+   "level2": [
+    "missing"
+   ]
+  },
+  "tail": "1 passed, 113 warnings in 2.33s"
+ },
+ {
+  "rank": 72,
+  "side": "before",
+  "rc": 1,
+  "tests": {
+   "failed": 1
+  },
+  "checks": 5,
+  "skipped": 0,
+  "werr": [],
+  "codes": {
+   "level1": [
+    "missing",
+    "out_of_order"
+   ],
+   "level2": [
+    "out_of_order",
+    "shown_and_summarized"
+   ]
+  },
+  "tail": "1 failed in 4.22s"
+ },
+ {
+  "rank": 72,
+  "side": "after",
+  "rc": 0,
+  "tests": {
+   "passed": 1
+  },
+  "checks": 5,
+  "skipped": 0,
+  "werr": [],
+  "codes": {},
+  "tail": "1 passed in 3.10s"
+ },
+ {
+  "rank": 74,
+  "side": "before",
+  "rc": 1,
+  "tests": {
+   "failed": 4
+  },
+  "checks": 16,
+  "skipped": 0,
+  "werr": [],
+  "codes": {
+   "level1": [
+    "missing",
+    "not_stored"
+   ],
+   "level2": [
+    "missing",
+    "not_stored"
+   ]
+  },
+  "tail": "4 failed, 190 warnings in 2.64s"
+ },
+ {
+  "rank": 74,
+  "side": "after",
+  "rc": 0,
+  "tests": {
+   "passed": 4
+  },
+  "checks": 20,
+  "skipped": 0,
+  "werr": [],
+  "codes": {
+   "level1": [
+    "missing",
+    "not_stored"
+   ],
+   "level2": [
+    "missing",
+    "not_stored"
+   ]
+  },
+  "tail": "4 passed, 190 warnings in 2.47s"
+ }
+]

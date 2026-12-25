@@ -1,0 +1,1164 @@
+{
+ "agree": [
+  57,
+  60
+ ],
+ "table": {
+  "codex|Q1": "yes",
+  "codex|Q2": "no",
+  "codex|Q3": "no",
+  "codex|Q4": "no",
+  "codex|Q5": "yes",
+  "codex|Q6": "no",
+  "openclaw|Q1": "yes",
+  "openclaw|Q2": "no",
+  "openclaw|Q3": "yes",
+  "openclaw|Q4": "no",
+  "openclaw|Q5": "yes",
+  "openclaw|Q6": "yes",
+  "hermes|Q1": "yes",
+  "hermes|Q2": "yes",
+  "hermes|Q3": "yes",
+  "hermes|Q4": "yes",
+  "hermes|Q5": "yes",
+  "hermes|Q6": "yes",
+  "opencode|Q1": "yes",
+  "opencode|Q2": "no",
+  "opencode|Q3": "no",
+  "opencode|Q4": "no",
+  "opencode|Q5": "yes",
+  "opencode|Q6": "no",
+  "pi|Q1": "yes",
+  "pi|Q2": "no",
+  "pi|Q3": "no",
+  "pi|Q4": "no",
+  "pi|Q5": "yes",
+  "pi|Q6": "yes",
+  "gemini-cli|Q1": "no",
+  "gemini-cli|Q2": "no",
+  "gemini-cli|Q3": "no",
+  "gemini-cli|Q4": "no",
+  "gemini-cli|Q5": "yes",
+  "gemini-cli|Q6": "yes",
+  "cline|Q1": "yes",
+  "cline|Q2": "no",
+  "cline|Q3": "no",
+  "cline|Q4": "no",
+  "cline|Q5": "yes",
+  "cline|Q6": "yes",
+  "goose|Q1": "yes",
+  "goose|Q2": "no",
+  "goose|Q3": "no",
+  "goose|Q4": "no",
+  "goose|Q5": "yes",
+  "goose|Q6": "no",
+  "lcm-x|Q1": "yes",
+  "lcm-x|Q2": "yes",
+  "lcm-x|Q3": "yes",
+  "lcm-x|Q4": "yes",
+  "lcm-x|Q5": "yes",
+  "lcm-x|Q6": "yes",
+  "lossless-claw|Q1": "yes",
+  "lossless-claw|Q2": "yes",
+  "lossless-claw|Q3": "yes",
+  "lossless-claw|Q4": "yes",
+  "lossless-claw|Q5": "no",
+  "lossless-claw|Q6": "yes"
+ },
+ "answers": {
+  "gemini-cli|Q1|1": {
+   "q": "Q1",
+   "answer": "no",
+   "what": "Inserts the model-written <state_snapshot> as a user turn, then fixed reply 'Got it. Thanks for the additional context!', then kept turns. No fixed text says earlier messages were summarized or removed.",
+   "file": "packages/core/src/context/chatCompressionService.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "gemini-cli|Q2|1": {
+   "q": "Q2",
+   "answer": "no",
+   "what": "No count, range, ids or time span of dropped messages is added. Only omitted characters or bytes inside individual truncated tool outputs are stated.",
+   "file": "packages/core/src/context/chatCompressionService.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "gemini-cli|Q3|1": {
+   "q": "Q3",
+   "answer": "no",
+   "what": "No tool or path for original messages. Limit: oversized tool outputs, when truncated or masked, carry a saved-file path (fileUtils.ts:828), covering that tool output only, not the summarized conversation.",
+   "file": "packages/core/src/context/chatCompressionService.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "gemini-cli|Q4|1": {
+   "q": "Q4",
+   "answer": "no",
+   "what": "updateMessagesFromHistory compares recorded ids with current history ids, but silently writes removals as a patch or rewind record; no log, warning or error for unaccounted messages. Resume code read has none either.",
+   "file": "packages/core/src/services/chatRecordingService.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "gemini-cli|Q5|1": {
+   "q": "Q5",
+   "answer": "yes",
+   "what": "Only when the summarizer API call throws: error propagates and the UI adds an ERROR item. Limit: empty-summary and inflated-size failures return a status that the automatic path does not show.",
+   "file": "packages/cli/src/ui/hooks/useGeminiStream.ts",
+   "line": 2021,
+   "quote": "type: MessageType.ERROR,",
+   "quote_ok": true
+  },
+  "gemini-cli|Q6|1": {
+   "q": "Q6",
+   "answer": "yes",
+   "what": "If new token count exceeds the original, discards the result and returns an inflated status; later automatic attempts only truncate. Limit: equal size passes, and no comparison with the threshold or target.",
+   "file": "packages/core/src/context/chatCompressionService.ts",
+   "line": 850,
+   "quote": "if (newTokenCount > originalTokenCount) {",
+   "quote_ok": true
+  },
+  "gemini-cli|Q1|2": {
+   "q": "Q1",
+   "answer": "no",
+   "what": "New history is session context, model-written <state_snapshot> as user text, a fixed 'Got it' model reply, then the kept tail. No fixed text says earlier messages were summarized; only tool-output truncation has notices.",
+   "file": "packages/core/src/context/chatCompressionService.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "gemini-cli|Q2|2": {
+   "q": "Q2",
+   "answer": "no",
+   "what": "No count, range, ids or time span of dropped messages is added around the snapshot. Only shortened tool outputs carry omitted character or byte counts.",
+   "file": "packages/core/src/context/chatCompressionService.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "gemini-cli|Q3|2": {
+   "q": "Q3",
+   "answer": "no",
+   "what": "No tool or path for the summarized messages is given. Limit: oversized tool outputs beyond the 50,000-token budget are saved, with 'For full output see: <path>' (fileUtils.ts:828); that covers tool output only.",
+   "file": "packages/core/src/context/chatCompressionService.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "gemini-cli|Q4|2": {
+   "q": "Q4",
+   "answer": "no",
+   "what": "updateMessagesFromHistory diffs stored ids against current history (line 1662) but silently writes removeIds/orderIds patches; no log, warning or error for missing messages. Resume conversion (core utils/sessionUtils.ts) also skips messages silently.",
+   "file": "packages/core/src/services/chatRecordingService.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "gemini-cli|Q5|2": {
+   "q": "Q5",
+   "answer": "yes",
+   "what": "Summarizer API failure or empty output after retries throws; useGeminiStream.ts:2021 shows it as an ERROR item. Limit: the inflated-token-count failure is silent, since client.ts:735 emits an event only for COMPRESSED.",
+   "file": "packages/core/src/core/baseLlmClient.ts",
+   "line": 451,
+   "quote": "throw new Error(`Failed to generate content: ${getErrorMessage(error)}`);",
+   "quote_ok": true
+  },
+  "gemini-cli|Q6|2": {
+   "q": "Q6",
+   "answer": "yes",
+   "what": "If the new token count exceeds the old, the result is discarded and later automatic attempts only truncate. Limits: equal size passes, no check against the target threshold, no user report on the automatic path.",
+   "file": "packages/core/src/context/chatCompressionService.ts",
+   "line": 850,
+   "quote": "if (newTokenCount > originalTokenCount) {",
+   "quote_ok": true
+  },
+  "hermes|Q1|1": {
+   "q": "Q1",
+   "answer": "yes",
+   "what": "SUMMARY_PREFIX heads the handoff summary row and says earlier turns were compacted. When the head includes a system row, a compaction note is also appended there (agent/context_compressor.py:4606).",
+   "file": "session_rules/turns.py",
+   "line": 292,
+   "quote": "[CONTEXT COMPACTION — REFERENCE ONLY] Earlier turns were compacted ",
+   "quote_ok": true
+  },
+  "hermes|Q2|1": {
+   "q": "Q2",
+   "answer": "yes",
+   "what": "Default lean mode appends a footer with the number of messages compacted. Limits: a count for that pass's window only, no ids, range or time span; omitted when session id is empty.",
+   "file": "agent/context_compressor.py",
+   "line": 864,
+   "quote": "The {region_len} compacted message(s) remain fully preserved in ",
+   "quote_ok": true
+  },
+  "hermes|Q3|1": {
+   "q": "Q3",
+   "answer": "yes",
+   "what": "Footer gives a session_search call with session id, roles and detail='full'. It is a keyword query, not message ids. session_search is in the core tool list (tools/toolsets.py:44); needs a session id.",
+   "file": "agent/context_compressor.py",
+   "line": 867,
+   "quote": "session_search(query='<keywords>', session_id='{session_id}', ",
+   "quote_ok": true
+  },
+  "hermes|Q4|1": {
+   "q": "Q4",
+   "answer": "yes",
+   "what": "Before compaction, _cover_unseen_rows compares stored rows with the held list; if ownership is uncertain, logs info and defers. Limits: only when this turn's input was saved early; no post-compaction or resume audit found.",
+   "file": "agent/conversation_compression_store.py",
+   "line": 233,
+   "quote": "compression deferred: session=%s has rows this turn may not have read",
+   "quote_ok": true
+  },
+  "hermes|Q5|1": {
+   "q": "Q5",
+   "answer": "yes",
+   "what": "On an aborted summary, emits a user-visible warning with the error and that no messages were dropped. Limit: an identical consecutive error is not repeated. Fallback summaries also warn (line 3200).",
+   "file": "agent/conversation_compression.py",
+   "line": 3347,
+   "quote": "agent._emit_warning(compression_aborted_warning(_summary_error))",
+   "quote_ok": true
+  },
+  "hermes|Q6|1": {
+   "q": "Q6",
+   "answer": "yes",
+   "what": "Before commit, compares rough new and old token estimates; if larger, tries salvage, then refuses and warns. Later, real prompt tokens at or over threshold log a warning and count a strike (agent/context_compressor.py:2657).",
+   "file": "agent/conversation_compression.py",
+   "line": 3033,
+   "quote": "if _rough_out > _rough_in:",
+   "quote_ok": true
+  },
+  "codex|Q1|1": {
+   "q": "Q1",
+   "answer": "yes",
+   "what": "Standing base instructions, not a post-compaction notice, say context is compacted into a summary. The default OpenAI V2 path adds only an opaque compaction item; the local fallback prepends summary_prefix.md.",
+   "file": "codex-rs/models-manager/models.json",
+   "line": 85,
+   "quote": "When you run out of context, the conversation is automatically compacted into a summary",
+   "quote_ok": true
+  },
+  "codex|Q2|1": {
+   "q": "Q2",
+   "answer": "no",
+   "what": "No count, range, ids or time span in base instructions, summary_prefix.md or V2 history builder. Limit: V2 summary is encrypted, so its server-side content was not readable.",
+   "file": "codex-rs/core/src/compact_remote_v2.rs",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "codex|Q3|1": {
+   "q": "Q3",
+   "answer": "no",
+   "what": "Only token-budget guidance names a `history` tool; TokenBudget and ContextManagement default to off and models.json sets token_budget enabled false. No rollout path found in the compaction text read.",
+   "file": "codex-rs/core/src/session/token_budget.rs",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "codex|Q4|1": {
+   "q": "Q4",
+   "answer": "no",
+   "what": "Resume loads the checkpoint's replacement_history and replays the later suffix, without a stored-versus-shown message check. Its one warning concerns world-state patches; normalize.rs checks only tool-call pairs.",
+   "file": "codex-rs/core/src/session/rollout_reconstruction.rs",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "codex|Q5|1": {
+   "q": "Q5",
+   "answer": "yes",
+   "what": "Pre-turn failure sends an Error event; mid-turn does so in compact_remote_v2.rs:289. Limits: interruptions are excluded, and post-turn compaction (off by default) mostly only logs a warning.",
+   "file": "codex-rs/core/src/session/turn.rs",
+   "line": 329,
+   "quote": "EventMsg::Error(terminal_error_event(&err, message_prefix)),",
+   "quote_ok": true
+  },
+  "codex|Q6|1": {
+   "q": "Q6",
+   "answer": "no",
+   "what": "Default foreground path recomputes usage and returns success. Direct rechecks exist only for async candidates (off by default) or after model-change compaction; otherwise the ordinary limit check runs later.",
+   "file": "codex-rs/core/src/compact_remote_v2_installation.rs",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "opencode|Q1|1": {
+   "q": "Q1",
+   "answer": "yes",
+   "what": "Default summary path wraps the summary in one user-role checkpoint message saying it is a summary and serialized record of earlier conversation. Provider-native compaction, if a model configures it, replays its window without this text.",
+   "file": "packages/core/src/session/runner/to-llm-message.ts",
+   "line": 430,
+   "quote": "The following is a summary and serialized record of earlier conversation.",
+   "quote_ok": true
+  },
+  "opencode|Q2|1": {
+   "q": "Q2",
+   "answer": "no",
+   "what": "Checkpoint has fixed intro, summary and recent-context only; no count, range, ids or time span. The \"older exchanges omitted\" count in compaction.ts goes only to the summarizer request, not the later prompt.",
+   "file": "packages/core/src/session/runner/to-llm-message.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "opencode|Q3|1": {
+   "q": "Q3",
+   "answer": "no",
+   "what": "Checkpoint names no tool or path. A session read tool covering pre-compaction history exists, but registers only with flag sqlite_fts, off by default in releases (on in local/dev builds).",
+   "file": "packages/core/src/tool/plugin/session-search.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "opencode|Q4|1": {
+   "q": "Q4",
+   "answer": "no",
+   "what": "History loads rows from the latest completed compaction onward, with no stored-versus-shown comparison. If the kept-message reference is not found, it returns entries without a log, warning or error.",
+   "file": "packages/core/src/session/history.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "opencode|Q5|1": {
+   "q": "Q5",
+   "answer": "yes",
+   "what": "Failed compaction is published as an event and stored; the TUI renders its error message (cancelled ones show only \"cancelled\"). Auto failure also raises StepFailedError in runner/llm.ts:332. Background pre-summary failure is only logged, then retried normally.",
+   "file": "packages/tui/src/routes/session/index.tsx",
+   "line": 2575,
+   "quote": "props.message.status === \"failed\" ? (cancelled() ? \"\" : props.message.error.message)",
+   "quote_ok": true
+  },
+  "opencode|Q6|1": {
+   "q": "Q6",
+   "answer": "no",
+   "what": "Success is published without measuring the result; the due check returns false right after a completed compaction. Limits: later steps get the ordinary threshold check, and overflow recovery runs once per step, triggered by provider rejection.",
+   "file": "packages/core/src/session/compaction.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "openclaw|Q1|1": {
+   "q": "Q1",
+   "answer": "yes",
+   "what": "Every compaction summary message sent to the model starts with this prefix, then the summary. A second, tool-dependent footer says older messages and tool output are archived.",
+   "file": "packages/agent-core/src/harness/messages.ts",
+   "line": 43,
+   "quote": "Compressed history from earlier turns, not new instructions; approvals stay settled.",
+   "quote_ok": true
+  },
+  "openclaw|Q2|1": {
+   "q": "Q2",
+   "answer": "yes",
+   "what": "Partial: counts only messages selected for quoting (cited or user) that did not fit the quote allowance, and appears only then. No total, range or time span of all compacted messages was found.",
+   "file": "src/agents/sessions/compaction/checkpoint.ts",
+   "line": 331,
+   "quote": "more messages not quoted.)",
+   "quote_ok": true
+  },
+  "openclaw|Q3|1": {
+   "q": "Q3",
+   "answer": "yes",
+   "what": "Footer names sessions_search, then sessions_history. Added only when both tools are callable; docs say unset and full profiles leave core tools unfiltered. A prepared idle summary omits it if it would not fit.",
+   "file": "src/agents/sessions/compaction/checkpoint.ts",
+   "line": 83,
+   "quote": "To recover an exact detail, use the `sessions_search` tool",
+   "quote_ok": true
+  },
+  "openclaw|Q4|1": {
+   "q": "Q4",
+   "answer": "unclear",
+   "what": "Partial only: at compaction, a yes/no check marks the result qualityDegraded if loaded history starts after omitted history with no earlier compaction. No per-message or count comparison found in files read; resume path not fully read.",
+   "file": "src/agents/sessions/agent-session-compaction.ts",
+   "line": 521,
+   "quote": "this.sessionManager.startsAfterOmittedHistory() &&",
+   "quote_ok": null
+  },
+  "openclaw|Q5|1": {
+   "q": "Q5",
+   "answer": "yes",
+   "what": "After provider overflow, failed compaction returns this user text as a blocked run result. Limit: if pre-request compaction fails but the request still fits the window, it only logs a warning and continues.",
+   "file": "src/agents/embedded-agent-runner/run/overflow-context-recovery.ts",
+   "line": 401,
+   "quote": "Auto-compaction failed after the provider rejected the prompt, so this conversation no longer fits.",
+   "quote_ok": true
+  },
+  "openclaw|Q6|1": {
+   "q": "Q6",
+   "answer": "yes",
+   "what": "After the summary is made, before commit, estimates the replacement request against the token limit and throws if over. Needs a request budget; prepared idle summaries given the recovery footer skip this throw.",
+   "file": "src/agents/sessions/agent-session-compaction.ts",
+   "line": 594,
+   "quote": "if (completedCompaction === compactionResult && !fits(completedCompaction)) {",
+   "quote_ok": true
+  },
+  "opencode|Q1|2": {
+   "q": "Q1",
+   "answer": "yes",
+   "what": "Default summary compaction sends one user message, <conversation-checkpoint>, saying it holds a summary and serialized record of earlier conversation. Opt-in native compaction replays a provider window without this sentence.",
+   "file": "packages/core/src/session/runner/to-llm-message.ts",
+   "line": 430,
+   "quote": "The following is a summary and serialized record of earlier conversation.",
+   "quote_ok": true
+  },
+  "opencode|Q2|2": {
+   "q": "Q2",
+   "answer": "no",
+   "what": "Checkpoint text gives no count, range, ids or time span. The \"[N older exchanges omitted]\" note (compaction.ts:807) goes only into the request to the summarizing model, not the later prompt.",
+   "file": "packages/core/src/session/runner/to-llm-message.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "opencode|Q3|2": {
+   "q": "Q3",
+   "answer": "no",
+   "what": "Checkpoint names no tool or path. opencode.session.read (\"including history from before compaction\") registers only with flag sqlite_fts: off by default in releases, on in local/dev builds.",
+   "file": "packages/core/src/tool/plugin/session-search.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "opencode|Q4|2": {
+   "q": "Q4",
+   "answer": "no",
+   "what": "History loads rows from the latest completed compaction onward, with no stored-versus-shown check. If the keepID row is missing, it returns entries without a log. Runner start settles only stale compactions and tool calls.",
+   "file": "packages/core/src/session/history.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "opencode|Q5|2": {
+   "q": "Q5",
+   "answer": "yes",
+   "what": "Failed automatic compaction publishes Compaction.Failed; the TUI shows its error message, and the step fails (runner/llm.ts:332). A failed background pre-summary is only logged, then normal compaction runs.",
+   "file": "packages/tui/src/routes/session/index.tsx",
+   "line": 2575,
+   "quote": "props.message.status === \"failed\" ? (cancelled() ? \"\" : props.message.error.message) : props.message.summary",
+   "quote_ok": true
+  },
+  "opencode|Q6|2": {
+   "q": "Q6",
+   "answer": "no",
+   "what": "No before/after or target comparison; due() skips right after a completed compaction. Later steps use the ordinary threshold. Before the swap, a held summary's tail is limited to 40% of budget.",
+   "file": "packages/core/src/session/compaction.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "hermes|Q1|2": {
+   "q": "Q1",
+   "answer": "yes",
+   "what": "SUMMARY_PREFIX heads the summary row, telling the model earlier turns were compacted into the summary. A separate note is also appended to a system row, if the message list has one.",
+   "file": "session_rules/turns.py",
+   "line": 292,
+   "quote": "[CONTEXT COMPACTION — REFERENCE ONLY] Earlier turns were compacted ",
+   "quote_ok": true
+  },
+  "hermes|Q2|2": {
+   "q": "Q2",
+   "answer": "yes",
+   "what": "Default lean-mode recovery footer states a count of compacted messages. Limit: count covers this pass's summarized window only, excluding earlier handoff rows; no ids, range or time span. Omitted if no session id.",
+   "file": "agent/context_compressor.py",
+   "line": 864,
+   "quote": "The {region_len} compacted message(s) remain fully preserved in ",
+   "quote_ok": true
+  },
+  "hermes|Q3|2": {
+   "q": "Q3",
+   "answer": "yes",
+   "what": "Footer gives a session_search call with the session id; session_search is in the core tool list. Limit: keyword query, not direct ids; footer omitted without a session id or in legacy tail mode.",
+   "file": "agent/context_compressor.py",
+   "line": 867,
+   "quote": "session_search(query='<keywords>', session_id='{session_id}', ",
+   "quote_ok": true
+  },
+  "hermes|Q4|2": {
+   "q": "Q4",
+   "answer": "yes",
+   "what": "Before turn-start compaction, compares stored active rows with the held history; if a row's owner is uncertain, logs at info and defers. Limit: clearly unseen rows are re-appended without a log; no post-compaction or resume check found.",
+   "file": "agent/conversation_compression_store.py",
+   "line": 233,
+   "quote": "compression deferred: session=%s has rows this turn may not have read",
+   "quote_ok": true
+  },
+  "hermes|Q5|2": {
+   "q": "Q5",
+   "answer": "yes",
+   "what": "Aborted summary emits a user-visible warning to CLI and status callback; fallback summaries also warn (line 3200). Limits: repeated identical errors are deduplicated; suppress_warning_notifications hides the CLI line; database commit failure is only logged here.",
+   "file": "agent/conversation_compression.py",
+   "line": 3347,
+   "quote": "agent._emit_warning(compression_aborted_warning(_summary_error))",
+   "quote_ok": true
+  },
+  "hermes|Q6|2": {
+   "q": "Q6",
+   "answer": "yes",
+   "what": "Compares rough token estimates; a larger result is salvaged or refused, with log and user warning. Separately, context_compressor.py:2657 checks real prompt tokens against the threshold; two failures pause automatic compaction.",
+   "file": "agent/conversation_compression.py",
+   "line": 3035,
+   "quote": "Compression refused: compressed transcript would be larger than the original",
+   "quote_ok": true
+  },
+  "pi|Q1|1": {
+   "q": "Q1",
+   "answer": "yes",
+   "what": "The compaction summary is sent as a user message with a fixed prefix saying the earlier conversation history was compacted into the summary; convertToLlm (line 189) adds it.",
+   "file": "packages/coding-agent/src/core/messages.ts",
+   "line": 11,
+   "quote": "The conversation history before this point was compacted into the following summary:",
+   "quote_ok": true
+  },
+  "pi|Q2|1": {
+   "q": "Q2",
+   "answer": "no",
+   "what": "Model text is only prefix, summary and suffix: no count, range, ids or time span. tokensBefore is stored but not sent; the token count notice is terminal UI only.",
+   "file": "packages/coding-agent/src/core/messages.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "pi|Q3|1": {
+   "q": "Q3",
+   "answer": "no",
+   "what": "No tool or path for original messages is named. Nearest: bash guideline (tools/bash.ts:48) mentions PI_* variables for session details; PI_SESSION_FILE is set but not named. The /tree hint is user UI only.",
+   "file": "packages/coding-agent/src/core/messages.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "pi|Q4|1": {
+   "q": "Q4",
+   "answer": "no",
+   "what": "buildContextEntries silently omits older entries, even if firstKeptEntryId is never found; load and refresh do no reconciliation. interactive-mode.ts:3979 throws only if the compaction entry itself is not first.",
+   "file": "packages/coding-agent/src/core/session-manager.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "pi|Q5|1": {
+   "q": "Q5",
+   "answer": "yes",
+   "what": "Interactive mode adds the failure text (built at agent-session.ts:3493-3495) to the chat in error colour. Limits: cancellation shows a status instead; print-mode.ts has no compaction-specific handling.",
+   "file": "packages/coding-agent/src/modes/interactive/interactive-mode.ts",
+   "line": 4005,
+   "quote": "this.chatContainer.addChild(new ThemedText(() => theme.fg(\"error\", errorMessage), 1, 0));",
+   "quote_ok": true
+  },
+  "pi|Q6|1": {
+   "q": "Q6",
+   "answer": "yes",
+   "what": "Overflow path only: if the retry overflows again (provider error or usage versus window), it reports failure. No immediate before/after comparison; estimatedTokensAfter (line 3455) is only emitted, so threshold compaction reports nothing.",
+   "file": "packages/coding-agent/src/core/agent-session.ts",
+   "line": 3296,
+   "quote": "Context overflow recovery failed after one compact-and-retry attempt.",
+   "quote_ok": true
+  },
+  "goose|Q1|1": {
+   "q": "Q1",
+   "answer": "yes",
+   "what": "Continuation text appended after the summary, visible only to the model, says context was compacted and the previous message is a summary. A tool-loop variant is at line 11.",
+   "file": "crates/oi-kit-agent/src/compaction/layout.rs",
+   "line": 6,
+   "quote": "Your context was compacted. The previous message contains a summary of the conversation so far.",
+   "quote_ok": true
+  },
+  "goose|Q2|1": {
+   "q": "Q2",
+   "answer": "no",
+   "what": "Fixed continuation strings say only \"conversation so far\"; compacted_conversation and the summary template add no count, range, ids or time span.",
+   "file": "crates/oi-kit-agent/src/compaction/layout.rs",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "goose|Q3|1": {
+   "q": "Q3",
+   "answer": "no",
+   "what": "Continuation text and summary template name no tool or path for originals. The chatrecall extension is default_enabled false, and its search excludes the current session.",
+   "file": "crates/oi-kit-agent/src/compaction/layout.rs",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "goose|Q4|1": {
+   "q": "Q4",
+   "answer": "no",
+   "what": "Prompt building filters by agent_visible and discards fix_conversation's issue list. Session load and compaction save (session_manager.rs) contain no stored-versus-shown comparison.",
+   "file": "crates/oi-kit-agent/src/inference.rs",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "goose|Q5|1": {
+   "q": "Q5",
+   "answer": "yes",
+   "what": "Failed standalone or fallback summary emits this assistant error message and yields. A non-context-length error on the default in-band request is re-emitted as user-visible (lines 421-430).",
+   "file": "crates/oi-kit-agent/src/compaction/mod.rs",
+   "line": 199,
+   "quote": "Ran into this error trying to compact: {error}.",
+   "quote_ok": true
+  },
+  "goose|Q6|1": {
+   "q": "Q6",
+   "answer": "no",
+   "what": "New size is estimated and stored, not compared with old size or target. Guards check for a reply since the summary and cap at 2 context-error compactions per turn, not size.",
+   "file": "crates/oi-kit-agent/src/compaction/mod.rs",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "lossless-claw|Q1|1": {
+   "q": "Q1",
+   "answer": "yes",
+   "what": "Static system-context text, added on every prompt build (before_prompt_build, line 1625), says compacted summaries may appear and are recall cues. Each summary is also wrapped in a <summary> tag. Wording is conditional.",
+   "file": "src/plugin/index.ts",
+   "line": 407,
+   "quote": "If compacted summaries appear above, treat them as compressed recall cues",
+   "quote_ok": true
+  },
+  "lossless-claw|Q2|1": {
+   "q": "Q2",
+   "answer": "yes",
+   "what": "Each <summary> tag carries id, descendant_count, and earliest_at/latest_at when known, giving a time span. No explicit count of hidden messages found; exact meaning of descendant_count not verified. Budget-evicted items get no marker.",
+   "file": "src/assembler.ts",
+   "line": 1190,
+   "quote": "attributes.push(`earliest_at=\"${formatDateForAttribute(summary.earliestAt, timezone)}\"`);",
+   "quote_ok": true
+  },
+  "lossless-claw|Q3|1": {
+   "q": "Q3",
+   "answer": "yes",
+   "what": "Prompt names lcm_grep, lcm_describe, lcm_expand_query, all registered unconditionally. Limit: lcm_grep truncates message snippets to 200 characters; lcm_expand_query returns a sub-agent's answer; lcm_expand is sub-agent only.",
+   "file": "src/plugin/index.ts",
+   "line": 371,
+   "quote": "1. `lcm_grep` — search by regex or full-text across messages and summaries",
+   "quote_ok": true
+  },
+  "lossless-claw|Q4|1": {
+   "q": "Q4",
+   "answer": "yes",
+   "what": "Resync compares visible host transcript entries with stored rows and warns on never-stored gaps. Limits: resync only, not the assembled prompt. Forced overflow recovery separately checks only the current turn (src/engine.ts:5126-5134).",
+   "file": "src/transcript-delta-sync.ts",
+   "line": 502,
+   "quote": "these transcript entries were never stored and are not imported automatically",
+   "quote_ok": true
+  },
+  "lossless-claw|Q5|1": {
+   "q": "Q5",
+   "answer": "no",
+   "what": "Default deferred failures are caught, logged as warnings (line 1575) and stored for the on-demand status command. compact() returns ok:false to the host; whether OpenClaw shows that is outside this repo, unverified.",
+   "file": "src/engine.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "lossless-claw|Q6|1": {
+   "q": "Q6",
+   "answer": "yes",
+   "what": "Foreground relief re-measures after publishing; if above target it runs one more bounded prepare/publish pass, keeps debt pending, and logs before/after/target (line 2073). Sweeps also report 'compacted but still over target' (line 2522).",
+   "file": "src/engine.ts",
+   "line": 2054,
+   "quote": "const keepPending = after > target || pending;",
+   "quote_ok": true
+  },
+  "lcm-x|Q1|1": {
+   "q": "Q1",
+   "answer": "yes",
+   "what": "Note appended to the leading system message at first assembly, unless an LCM note is already there; plug-in prompt section (__init__.py:24) says similar. Summaries also carry a '[Recent Summary (d0, node N)]' header.",
+   "file": "engine.py",
+   "line": 12735,
+   "quote": "Earlier turns have been compacted into hierarchical summaries below.",
+   "quote_ok": true
+  },
+  "lcm-x|Q2|1": {
+   "q": "Q2",
+   "answer": "yes",
+   "what": "Only when the default-on survival fit drops rows: notice gives count and store ids. Ordinary summaries show depth and node id, no engine-added message count or range; coverage line and cover notes default off.",
+   "file": "survival_fit.py",
+   "line": 58,
+   "quote": "[LCM survival fit: {n} earlier messages (store ids {first}..{last}) are stored verbatim but not in ",
+   "quote_ok": true
+  },
+  "lcm-x|Q3|1": {
+   "q": "Q3",
+   "answer": "yes",
+   "what": "Names lcm_expand to recover details, with node ids in summary headers; engine.py:12738 note says the same. Tools listed as disabled are left out; default tool-omission list was not read.",
+   "file": "__init__.py",
+   "line": 28,
+   "quote": "lcm_describe inspects the summary DAG, lcm_expand recovers details. ",
+   "quote_ok": true
+  },
+  "lcm-x|Q4|1": {
+   "q": "Q4",
+   "answer": "yes",
+   "what": "When the survival fit runs, compares stored session rows with listed rows and shown summary nodes; names unseen ones in the prompt, logs uncovered_rows. Separately, compaction.py:5016 logs hidden_rows when that backlog check ran.",
+   "file": "survival_fit.py",
+   "line": 689,
+   "quote": "notice = read[1] and survival_fit_notice(",
+   "quote_ok": true
+  },
+  "lcm-x|Q5|1": {
+   "q": "Q5",
+   "answer": "yes",
+   "what": "Warning queued for the host status hook, once per conversation, only if the fit shortened the list; some exceptions re-raise. Publication failure on a list that fits is only logger.warning. Host display code not read.",
+   "file": "survival_fit.py",
+   "line": 60,
+   "quote": "LCM could not summarise part of this conversation in time. To keep the session alive",
+   "quote_ok": true
+  },
+  "lcm-x|Q6|1": {
+   "q": "Q6",
+   "answer": "yes",
+   "what": "Measures the returned list against the window budget, drops oldest turns if over, warns if still over or not shorter (line 1096). compaction.py also starts a no-progress hold when tokens did not fall.",
+   "file": "survival_fit.py",
+   "line": 1108,
+   "quote": "LCM survival fit could not reach budget (after=%d, budget=%d, reason=%s)",
+   "quote_ok": true
+  },
+  "goose|Q1|2": {
+   "q": "Q1",
+   "answer": "yes",
+   "what": "Automatic compaction adds an agent-only continuation message after the summary, saying the context was compacted. The tool-loop variant (line 11) opens with the same sentence.",
+   "file": "crates/oi-kit-agent/src/compaction/layout.rs",
+   "line": 6,
+   "quote": "Your context was compacted. The previous message contains a summary of the conversation so far.",
+   "quote_ok": true
+  },
+  "goose|Q2|2": {
+   "q": "Q2",
+   "answer": "no",
+   "what": "Neither the continuation texts nor the default summary template (compaction_summary.md) states a count, range, ids or time span of hidden messages.",
+   "file": "crates/oi-kit-agent/src/compaction/layout.rs",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "goose|Q3|2": {
+   "q": "Q3",
+   "answer": "no",
+   "what": "Continuation text, summary template and system.md name no tool or path for the originals. The chatrecall extension can search past chats, but is default_enabled: false and feature-gated.",
+   "file": "crates/oi-kit-agent/src/compaction/layout.rs",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "goose|Q4|2": {
+   "q": "Q4",
+   "answer": "unclear",
+   "what": "No such check in session load, compaction save or prompt building; inference.rs:560 discards repair issues. Unread because of GitHub rate limiting: state_machine/ops_doctor.rs. Client resume display code also unread.",
+   "file": "crates/goose/src/session/session_manager.rs",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "goose|Q5|2": {
+   "q": "Q5",
+   "answer": "yes",
+   "what": "When summarizing fails, an assistant error message is emitted and appended, and the turn yields. For in-band non-context-length errors, lines 421-430 re-emit the provider error with user_visible = true.",
+   "file": "crates/oi-kit-agent/src/compaction/mod.rs",
+   "line": 199,
+   "quote": "Ran into this error trying to compact: {error}.",
+   "quote_ok": true
+  },
+  "goose|Q6|2": {
+   "q": "Q6",
+   "answer": "no",
+   "what": "New size is only estimated and stored (session.rs:89-92). No comparison with old size or target follows. Limit: at most 2 compactions per turn on provider context-length errors, counting errors, not sizes.",
+   "file": "crates/oi-kit-agent/src/compaction/mod.rs",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "codex|Q1|2": {
+   "q": "Q1",
+   "answer": "yes",
+   "what": "Standing base instruction for bundled GPT-6 models, sent before and after compaction; no per-event marker. Default OpenAI remote path adds an opaque Compaction item. Local-path prefix (summary_prefix.md:1) serves non-OpenAI/Azure providers.",
+   "file": "codex-rs/models-manager/models.json",
+   "line": 85,
+   "quote": "the conversation is automatically compacted into a summary",
+   "quote_ok": true
+  },
+  "codex|Q2|2": {
+   "q": "Q2",
+   "answer": "no",
+   "what": "Client-built text gives no count, range, ids or time span; it only says prior user requests stay visible. Contents of the server-made opaque compaction item cannot be read from source.",
+   "file": "codex-rs/core/src/compact_remote_v2_installation.rs",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "codex|Q3|2": {
+   "q": "Q3",
+   "answer": "no",
+   "what": "No tool or path given by default. Guidance naming the `history` and `notes` tools needs the token_budget feature, default false and disabled in bundled model settings.",
+   "file": "codex-rs/core/src/session/world_state.rs",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "codex|Q4|2": {
+   "q": "Q4",
+   "answer": "no",
+   "what": "Install, resume replay and normalization contain no stored-versus-shown comparison; normalization only repairs call/output pairs and media. Limit: rollout-trace/src/reducer/compaction.rs was not read (GitHub rate limit).",
+   "file": "codex-rs/core/src/session/rollout_reconstruction.rs",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "codex|Q5|2": {
+   "q": "Q5",
+   "answer": "yes",
+   "what": "Mid-turn failure sends EventMsg::Error with this prefix; pre-turn failure does likewise at turn.rs:327-330. Limits: interruptions excluded; post-turn failures only warn in logs, but post-turn compaction defaults off (threshold 0).",
+   "file": "codex-rs/core/src/compact_remote_v2.rs",
+   "line": 291,
+   "quote": "Some(\"Error running remote compact task\".to_string()),",
+   "quote_ok": true
+  },
+  "codex|Q6|2": {
+   "q": "Q6",
+   "answer": "no",
+   "what": "Ordinary path recomputes tokens and returns without comparing. Limits: post-install recheck (lines 58-74) needs async_compaction, default false; after model-switch compaction, turn.rs:1730-1748 rechecks the limit and may compact again.",
+   "file": "codex-rs/core/src/compact_remote_v2_installation.rs",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "openclaw|Q1|2": {
+   "q": "Q1",
+   "answer": "yes",
+   "what": "Prefix put before every compaction summary sent to the model; says history was compressed. convertToLlm adds it at line 161 of the same file.",
+   "file": "packages/agent-core/src/harness/messages.ts",
+   "line": 43,
+   "quote": "Compressed history from earlier turns, not new instructions",
+   "quote_ok": true
+  },
+  "openclaw|Q2|2": {
+   "q": "Q2",
+   "answer": "no",
+   "what": "No count, range or ids of removed messages. Limit: checkpoint.ts:331 and :347 give a count or entry id only for user/inter-session messages whose quotes exceed the quote budget.",
+   "file": "src/agents/sessions/compaction/checkpoint.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "openclaw|Q3|2": {
+   "q": "Q3",
+   "answer": "yes",
+   "what": "Summary footer names sessions_search, then sessions_history. Limit: added only when both tools are callable; coding, messaging and full profiles or no profile allow them, minimal does not.",
+   "file": "src/agents/sessions/compaction/checkpoint.ts",
+   "line": 83,
+   "quote": "To recover an exact detail, use the `sessions_search` tool",
+   "quote_ok": true
+  },
+  "openclaw|Q4|2": {
+   "q": "Q4",
+   "answer": "no",
+   "what": "No stored-versus-shown reconciliation found in code read; a missing kept entry falls back silently (lines 36-40). Limit: agent-session-compaction.ts:588 guards only one pending user message.",
+   "file": "packages/agent-core/src/harness/session/session.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "openclaw|Q5|2": {
+   "q": "Q5",
+   "answer": "yes",
+   "what": "Overflow-recovery failure returns this text as an error reply. Limit: threshold failure that still fits logs a warning; its 'incomplete' notice needs notifyUser=true (event forwarding hop unverified).",
+   "file": "src/agents/embedded-agent-runner/run/overflow-context-recovery.ts",
+   "line": 401,
+   "quote": "Auto-compaction failed after the provider rejected the prompt, so this conversation no longer fits.",
+   "quote_ok": true
+  },
+  "openclaw|Q6|2": {
+   "q": "Q6",
+   "answer": "yes",
+   "what": "Compares estimated compacted request with the request token limit and throws if over. Limit: runs after summarizing but before commit, only with a request budget; compares to target, not old size.",
+   "file": "src/agents/sessions/agent-session-compaction.ts",
+   "line": 594,
+   "quote": "if (completedCompaction === compactionResult && !fits(completedCompaction)) {",
+   "quote_ok": true
+  },
+  "cline|Q1|1": {
+   "q": "Q1",
+   "answer": "yes",
+   "what": "Default agentic summary goes in as a user message labelled 'Context summary:'. Limit: label only, never says messages were removed. Basic fallback says 'Earlier context was compacted' (basic-compaction.ts:91).",
+   "file": "sdk/packages/core/src/extensions/context/compaction-shared.ts",
+   "line": 824,
+   "quote": "Context summary:",
+   "quote_ok": true
+  },
+  "cline|Q2|1": {
+   "q": "Q2",
+   "answer": "no",
+   "what": "Prompt text is only label plus summary. tokensBefore, userRunSpan and (basic path) messagesRemoved are stored as message metadata, not written into the text.",
+   "file": "sdk/packages/core/src/extensions/context/compaction-shared.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "cline|Q3|1": {
+   "q": "Q3",
+   "answer": "no",
+   "what": "Summary text names no tool or path for original messages; default tool names include no history tool. Limit: system prompt builder shared/src/prompt/cline.ts unread (rate limited).",
+   "file": "sdk/packages/core/src/extensions/context/compaction-shared.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "cline|Q4|1": {
+   "q": "Q4",
+   "answer": "no",
+   "what": "Projection checks source count and prefix hash against stored messages, but mismatch silently returns undefined. Only a debug log for a rejected sidecar save (local-runtime-host.ts:904); no unaccounted-message report.",
+   "file": "sdk/packages/core/src/session/models/session-compaction.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "cline|Q5|1": {
+   "q": "Q5",
+   "answer": "yes",
+   "what": "No-result compaction shows 'Compaction skipped'; a turn error mid-compaction shows 'Compaction failed' (line 72). Limit: a thrown summarizer error is only warn-logged, then falls back to basic compaction.",
+   "file": "apps/cli/src/tui/utils/compaction-status.ts",
+   "line": 78,
+   "quote": "return \"Compaction skipped\";",
+   "quote_ok": true
+  },
+  "cline|Q6|1": {
+   "q": "Q6",
+   "answer": "yes",
+   "what": "Only in automatic overflow recovery: throws if serialized messages did not shrink. Limit: ordinary threshold compaction reports before/after tokens without any comparison or action (compaction.ts:603-637).",
+   "file": "sdk/packages/agents/src/agent-runtime.ts",
+   "line": 2305,
+   "quote": "JSON.stringify(result.messages).length <",
+   "quote_ok": true
+  },
+  "cline|Q1|2": {
+   "q": "Q1",
+   "answer": "yes",
+   "what": "Default agentic path prepends a user message labelled \"Context summary:\"; it does not say messages were removed. Explicit \"Earlier context was compacted\" notice exists only in the basic fallback (basic-compaction.ts:91).",
+   "file": "sdk/packages/core/src/extensions/context/compaction-shared.ts",
+   "line": 824,
+   "quote": "text: `Context summary:",
+   "quote_ok": true
+  },
+  "cline|Q2|2": {
+   "q": "Q2",
+   "answer": "no",
+   "what": "Fixed text is label plus model-written summary; no count, range, ids or time span. userRunSpan, tokensBefore and generatedAt sit in metadata; grep of message-builder.ts found no code rendering them as text.",
+   "file": "sdk/packages/core/src/extensions/context/compaction-shared.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "cline|Q3|2": {
+   "q": "Q3",
+   "answer": "no",
+   "what": "Summary message names no tool or path for original messages; its Files section lists workspace files. Separately, message-builder.ts:289 gives a read_files cache URI for truncated tool results, not compacted messages. Full system prompt not read.",
+   "file": "sdk/packages/core/src/extensions/context/compaction-shared.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "cline|Q4|2": {
+   "q": "Q4",
+   "answer": "no",
+   "what": "Count and prefix hash check stored messages against the saved compaction fingerprint, not against shown messages. Mismatch returns undefined and is unlogged in prepare-turn; rejected saves get a debug line (local-runtime-host.ts:904).",
+   "file": "sdk/packages/core/src/session/models/session-compaction.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "cline|Q5|2": {
+   "q": "Q5",
+   "answer": "yes",
+   "what": "CLI divider shows \"Compaction failed\" when the turn errors mid-compaction, \"Compaction skipped\" when no result; VS Code has the same labels. Limit: a summarizer exception that falls back to basic is only logged (compaction.ts:576).",
+   "file": "apps/cli/src/tui/utils/compaction-status.ts",
+   "line": 72,
+   "quote": "return \"Compaction failed\";",
+   "quote_ok": true
+  },
+  "cline|Q6|2": {
+   "q": "Q6",
+   "answer": "yes",
+   "what": "Only in automatic overflow or output-limit recovery: requires smaller serialized messages, otherwise throws. Ordinary threshold compaction logs and displays before/after sizes without checking them (compaction.ts:603-637).",
+   "file": "sdk/packages/agents/src/agent-runtime.ts",
+   "line": 2305,
+   "quote": "JSON.stringify(result.messages).length <",
+   "quote_ok": true
+  },
+  "lcm-x|Q1|2": {
+   "q": "Q1",
+   "answer": "yes",
+   "what": "Registered system-prompt section says compacted turns appear as LCM summaries, if the host supports sections. engine.py:12735 adds a similar note only to a system row on first compaction. Every summary has a 'Summary (dN, node N)' header.",
+   "file": "__init__.py",
+   "line": 24,
+   "quote": "When earlier turns are compacted, they appear as LCM summaries in the conversation.",
+   "quote_ok": true
+  },
+  "lcm-x|Q2|2": {
+   "q": "Q2",
+   "answer": "yes",
+   "what": "Conditional: count and store-id range appear only when survival fit drops rows and the list starts with a system row. Ordinary summaries show only depth and summary-node id; coverage lines default off (config.py:1807,1817).",
+   "file": "survival_fit.py",
+   "line": 58,
+   "quote": "[LCM survival fit: {n} earlier messages (store ids {first}..{last}) are stored verbatim but not in ",
+   "quote_ok": true
+  },
+  "lcm-x|Q3|2": {
+   "q": "Q3",
+   "answer": "yes",
+   "what": "Prompt section names lcm_grep, lcm_describe and lcm_expand, unless disabled by LCM_DISABLED_TOOLS (empty by default). Each summary also ends with '[Expand for details: ...]'. Section needs host support.",
+   "file": "__init__.py",
+   "line": 28,
+   "quote": "lcm_describe inspects the summary DAG, lcm_expand recovers details. ",
+   "quote_ok": true
+  },
+  "lcm-x|Q4|2": {
+   "q": "Q4",
+   "answer": "yes",
+   "what": "Each leaf publication compares stored rows up to its end with covered or excluded rows; mismatch raises, then logs WARNING (compaction.py:2959). Limit: checks summary coverage, not the final prompt list. Resume not checked.",
+   "file": "lifecycle_state.py",
+   "line": 1342,
+   "quote": "if authoritative_ids != proven_ids:",
+   "quote_ok": true
+  },
+  "lcm-x|Q5|2": {
+   "q": "Q5",
+   "answer": "yes",
+   "what": "Warning returned through host status hook, once per conversation, only when survival fit drops rows from an over-window list. Other failures only log WARNING or re-raise to host (compaction.py:1542). Host display unverified.",
+   "file": "survival_fit.py",
+   "line": 60,
+   "quote": "LCM could not summarise part of this conversation in time. To keep the session alive, {n} older ",
+   "quote_ok": true
+  },
+  "lcm-x|Q6|2": {
+   "q": "Q6",
+   "answer": "yes",
+   "what": "Measures the result against a budget; if over, tries to drop oldest turns, then warns if not smaller (line 1093) or still over budget. Limit: needs a known context length and survival_fit (default on).",
+   "file": "survival_fit.py",
+   "line": 1108,
+   "quote": "LCM survival fit could not reach budget (after=%d, budget=%d, reason=%s)",
+   "quote_ok": true
+  },
+  "lossless-claw|Q1|2": {
+   "q": "Q1",
+   "answer": "yes",
+   "what": "System text added before every prompt mentions compacted history and summaries. It is static and conditional (\"If\"), not triggered by compaction. Each summary itself is wrapped in a <summary> tag (src/assembler.ts:1197).",
+   "file": "src/plugin/index.ts",
+   "line": 407,
+   "quote": "If compacted summaries appear above, treat them as compressed recall cues",
+   "quote_ok": true
+  },
+  "lossless-claw|Q2|2": {
+   "q": "Q2",
+   "answer": "yes",
+   "what": "Each summary tag carries its id and an earliest_at/latest_at time span. No message count: descendant_count counts summaries. In the assembler code read, items evicted for budget get no marker.",
+   "file": "src/assembler.ts",
+   "line": 1190,
+   "quote": "earliest_at=\"${formatDateForAttribute(summary.earliestAt, timezone)}\"",
+   "quote_ok": true
+  },
+  "lossless-claw|Q3|2": {
+   "q": "Q3",
+   "answer": "yes",
+   "what": "Names lcm_grep, which searches raw messages; tools are registered unconditionally. Limits: snippets cut to 200 characters; lcm_expand works only in sub-agents; lcm_expand_query returns a sub-agent's answer.",
+   "file": "src/plugin/index.ts",
+   "line": 371,
+   "quote": "search by regex or full-text across messages and summaries",
+   "quote_ok": true
+  },
+  "lossless-claw|Q4|2": {
+   "q": "Q4",
+   "answer": "yes",
+   "what": "On transcript resync, compares visible transcript entries with stored rows and warns of new gaps. Limits: only gaps between known rows; not the assembled prompt. Forced overflow recovery also checks the current turn (src/engine.ts:5130).",
+   "file": "src/transcript-delta-sync.ts",
+   "line": 502,
+   "quote": "these transcript entries were never stored and are not imported automatically",
+   "quote_ok": true
+  },
+  "lossless-claw|Q5|2": {
+   "q": "Q5",
+   "answer": "no",
+   "what": "Default deferred failure is caught, saved as maintenance state and warn-logged (line 1575); no user message found. Direct compact() calls return ok:false with a reason to the host; whether the host shows it is unverified.",
+   "file": "src/engine.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "lossless-claw|Q6|2": {
+   "q": "Q6",
+   "answer": "yes",
+   "what": "During prompt assembly under pressure, re-measures after compaction. If above target, tries preparing more summaries unless background work or backoff blocks it, keeps the debt pending, and logs before/after/target (line 2072).",
+   "file": "src/engine.ts",
+   "line": 2054,
+   "quote": "const keepPending = after > target || pending;",
+   "quote_ok": true
+  },
+  "pi|Q1|2": {
+   "q": "Q1",
+   "answer": "yes",
+   "what": "The compaction summary is sent as a user message. Its fixed prefix says the earlier conversation history was compacted into the summary that follows; convertToLlm adds it at lines 185-192.",
+   "file": "packages/coding-agent/src/core/messages.ts",
+   "line": 11,
+   "quote": "The conversation history before this point was compacted into the following summary:",
+   "quote_ok": true
+  },
+  "pi|Q2|2": {
+   "q": "Q2",
+   "answer": "no",
+   "what": "The model gets only prefix, summary and suffix (line 189). No fixed count, range, ids or time span. tokensBefore is stored and shown in the user interface, not sent to the model.",
+   "file": "packages/coding-agent/src/core/messages.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "pi|Q3|2": {
+   "q": "Q3",
+   "answer": "no",
+   "what": "Compaction text names no tool or path. Near miss: bash.ts:48 prompt guideline says PI_* variables hold session details; PI_SESSION_FILE is set (bash.ts:247), but the guideline neither names it nor mentions original messages.",
+   "file": "packages/coding-agent/src/core/messages.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "pi|Q4|2": {
+   "q": "Q4",
+   "answer": "no",
+   "what": "No general stored-versus-shown check found; buildContextEntries silently omits entries if firstKeptEntryId never matches. Near miss: agent-session.ts:1383 throws when a failed attempt or its tool results lack a stored entry, during overflow recovery only.",
+   "file": "packages/coding-agent/src/core/session-manager.ts",
+   "line": 0,
+   "quote": "",
+   "quote_ok": null
+  },
+  "pi|Q5|2": {
+   "q": "Q5",
+   "answer": "yes",
+   "what": "Interactive mode prints the failure in error colour in chat; text comes from agent-session.ts:3493-3495. Limits: early returns before compaction starts are silent; aborts show a cancelled status instead.",
+   "file": "packages/coding-agent/src/modes/interactive/interactive-mode.ts",
+   "line": 4005,
+   "quote": "this.chatContainer.addChild(new ThemedText(() => theme.fg(\"error\", errorMessage), 1, 0));",
+   "quote_ok": true
+  },
+  "pi|Q6|2": {
+   "q": "Q6",
+   "answer": "yes",
+   "what": "Overflow path only: if the retried response overflows again (provider error or usage against context window), it stops and reports. Threshold path has no immediate check; estimatedTokensAfter (line 3455) is emitted, never compared.",
+   "file": "packages/coding-agent/src/core/agent-session.ts",
+   "line": 3296,
+   "quote": "Context overflow recovery failed after one compact-and-retry attempt.",
+   "quote_ok": true
+  }
+ },
+ "settled": {
+  "openclaw|Q2": {
+   "answer": "no",
+   "why": "both readers describe the same line: a count of quotes that did not fit, not of the messages taken out"
+  },
+  "openclaw|Q4": {
+   "answer": "no",
+   "why": "a yes/no quality mark, no comparison of messages; neither reader found one"
+  },
+  "goose|Q4": {
+   "answer": "no",
+   "why": "the file the second reader could not open (ops_doctor.rs) runs an installation check and does not compare messages"
+  }
+ }
+}

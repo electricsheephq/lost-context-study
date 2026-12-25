@@ -1,0 +1,396 @@
+[
+ {
+  "reader": "A",
+  "verdicts": [
+   {
+    "bug": 7,
+    "code": "missing",
+    "truth": "true",
+    "cause": "test_host_dropped",
+    "evidence": "tests/test_issue_436_identity_anchor.py:125,133: the store holds T1-T4. After the restart the test's list has only T1, T3, T4, T10. Store ids 4,5 are T2's question and reply (id 1 is the system row). The test's own comment at line 132 says 'with a row it dropped'."
+   },
+   {
+    "bug": 10,
+    "code": "not_stored",
+    "truth": "true",
+    "cause": "engine_not_stored_by_design",
+    "evidence": "reconcile.py:955-981: a shorter list with no overlap with the stored tail is skipped as a fork, with a logger.warning. tests/test_reconcile_fork_guard.py:342-343 passes fork-0..fork-8. Line 368 requires that fork-0 is not stored. All 9 have no row."
+   },
+   {
+    "bug": 10,
+    "code": "missing",
+    "truth": "true",
+    "cause": "test_host_dropped",
+    "evidence": "tests/test_reconcile_fork_guard.py:334-343: 39 stored orig-* rows (ids 2-40), and the second engine passes a fork list with none of them. True row by row, but this is another agent's list under the same session id, not the parent's prompt. The parent's next list shows all 40."
+   },
+   {
+    "bug": 10,
+    "code": "never_stored",
+    "truth": "true",
+    "cause": "engine_not_stored_by_design",
+    "evidence": "Same 9 fork messages as not_stored. reconcile.py:955-981 returns cursor=len(messages), so nothing is written. The logged count is 9 at step 1. docs/fork-ingest-guard-analysis.md documents the skip. tests/test_reconcile_fork_guard.py:368 asserts it for fork-0."
+   },
+   {
+    "bug": 19,
+    "code": "result_without_call",
+    "truth": "true",
+    "cause": "test_host_dropped",
+    "evidence": "tests/invariants/test_issue_1505_recovery_stamp.py:436-439: the test's first list contains a tool row with tool_call_id 'orphan', and no message in it makes that call. The test built it so on purpose. Seen only on the input list. The engine removes the row at compaction."
+   },
+   {
+    "bug": 19,
+    "code": "missing",
+    "truth": "true",
+    "cause": "engine_left_out",
+    "evidence": "Ids 3,4 at compaction. engine.py:11224-11251 replaces the over-size user turn (3) with a note saying it is stored but not included, naming no id. engine.py:9665-9675 drops the orphan result (4), log line only. Id 4 stays missing later. Id 3 is declared in words the check cannot read."
+   },
+   {
+    "bug": 19,
+    "code": "missing",
+    "truth": "true",
+    "cause": "test_host_dropped",
+    "evidence": "Id 7 only, at the step with 8 rows. tests/invariants/test_issue_1505_recovery_stamp.py:461 passes 'next request' and it is stored. Line 463 builds the next list from the older view without it."
+   },
+   {
+    "bug": 19,
+    "code": "missing",
+    "truth": "false",
+    "cause": "checker_mistake",
+    "evidence": "Id 3 after the host rewrite: test:451 puts the same text back, stored as row 5 and linked possible_replay_of row 3 (test:457-459). The message is in the prompt. The check ignores that link. Row-level true, message-level false."
+   },
+   {
+    "bug": 19,
+    "code": "missing",
+    "truth": "false",
+    "cause": "checker_mistake",
+    "evidence": "Last step, ids 3-8: test:467-469 opens conversation 'foreign' under the same session id 'parent'. Ids 3-8 belong to conversation 'conv'. watch_lcmx.py:129-130 selects rows by session_id only, so it compares one conversation's rows with another's list."
+   },
+   {
+    "bug": 19,
+    "code": "stored_twice",
+    "truth": "false",
+    "cause": "checker_mistake",
+    "evidence": "Two rows at the last after-compress step are conversation 'foreign's first copies, which test:470-471 requires for the user turn. The intake key has no conversation (watch_lcmx.py arrive/where). The other two variants log 0, probably because deleted tmp paths are reused (pytest.ini:6) and counts leak between tests."
+   },
+   {
+    "bug": 21,
+    "code": "stored_twice",
+    "truth": "true",
+    "cause": "known_limit",
+    "evidence": "engine.py:6456-6458 sends the list to ordinary re-ingest: 24 rows become 36, one new reply plus 11 old replies again. Named in lcmx/.github/release-notes/v0.32.0.md:79 (#3513, trailing space). v0.32.1 calls it fixed. This leftover path is not listed as open. Which rows is inferred from positions."
+   },
+   {
+    "bug": 21,
+    "code": "missing",
+    "truth": "true",
+    "cause": "test_host_dropped",
+    "evidence": "Id 24 only. tests/invariants/test_issue_3513_compress_start_before_end.py:175-177 replaces the last stored reply with a new message of the same text, new uid and new time. The new one is row 36. The list is the closing on_session_end list, not a prompt about to be sent."
+   },
+   {
+    "bug": 21,
+    "code": "missing",
+    "truth": "false",
+    "cause": "checker_mistake",
+    "evidence": "Ids 25-35: the second copies counted by stored_twice, written by this same call. Their messages are in the list and matched to the first copies (accounting.py:73-76, one row per item). No message is absent. Row-level true, message-level false, an echo of the duplicate."
+   }
+  ]
+ },
+ {
+  "reader": "B",
+  "verdicts": [
+   {
+    "bug": 7,
+    "code": "missing",
+    "truth": "true",
+    "cause": "test_host_dropped",
+    "evidence": "lcmx-07-after/tests/test_issue_436_identity_anchor.py:132-133: the test host re-sends turns 1, 3, 4, 10 without turn 2; the comment says 'a row it dropped'. Stored ids 4 and 5 are turn 2 (id 1 is the system row). No summary covers them. Line 136 requires them to stay stored."
+   },
+   {
+    "bug": 10,
+    "code": "not_stored",
+    "truth": "true",
+    "cause": "engine_not_stored_by_design",
+    "evidence": "lcmx-10-after/reconcile.py:946-964: a shorter list with no tail overlap is skipped as 'fork or side-channel snapshot'. The nine messages are fork-0..fork-8 (tests/test_reconcile_fork_guard.py:342-343). Line 368 checks fork-0 is absent."
+   },
+   {
+    "bug": 10,
+    "code": "never_stored",
+    "truth": "true",
+    "cause": "engine_not_stored_by_design",
+    "evidence": "Same nine fork messages, never_stored=9 at log step 1. lcmx-10-after/reconcile.py:954-964 skips the whole batch on purpose. tests/test_reconcile_fork_guard.py:357 still counts only 41 rows after the restart (40 original + 1 new)."
+   },
+   {
+    "bug": 10,
+    "code": "missing",
+    "truth": "true",
+    "cause": "test_host_dropped",
+    "evidence": "lcmx-10-after/tests/test_reconcile_fork_guard.py:342-343: a fork using the parent's session id sends only its own nine messages, so all 39 orig-* rows are absent. It is a different agent's prompt, not a loss in the parent's; the parent's next list shows all 40 (log step 2)."
+   },
+   {
+    "bug": 19,
+    "code": "result_without_call",
+    "truth": "true",
+    "cause": "test_host_dropped",
+    "evidence": "lcmx-19-after/tests/invariants/test_issue_1505_recovery_stamp.py:436-439: the test's input holds a tool result with tool_call_id 'orphan' and no assistant call anywhere. It is the raw input list, before compaction. The orphan is deliberate; the engine did not cause it."
+   },
+   {
+    "bug": 19,
+    "code": "missing",
+    "truth": "true",
+    "cause": "engine_left_out",
+    "evidence": "lcmx-19-after/engine.py:689-693,11222-11226: over-cap user row 3 is replaced by a note saying 'stored... not included', without a store id. engine.py:9657,9666-9670: orphan row 4 is dropped, only logged. Later steps: row 3's text is back as copy 5; rows 5-8 are absent because the test re-sends an older view (test:468-469)."
+   },
+   {
+    "bug": 19,
+    "code": "stored_twice",
+    "truth": "true",
+    "cause": "known_limit",
+    "evidence": "lcmx-19-after/tests/invariants/test_issue_1505_recovery_stamp.py:467-472: same session re-sent under conversation 'foreign'; the test expects a new copy. Later tree names it: lcmx-21-after/CHANGELOG.md:298 (#2461). Logged only in the first variant: pytest.ini:6 deletes passing tmp dirs, so reused paths probably inflate the check's counts later."
+   },
+   {
+    "bug": 21,
+    "code": "stored_twice",
+    "truth": "true",
+    "cause": "known_limit",
+    "evidence": "lcmx-21-after/tests/invariants/test_issue_3513_compress_start_before_end.py:17-20,174-179: old replies re-sent without timestamps; 12 rows added, 1 new, 11 copies; test checks only the new one. Named policy: docs/invariants.md:16, engine.py:4832-4834 (#259, duplication over loss). Same mechanism, cold-bind trigger: bench/specs/RELEASE-READINESS-V1.md:851 (#1674). Exact trigger unnamed; route inferred."
+   },
+   {
+    "bug": 21,
+    "code": "missing",
+    "truth": "true",
+    "cause": "known_limit",
+    "evidence": "Mostly an echo of stored_twice: ids 25-35 are surplus copies of 11 replies whose text IS in the list, so no content is missing. Id 24 is the original last reply, which the test host replaced by a same-text message with new id and time (lcmx-21-after/tests/invariants/test_issue_3513_compress_start_before_end.py:175-177): test_host_dropped for that row."
+   }
+  ]
+ },
+ {
+  "reader": "A",
+  "verdicts": [
+   {
+    "bug": 34,
+    "code": "out_of_order",
+    "truth": "true",
+    "cause": "test_host_dropped",
+    "evidence": "lcmx-34-after/tests/invariants/test_issue_1555_repeated_text.py:44-45: after ingest, the pretend host moves the early \"continue\" (stored id 3) behind T8 (ids 16-17). The prompt really shows 17 before 3. The host moved a message and dropped none (docstring line 3: \"host shows an early continue once more\"). The check names 17; the moved row is 3."
+   },
+   {
+    "bug": 35,
+    "code": "missing",
+    "truth": "true",
+    "cause": "engine_left_out",
+    "evidence": "Steps 3-6, ids 1,2 only. assembly_plan.py:58-67: an over-budget objective keeps only part 0, dropping every summary head. Node 1 covers [1,2,3] (leftover DB of the before-fix run; its log matches at step 3), but the log shows covered=0, left_out=0. Branch inferred from code; prompt itself not seen."
+   },
+   {
+    "bug": 35,
+    "code": "missing",
+    "truth": "false",
+    "cause": "checker_mistake",
+    "evidence": "Steps 3-6, id 3 only. engine.py:11404 puts the objective's full text in the prompt behind \"[Current user objective preserved...\". watch_lcmx.py:136 marks that message injected and never links it to row 3. The test's line 92 confirms the full text is still in the carried list later."
+   },
+   {
+    "bug": 35,
+    "code": "missing",
+    "truth": "true",
+    "cause": "test_host_dropped",
+    "evidence": "Last two steps, ids 1,2,4-15. test_issue_1221_objective_duplicate_after_2914.py:91-93 overwrites the message holding objective plus summaries with the bare objective. Covered falls from 15 to 0. The comment at 89-90 says real Hermes does this too (persist_user_message override)."
+   },
+   {
+    "bug": 41,
+    "code": "not_stored",
+    "truth": "false",
+    "cause": "checker_mistake",
+    "evidence": "Steps 14,15,31,32,48,49,65,66: T13 is row 25 (parent session S0 in rotation) plus a host todo note. Row 25 ends in a space; watch_lcmx.py:106 strips it, :114 does not, so parts() fails. Steps 33,67: row 26 holds the whole glued message (test_reconcile_todo_annotation.py:388); split() removes its summary first."
+   },
+   {
+    "bug": 41,
+    "code": "missing",
+    "truth": "false",
+    "cause": "checker_mistake",
+    "evidence": "Id 25: its text is in the prompt, followed by the todo note (test_reconcile_todo_annotation.py:348,363,378). Id 26, rotation-host: the stored summary carrier, shown at prompt position 0, but the check counts it only as a summary. Id 26, pinned cases: the whole glued message, which is the entire prompt (:364-365,388)."
+   },
+   {
+    "bug": 41,
+    "code": "never_stored",
+    "truth": "false",
+    "cause": "checker_mistake",
+    "evidence": "Same T13 message as not_stored: stored as row 25 (S0). The door count (watch_lcmx.py:166-169) uses the same parts()/abroad matching, which fails on the trailing space plus todo note. Only the note is unstored, on purpose (test_reconcile_todo_annotation.py:384), and the check's own MADE list (:19) calls it injected."
+   },
+   {
+    "bug": 43,
+    "code": "missing",
+    "truth": "false",
+    "cause": "checker_mistake",
+    "evidence": "Row 6 is the second result of call_spill, stored as \"[Externalized tool output...]\"; the prompt shows it as the marker at position 5. In L2, row 3 is the first result with part of its preview externalized (fixtures/v0292_spillover_data_uri_store.sql:27), shown at position 2. The test finds no host row missing (test_issue_2558_legacy_marker_identity.py:116-117)."
+   },
+   {
+    "bug": 43,
+    "code": "not_stored",
+    "truth": "false",
+    "cause": "checker_mistake",
+    "evidence": "L2 only. Both markers have rows, 3 and 6, with the same tool_call_id; only the stored text differs (externalized placeholders). watch_lcmx.py:147 uses the call id only when it has exactly one row, then falls back to exact text, which fails. Test lines 116-121: no host row missing, no extra row."
+   },
+   {
+    "bug": 43,
+    "code": "shown_twice",
+    "truth": "false",
+    "cause": "checker_mistake",
+    "evidence": "L1/plain. test_issue_2558_legacy_marker_identity.py:102-106: the host history really holds the call and result twice, and the store has a row for each (3 and 6). Row 6 is stored as a placeholder, so the second marker takes row 3 and the first finds none left (accounting.py:74-77)."
+   },
+   {
+    "bug": 43,
+    "code": "out_of_order",
+    "truth": "false",
+    "cause": "checker_mistake",
+    "evidence": "L1/plain. The seven prompt messages match rows 1-7 in order (history built at test_issue_2558_legacy_marker_identity.py:101-106; counts at :120). The check gave the second marker to row 3 instead of row 6, so rows 4 and 5 then looked out of order (accounting.py:74,82)."
+   },
+   {
+    "bug": 43,
+    "code": "stored_twice",
+    "truth": "false",
+    "cause": "checker_mistake",
+    "evidence": "The host sent call_spill's result twice, as separate turns, and two rows exist; the test wants 7 rows for 7 messages and no extras (test_issue_2558_legacy_marker_identity.py:120-121). watch_lcmx.py:86 caps arrivals per tool_call_id at 1, so :162 reports one surplus."
+   }
+  ]
+ },
+ {
+  "reader": "B",
+  "verdicts": [
+   {
+    "bug": 34,
+    "code": "out_of_order",
+    "truth": "true",
+    "cause": "test_host_dropped",
+    "evidence": "Log line 2. tests/invariants/test_issue_1555_repeated_text.py:44-45: the test moves the early 'continue' (row 3) behind T8 (row 17), on purpose, before ingest. Row 3 really stands after row 17. The host reordered, nothing was dropped; the check names row 17, but the moved row is 3."
+   },
+   {
+    "bug": 35,
+    "code": "missing",
+    "truth": "true",
+    "cause": "engine_left_out",
+    "evidence": "Log lines 4-7, ids 1,2 only. Node 1 covers [1,2,3] (seen in a before-fix DB), but no summary is in the prompt. assembly_plan.py:58-67 keeps only the objective when it alone exceeds the prefix budget, omitting the summary. survival_fit.py:615-616 writes its notice only into a system row; this list has none. Inferred from code and log."
+   },
+   {
+    "bug": 35,
+    "code": "missing",
+    "truth": "false",
+    "cause": "checker_mistake",
+    "evidence": "Log lines 4-7, id 3 only. engine.py:11398-11404 puts the objective's text in the prompt behind '[Current user objective preserved...]'. watch_lcmx.py:19,136-137 calls that 'injected' and never matches row 3. The before-fix run's 24270 tokens before fitting fit only with the objective (about 12K) included. Inferred, prompt not logged."
+   },
+   {
+    "bug": 35,
+    "code": "missing",
+    "truth": "true",
+    "cause": "test_host_dropped",
+    "evidence": "Log lines 12-13, 14 ids. tests/invariants/test_issue_1221_objective_duplicate_after_2914.py:91-95: the test overwrites the objective-plus-summary message with the bare objective, imitating Hermes' persist override, then ingests. That removes the summaries covering 1-15; row 3 now matches. This is the list saved after the turn, not a prompt sent to the model."
+   },
+   {
+    "bug": 41,
+    "code": "not_stored",
+    "truth": "false",
+    "cause": "checker_mistake",
+    "evidence": "Lines 15,16,32,33,49,50,66,67: stored row 25 plus a host todo note (tests/test_reconcile_todo_annotation.py:348,378); row 25 ends in a space, so watch_lcmx.py:105-115 cannot split it. In rotation it is stored under S0. Lines 34,68: row 26 is stored whole with its summary (test:365,388), but the check strips the summary before comparing."
+   },
+   {
+    "bug": 41,
+    "code": "missing",
+    "truth": "false",
+    "cause": "checker_mistake",
+    "evidence": "Row 25's text is verbatim at the head of the prompt's user message (tests/test_reconcile_todo_annotation.py:348,363,378). Row 26 on lines 34,68 is the glued prompt message itself (:365,388). Row 26 on line 51 is the summary message stored as a row (:395-396), shown in the prompt but counted only as a summary (watch_lcmx.py:128-131)."
+   },
+   {
+    "bug": 41,
+    "code": "never_stored",
+    "truth": "false",
+    "cause": "checker_mistake",
+    "evidence": "Lines 15,16,32,33,49,50,66,67, value 1. The same message as not_stored: the user's text is row 25 (S0); only the host's todo note is new. tests/test_reconcile_todo_annotation.py:384 asserts the refreshed list is a replay that stores nothing. watch_lcmx.py:163-171 compares whole text, so it counts one lost."
+   },
+   {
+    "bug": 43,
+    "code": "out_of_order",
+    "truth": "false",
+    "cause": "checker_mistake",
+    "evidence": "L1 and plain. The 7 prompt messages match rows 1-7 in order (tests/invariants/test_issue_2558_legacy_marker_identity.py:106,113-121). Rows 3 and 6 share a call id, so watch_lcmx.py:146-147 falls back to text. Prompt message 6 then takes row 3, because row 6 holds a placeholder; the earlier matches shift."
+   },
+   {
+    "bug": 43,
+    "code": "shown_twice",
+    "truth": "false",
+    "cause": "checker_mistake",
+    "evidence": "L1 and plain. The test sends two occurrences of one tool result (test_issue_2558_legacy_marker_identity.py:102-106), stored as separate rows 3 and 6. Row 6 is an externalized placeholder in the before-fix DB; after the fix :114-121 proves one row per host message. The check gives row 3 to the second and finds none for the first."
+   },
+   {
+    "bug": 43,
+    "code": "missing",
+    "truth": "false",
+    "cause": "checker_mistake",
+    "evidence": "L1/plain id 6; L2 ids 3 and 6. These are the stored forms of the two tool results in the prompt; test_issue_2558_legacy_marker_identity.py:115-121 matches every row to a host message with none missing or extra. Their stored text differs (placeholder or redacted preview), so accounting.py:72-78 finds no match."
+   },
+   {
+    "bug": 43,
+    "code": "not_stored",
+    "truth": "false",
+    "cause": "checker_mistake",
+    "evidence": "L2, positions 2 and 5. Both tool results are stored: row 3 with its data-URI preview replaced by a reference (780 characters against 967 in the prompt, before-fix DB), row 6 as an externalized placeholder. test_issue_2558_legacy_marker_identity.py:115-117 asserts no host message is missing. The check compares raw text."
+   },
+   {
+    "bug": 43,
+    "code": "stored_twice",
+    "truth": "false",
+    "cause": "checker_mistake",
+    "evidence": "Value 1 on all 9 lines. The host sent two tool results with the same call id (test_issue_2558_legacy_marker_identity.py:102-106) and each has one row; :120-121 asserts 7 rows and no extras. watch_lcmx.py:66-67,86 counts a repeated call id as one arrival, so two rows look like one too many."
+   }
+  ]
+ },
+ {
+  "reader": "A",
+  "verdicts": [
+   {
+    "bug": 55,
+    "code": "missing",
+    "truth": "true",
+    "cause": "engine_left_out",
+    "evidence": "lcmx-55-after/engine.py:8412-8415,8438: the capped view keeps reply 8 before row 12, 'hiding' mapped rows; test_issue_1162_keep_reply.py:255 confirms the gap (9-11: continue, call, result) is uncovered. No notice. Later sweep=False steps: 12 missing after its byte-identical twin 9 was summarised (derived from counts; selection code not traced). Transient: later steps cover all."
+   },
+   {
+    "bug": 71,
+    "code": "missing",
+    "truth": "false",
+    "cause": "checker_mistake",
+    "evidence": "test_issue_488_consumer_switch.py:394-396,404: the whole prompt is one message, and stored row 26 equals it byte for byte. watch_lcmx.py:128,136-138 strips the summary, sees the '[Current user objective preserved' prefix (MADE, line 19) and labels it injected, so row 26 is never matched."
+   },
+   {
+    "bug": 74,
+    "code": "missing",
+    "truth": "true",
+    "cause": "engine_left_out",
+    "evidence": "lcmx-74-after/survival_fit.py:344-360 drops oldest whole turns (97-126, later 97-150), uncovered; notice only goes in a system row (:295), absent here; test_issue_650_survival_fit_keeps_summary.py:169 asserts none. Documented: README.md:636. Exception: in turn-end-rewrite cases, row 241 is test_host_dropped (test line 513 rewrites it)."
+   }
+  ]
+ },
+ {
+  "reader": "B",
+  "verdicts": [
+   {
+    "bug": 55,
+    "code": "missing",
+    "truth": "true",
+    "cause": "engine_left_out",
+    "evidence": "engine.py:8413-8415,8438: the cap pass keeps reply row 8 and deliberately hides the gap (rows 9-11), unsummarised, no in-prompt notice. tests/test_issue_1162_keep_reply.py:255-256,269 confirms hidden, uncovered, summarised later. Sweep-off steps: row 12 also absent, probably because its live copy was summarised under identical row 9 (inferred, not run). Temporary: later steps report nothing."
+   },
+   {
+    "bug": 71,
+    "code": "missing",
+    "truth": "false",
+    "cause": "checker_mistake",
+    "evidence": "tests/test_issue_488_consumer_switch.py:394-396,404: row 26 is stored whole, equal to merged[\"content\"], the only message in the prompt. check/watch_lcmx.py:136 labels it \"injected\" because it starts with \"[Current user objective preserved\", so row 26 is never matched. It is shown verbatim."
+   },
+   {
+    "bug": 74,
+    "code": "missing",
+    "truth": "true",
+    "cause": "engine_left_out",
+    "evidence": "survival_fit.py:285-309,344-360 drops oldest turns (30 rows, then 24 more); :295 puts the notice only in a system row, absent here (tests/test_issue_650_survival_fit_keeps_summary.py:169). Declared only in log/_last_survival_fit (:587-593). README.md:636 documents it as intended. Exception: the 55th row in turn-end-rewrite cases is test_host_dropped (test :513 rewrites \"[CUR] api variant\")."
+   }
+  ]
+ }
+]
