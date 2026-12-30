@@ -99,3 +99,20 @@ to know a bug in order to catch it. Any of these is reported as the result.
    message that carries the earlier summary is neither in the new prompt nor in the text given to the summarizer, while the call is
    (NousResearch/hermes-agent issue 123625). No false alarm at level 2. Level 1 spoke twice more, in one session (seed 122), not looked into.
    Host note: about 8% of turns report a high token count, so compactions follow each other sooner than in normal use.
+10. 2026-12-30T02:14Z, after all other results. A baseline: a plain count, without matching any message. It speaks when the number of messages in the
+    prompt differs from stored minus covered by a summary in the prompt minus left out for a declared reason, or when the count at the door
+    differs from the stored count (that part is the same as in the check). It gets the same declarations as level 2. It runs beside the check on
+    the same inputs: the planted faults, the fixed bugs of both systems (before and after the fix, same tests), and the held-out
+    fault-free sessions of both systems. Reported: planted faults found, bugs caught by the plan's rule and with more statements before
+    the fix, and statements in fault-free sessions. Expected before running it: it finds most planted faults, because most change a
+    count; it cannot say which message, and it is blind to a loss and a repeat in the same prompt. If it does as well as the check, the
+    paper says so and recommends the count as the first step.
+11. 2026-12-30T02:14Z. The two level-1 statements in Hermes seed 122 were looked into: a request that a compaction had archived. Level 1 does not
+    read archive marks, level 2 does. No defect.
+12. 2026-12-30T02:23Z, result of change 10. Planted faults: 985 fresh prompts, nine kinds, both found all. LCM-X bugs: both caught 13, 42, 46, 58, 72 and
+    had more statements before the fix in the same 12. Hermes bugs: the check caught 16, the count 16 and 54; more before the fix in 4, 16
+    and 54 for both. Held-out LCM-X sessions: without undo both spoke in the same 32 of 3,441 comparisons; with undo the count spoke in 786
+    of 1,821 and the check in none, because the adapter declares undone messages by role and text. Hermes, the 64 held-out sessions run again:
+    both spoke in the same 5 of 576 comparisons. In 16 of these 64 a compaction came one step earlier or later than on 25 December; the five
+    statements were the same ones. The LCM-X reruns were identical to the first runs. As expected, except that the count did not do
+    worse on any bug.

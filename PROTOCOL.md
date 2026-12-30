@@ -184,3 +184,31 @@ Any change is dated here with its reason, and says whether labels had been seen.
    hung, looped, freed_too_little, unclear. Who raised the error: harness, provider, other, unclear. Where it was found: met_in_use,
    found_by_inspection_or_test, not_stated. (b) The tie-breaker could choose a value that neither labeller gave; it did so once (F0492).
    (c) time_trend.py printed 0 for "closed with a merged fix linked" because it read the field in the wrong form; the paper never used it.
+21. 2026-12-30T02:13Z, after results. A third company. An OpenAI model (GPT-6.2 Sol, high effort) labels the same 490 reports blind that
+   Gemini 4 Carbon labelled under change 14: the same packets, instructions and definitions, no tools, no network, none of our labels and
+   none of Carbon's. The same script checks its quotes; without a found quote its notice counts as not stated. Before any reply was read:
+   (a) main test: in OUR groups with ITS notice labels, equal weight per repository, the 95% interval of the gap between stalls that were
+       not failed attempts and missing or repeated content excludes zero, with fewer errors for content. If not, the abstract says so
+       and the claim is weakened to what all companies' labels support.
+   (b) the same with ITS groups. (c) agreement with our final labels and with Carbon's; notice below kappa 0.6 is reported as weak.
+   (d) a vote: notice as at least two of the three companies give it (ours, Carbon, Sol), in our groups, same rule.
+   All four are reported whatever they show. A packet that fails or is refused is sent once more unchanged; what is still missing is
+   counted and left out, and named. Limits known now: it works from our definitions, and all three may share a habit.
+22. 2026-12-30T02:30Z, after results. Two reviews of the draft (one of them by a model of the third company, in another conversation) pointed out that
+   the relabelling of changes 14 and 21 saw only reports that our labellers had put into the three groups, so it could take reports out and
+   bring none in. The third company's model (GPT-6.2 Sol, high effort) therefore labels everything else as well: the 610 reports of the
+   first sample it has not seen and all 400 of the new projects, with the same instructions, blind as before. In a second pass it says who
+   raised each error for which its own quote was found (the instructions of change 18). Fixed before any packet was sent:
+   (a) its own labels alone, from eligibility to groups, equal weight per repository: the 95% interval of the gap between the other stalls and
+       missing or repeated content excludes zero, with fewer errors for content, in the first sample; and the same in the new projects.
+   (b) with its own sources: the gap for errors of the harness and for errors of the provider, both samples.
+   (c) how many reports enter and leave each group against our labels.
+   All are reported whatever they show. If (a) fails in the first sample, the main claim is weakened in title and abstract.
+23. 2026-12-30T02:34Z, after results. The paper reported how a model of the drafting company read a random sample of the quotes (34 of the 81 behind "silent" for
+    missing or repeated content, 40 of the 255 behind "error shown"); its verdicts were not saved, so that reading is withdrawn. Two models of
+    the other companies (Gemini 4 Carbon, GPT-6.2 Sol) now read ALL 336 quotes, each alone, the quote only, in random order. For "silent":
+    outright (says that there was no error, warning or notice, or calls the loss silent) | by_effect (shows that it was found through later
+    behaviour or by inspecting files or code) | no (does not support that nobody was told). For "error shown": yes (shows an error, warning,
+    refusal or other message that somebody saw) | no. Reported: both readings, and how often the two agree. Fixed before either was sent.
+24. 2026-12-30T02:53Z, after results, asked for by the last review. tools/quote_support.py repeats the main comparison counting an error only if the readers
+    of change 23 accept its quote: both readers, gap 22 points (13 to 31). Exploratory; nothing was fixed beforehand.

@@ -6,3 +6,4 @@
 - cost: check/cost.py
 - Hermes Agent bugs: bugs-hermes-paired.json (field "not judged" gives the reason for the five that do not count), CHECK-PLAN.md change 8
 - Hermes Agent without faults: hermes-clean.json. Seeds 1 to 32 were run before the last edit of the adapter and gave the same result again with the frozen one; seeds 101 to 164 are the held-out sessions (CHECK-PLAN.md changes 7 and 9)
+- plain count: count-planted.json, count-bugs-lcmx.json, count-bugs-hermes.json, count-clean.json (check/count_only.py, CHECK-PLAN.md changes 10 and 12)

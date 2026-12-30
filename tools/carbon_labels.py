@@ -1,6 +1,6 @@
-"""Protocol change 14: compare the blind labels of the second company's model with ours. Usage: carbon_labels.py W OUT.json [n packets]"""
+"""Protocol changes 14 and 21 (REPLIES=folder with the replies): compare the blind labels of the second company's model with ours. Usage: carbon_labels.py W OUT.json [n packets]"""
 import json,re,sys,random,collections,os
-W,OUT=sys.argv[1:3]; D=W+"/carbon"; B=json.load(open(D+"/batches.json")); B=B[:int(sys.argv[3])] if len(sys.argv)>3 else B
+W,OUT=sys.argv[1:3]; D=os.environ.get("REPLIES",W+"/carbon"); B=json.load(open(W+"/carbon/batches.json")); B=B[:int(sys.argv[3])] if len(sys.argv)>3 else B
 F=json.load(open(W+"/out/final.json")); M=json.load(open(W+"/out/mech-final.json")); EV=json.load(open(W+"/out/evidence.json")); it={x["id"]:x for x in json.load(open(W+"/items.json"))}
 n=lambda s:re.sub(r"[\s*_`>\\]+","",s).lower(); X={}; bad=[]
 for k,b in enumerate(B,1):

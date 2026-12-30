@@ -1,4 +1,4 @@
-# Who tells you when an agent loses its context? Data and code
+# Reports of Lost Context Rarely Mention an Error: data and code
 
 Labels, protocol and scripts for a field study of 1,500 public GitHub issues about AI agent harnesses (the programs that run coding agents), and a small runtime check that accounts for every stored message when a prompt is rebuilt. The paper is not out yet; its link will go here.
 
@@ -18,6 +18,8 @@ How to read it:
 - **Most of the difference between the second and third column comes from the provider's errors.** For errors the harness raises itself, the gap is 4 points and its 95% interval includes zero.
 - Reports that do not say whether there was an error count as "no error". Among those that do say, the first row reads 89%, 60% and 22%.
 - Second sample: 400 issues from four more repositories, 222 of them about such a failure. The order was predicted beforehand and held: 70%, 42%, 17%.
+- **A model of another company (OpenAI) labelled all 1,500 issues on its own.** With its labels alone the first row reads 79%, 40%, 14% (134, 152 and 203 reports) and the gap between the last two is 26 points (95% interval 17 to 36); in the second sample 68%, 40%, 19%, a gap of 22 (5 to 38).
+- A model of a third company (Google) labelled the 451 reports of the table: 72%, 35%, 12%.
 
 ## Recompute the numbers
 
@@ -33,7 +35,7 @@ Python 3.12 or later, no packages, no network, about ten seconds. The first bloc
 |---|---|
 | `data/first/reports.csv`, `data/new/reports.csv` | One row per issue, with its link and final labels. Start here |
 | `data/*/labels-first-labeller.json`, `labels-second-labeller.json` | Labels before disputes were settled. First: Claude Opus 5.6. Second: Claude Sonnet 5.6 |
-| `data/first/labels-gemini-150.json`, `labels-gemini-carbon.json` | Labels by another company's models (Gemini 4), made without seeing ours: 150 issues, and the 451 of the table |
+| `data/first/labels-gemini-150.json`, `labels-gemini-carbon.json`, `data/*/labels-openai-sol.json` | Labels by the models of two other companies (Gemini 4 Neon and Carbon, GPT-6.2 Sol), made without seeing ours: 150 issues; the 451 of the table and a random sheet; all issues of both samples |
 | `data/*/key.json` | Repository, number, dates, state and linked merged pull requests of each issue |
 | `data/*/frame/` | Every issue number that matched the search terms. The samples were drawn from these |
 | `data/*/out/` | The final labels in the form the scripts read. `reproduce.sh` also writes its results here |
@@ -63,12 +65,12 @@ Python 3.12 or later, no packages, no network, about ten seconds. The first bloc
 - **No person has checked the labels.** They come from language models. If you label some of the issues yourself, please open an issue here with your result, above all if it differs.
 - **Reports are not failure rates.** They depend on who uses a project and who files.
 - **We make one of the systems studied** (LCM-X), contribute to another (lossless-claw) and build plug-ins for a third (Hermes Agent).
-- **The check is not ready to use as an alarm.** By the rule we had set, it caught 5 of 16 past bugs of LCM-X (3 with the first version of its adapter) and 1 of 7 of Hermes Agent.
+- **The check is not ready to use as an alarm.** By the rule we had set, it caught 5 of 16 past bugs of LCM-X (3 with the first version of its adapter) and 1 of 7 of Hermes Agent. A plain count of messages, given the same facts, did as well except where an undo was declared by text (`check/count_only.py`): stored, minus summarized, minus left out on purpose, must equal shown.
 - **If a label about your project is wrong,** open an issue here with its number and we will correct it.
 
 ## When things were written down
 
-The study was developed in a private repository. These are its commit times (UTC, 25 December 2026). They cannot be verified from here.
+The study was developed in a private repository. These are its commit times (UTC; 25 December 2026 unless a date is given). They cannot be verified from here.
 
 | Time | What was committed |
 |---|---|
@@ -78,6 +80,9 @@ The study was developed in a private repository. These are its commit times (UTC
 | 07:54 | Rule for reading the second company's labels, before any reply |
 | 08:01 | Prediction for the four new projects. Collection of their issues started right after it. We had seen how many titles matched, and about 25 titles from one of the four |
 | 08:23 | Rule for reading who raised the error, after two reviews had pointed to the problem and before our own computation |
+| 30 December, 02:13 | Rule for reading the third company's labels, before any reply |
+| 30 December, 02:14 | Rule for the plain count, before running it |
+| 30 December, 02:30 | Rule for labelling all issues with the third company's model, before any packet was sent |
 
 ## Licence
 

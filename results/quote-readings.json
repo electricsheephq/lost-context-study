@@ -1,0 +1,1351 @@
+{
+ "what": "SPEC change 23: every quote read alone by a model of two other companies. A: 81 quotes behind \"silent\" for missing or repeated content; B: 255 quotes behind \"error shown\"",
+ "A": {
+  "F0001": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F0002": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0006": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0021": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0034": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F0039": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F0061": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F0091": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0093": {
+   "carbon": "no",
+   "gpt": "by_effect"
+  },
+  "F0099": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F0105": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F0177": {
+   "carbon": "no",
+   "gpt": "by_effect"
+  },
+  "F0178": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F0202": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0205": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F0226": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0283": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F0311": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0321": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F0335": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F0373": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F0384": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F0386": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0399": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0400": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F0492": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0505": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0522": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F0524": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F0528": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F0529": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F0539": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0541": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0564": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0568": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0572": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0582": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F0601": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0613": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F0623": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F0643": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F0648": {
+   "carbon": "by_effect",
+   "gpt": "no"
+  },
+  "F0652": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0682": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0690": {
+   "carbon": "no",
+   "gpt": "no"
+  },
+  "F0694": {
+   "carbon": "no",
+   "gpt": "no"
+  },
+  "F0739": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0744": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F0758": {
+   "carbon": "no",
+   "gpt": "by_effect"
+  },
+  "F0766": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0775": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F0777": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F0785": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0791": {
+   "carbon": "no",
+   "gpt": "no"
+  },
+  "F0796": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0800": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0847": {
+   "carbon": "outright",
+   "gpt": "by_effect"
+  },
+  "F0851": {
+   "carbon": "no",
+   "gpt": "no"
+  },
+  "F0871": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0877": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F0892": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F0903": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0905": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0913": {
+   "carbon": "no",
+   "gpt": "no"
+  },
+  "F0918": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0926": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0933": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F0935": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F0954": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0971": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F0979": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F0993": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F1032": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F1049": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F1053": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F1056": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F1066": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F1073": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F1074": {
+   "carbon": "by_effect",
+   "gpt": "by_effect"
+  },
+  "F1079": {
+   "carbon": "outright",
+   "gpt": "outright"
+  },
+  "F1098": {
+   "carbon": "outright",
+   "gpt": "outright"
+  }
+ },
+ "B": {
+  "F0003": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0007": {
+   "carbon": "no",
+   "gpt": "no"
+  },
+  "F0008": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0009": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0022": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0023": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0033": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0037": {
+   "carbon": "yes",
+   "gpt": "no"
+  },
+  "F0042": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0046": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0055": {
+   "carbon": "yes",
+   "gpt": "no"
+  },
+  "F0063": {
+   "carbon": "yes",
+   "gpt": "no"
+  },
+  "F0064": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0068": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0075": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0076": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0080": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0082": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0090": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0095": {
+   "carbon": "yes",
+   "gpt": "no"
+  },
+  "F0096": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0106": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0107": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0108": {
+   "carbon": "yes",
+   "gpt": "no"
+  },
+  "F0110": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0114": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0121": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0126": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0129": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0133": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0139": {
+   "carbon": "yes",
+   "gpt": "no"
+  },
+  "F0140": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0143": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0146": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0161": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0168": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0171": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0174": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0181": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0183": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0185": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0187": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0188": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0193": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0194": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0196": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0197": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0208": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0213": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0214": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0219": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0222": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0223": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0236": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0237": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0239": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0240": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0245": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0246": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0248": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0256": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0266": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0269": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0270": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0271": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0274": {
+   "carbon": "no",
+   "gpt": "yes"
+  },
+  "F0277": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0291": {
+   "carbon": "yes",
+   "gpt": "no"
+  },
+  "F0293": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0296": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0303": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0305": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0312": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0318": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0324": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0330": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0331": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0334": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0336": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0339": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0341": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0342": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0343": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0350": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0354": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0356": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0357": {
+   "carbon": "no",
+   "gpt": "no"
+  },
+  "F0358": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0366": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0367": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0369": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0389": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0390": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0394": {
+   "carbon": "yes",
+   "gpt": "no"
+  },
+  "F0397": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0406": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0407": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0408": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0411": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0413": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0415": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0426": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0429": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0431": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0436": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0441": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0446": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0447": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0450": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0455": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0456": {
+   "carbon": "yes",
+   "gpt": "no"
+  },
+  "F0461": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0462": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0467": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0470": {
+   "carbon": "no",
+   "gpt": "yes"
+  },
+  "F0476": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0478": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0481": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0482": {
+   "carbon": "yes",
+   "gpt": "no"
+  },
+  "F0483": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0488": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0489": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0490": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0493": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0499": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0513": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0515": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0526": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0534": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0536": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0537": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0544": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0545": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0546": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0547": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0548": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0549": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0555": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0573": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0584": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0588": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0590": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0591": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0608": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0616": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0619": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0620": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0626": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0634": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0636": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0658": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0661": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0662": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0664": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0675": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0686": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0688": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0689": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0691": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0692": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0693": {
+   "carbon": "no",
+   "gpt": "no"
+  },
+  "F0697": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0698": {
+   "carbon": "yes",
+   "gpt": "no"
+  },
+  "F0701": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0710": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0717": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0728": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0729": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0734": {
+   "carbon": "yes",
+   "gpt": "no"
+  },
+  "F0737": {
+   "carbon": "yes",
+   "gpt": "no"
+  },
+  "F0756": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0760": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0763": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0765": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0771": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0778": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0779": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0783": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0794": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0802": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0805": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0811": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0816": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0823": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0824": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0827": {
+   "carbon": "yes",
+   "gpt": "no"
+  },
+  "F0841": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0842": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0859": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0860": {
+   "carbon": "yes",
+   "gpt": "no"
+  },
+  "F0866": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0867": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0868": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0869": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0872": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0873": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0875": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0883": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0884": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0887": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0890": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0894": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0895": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0907": {
+   "carbon": "no",
+   "gpt": "yes"
+  },
+  "F0915": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0917": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0922": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0937": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0939": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0940": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0947": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0948": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0950": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0951": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0952": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0958": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0961": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0965": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0969": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0976": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0977": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0981": {
+   "carbon": "yes",
+   "gpt": "no"
+  },
+  "F0986": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0987": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0988": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0991": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0994": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0995": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0997": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F0999": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F1002": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F1011": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F1014": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F1019": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F1022": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F1027": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F1029": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F1045": {
+   "carbon": "no",
+   "gpt": "no"
+  },
+  "F1048": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F1051": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F1059": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F1061": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F1062": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F1063": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F1070": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F1071": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F1075": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F1076": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F1078": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F1088": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F1090": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F1091": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F1092": {
+   "carbon": "yes",
+   "gpt": "yes"
+  },
+  "F1097": {
+   "carbon": "no",
+   "gpt": "yes"
+  },
+  "F1100": {
+   "carbon": "yes",
+   "gpt": "yes"
+  }
+ }
+}

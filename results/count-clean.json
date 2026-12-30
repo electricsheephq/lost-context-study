@@ -1,0 +1,27 @@
+{
+ "what": "plain count beside the frozen check on held-out fault-free sessions: [comparisons, count speaks, check speaks, both]",
+ "LCM-X plain": [
+  1595,
+  0,
+  0,
+  0
+ ],
+ "LCM-X with restarts": [
+  1846,
+  32,
+  32,
+  32
+ ],
+ "LCM-X with restarts and undo": [
+  1821,
+  786,
+  0,
+  0
+ ],
+ "Hermes Agent (compactions and reads)": [
+  576,
+  5,
+  5,
+  5
+ ]
+}

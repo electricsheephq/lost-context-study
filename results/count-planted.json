@@ -1,0 +1,134 @@
+{
+ "what": "plain count (count 3) beside the check (level 3) on the same planted faults; fresh prompts",
+ "prompts": 985,
+ "kinds": {
+  "A never stored, still shown": {
+   "planted": 985,
+   "count 2": 985,
+   "count 3": 985,
+   "level 1": 985,
+   "level 2": 985,
+   "level 3": 985
+  },
+  "A never stored, gone": {
+   "planted": 985,
+   "count 2": 0,
+   "count 3": 985,
+   "level 1": 10,
+   "level 2": 10,
+   "level 3": 985
+  },
+  "B history cut": {
+   "planted": 985,
+   "count 2": 10,
+   "count 3": 985,
+   "level 1": 10,
+   "level 2": 10,
+   "level 3": 985
+  },
+  "C empty summary": {
+   "planted": 985,
+   "count 2": 0,
+   "count 3": 0,
+   "level 1": 0,
+   "level 2": 0,
+   "level 3": 0
+  },
+  "D range skipped, declared": {
+   "planted": 985,
+   "count 2": 985,
+   "count 3": 985,
+   "level 1": 0,
+   "level 2": 985,
+   "level 3": 985
+  },
+  "D range skipped, hidden": {
+   "planted": 985,
+   "count 2": 0,
+   "count 3": 0,
+   "level 1": 0,
+   "level 2": 0,
+   "level 3": 0
+  },
+  "E summary leaves out facts": {
+   "planted": 985,
+   "count 2": 0,
+   "count 3": 0,
+   "level 1": 0,
+   "level 2": 0,
+   "level 3": 0
+  },
+  "F summary says something false": {
+   "planted": 985,
+   "count 2": 0,
+   "count 3": 0,
+   "level 1": 0,
+   "level 2": 0,
+   "level 3": 0
+  },
+  "G filtered out": {
+   "planted": 985,
+   "count 2": 985,
+   "count 3": 985,
+   "level 1": 972,
+   "level 2": 985,
+   "level 3": 985
+  },
+  "H live history emptied": {
+   "planted": 985,
+   "count 2": 985,
+   "count 3": 985,
+   "level 1": 985,
+   "level 2": 985,
+   "level 3": 985
+  },
+  "I link to the conversation lost": {
+   "planted": 985,
+   "count 2": 0,
+   "count 3": 0,
+   "level 1": 0,
+   "level 2": 0,
+   "level 3": 0
+  },
+  "J retired content back": {
+   "planted": 985,
+   "count 2": 985,
+   "count 3": 985,
+   "level 1": 975,
+   "level 2": 985,
+   "level 3": 985
+  },
+  "K in the prompt twice": {
+   "planted": 985,
+   "count 2": 985,
+   "count 3": 985,
+   "level 1": 985,
+   "level 2": 985,
+   "level 3": 985
+  },
+  "L stored twice": {
+   "planted": 985,
+   "count 2": 985,
+   "count 3": 985,
+   "level 1": 985,
+   "level 2": 985,
+   "level 3": 985
+  },
+  "M field missing": {
+   "planted": 985,
+   "count 2": 0,
+   "count 3": 0,
+   "level 1": 0,
+   "level 2": 0,
+   "level 3": 0
+  },
+  "N display only": {
+   "planted": 985,
+   "count 2": 0,
+   "count 3": 0,
+   "level 1": 0,
+   "level 2": 0,
+   "level 3": 0
+  }
+ }
+}

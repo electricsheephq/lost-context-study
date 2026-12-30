@@ -1,0 +1,312 @@
+{
+ "packets": 33,
+ "labelled": 490,
+ "bad": [],
+ "quotes": {
+  "not_applicable|none": 32,
+  "not_stated|none": 130,
+  "error_shown|found": 187,
+  "silent|found": 141
+ },
+ "agree sheet": {
+  "eligible": [
+   60,
+   0.9,
+   0.793
+  ],
+  "failure": [
+   33,
+   0.97,
+   0.96
+  ],
+  "on_disk": [
+   33,
+   1.0,
+   1.0
+  ],
+  "rule": [
+   33,
+   0.818,
+   0.762
+  ],
+  "notice, before the quote check": [
+   33,
+   0.758,
+   0.632
+  ],
+  "notice": [
+   33,
+   0.818,
+   0.727
+  ],
+  "error shown or not": [
+   33,
+   0.939,
+   0.869
+  ],
+  "mechanism": [
+   14,
+   1.0,
+   1.0
+  ],
+  "notice table": {
+   "error_shown>error_shown": 11,
+   "error_shown>not_stated": 1,
+   "not_stated>error_shown": 1,
+   "not_stated>not_stated": 7,
+   "not_stated>silent": 2,
+   "silent>not_stated": 2,
+   "silent>silent": 9
+  }
+ },
+ "agree groups": {
+  "eligible": [
+   451,
+   0.978,
+   0.0
+  ],
+  "failure": [
+   441,
+   0.932,
+   0.883
+  ],
+  "on_disk": [
+   441,
+   0.946,
+   0.886
+  ],
+  "rule": [
+   441,
+   0.78,
+   0.713
+  ],
+  "notice, before the quote check": [
+   441,
+   0.755,
+   0.626
+  ],
+  "notice": [
+   441,
+   0.839,
+   0.756
+  ],
+  "error shown or not": [
+   441,
+   0.914,
+   0.82
+  ],
+  "mechanism": [
+   261,
+   0.916,
+   0.872
+  ],
+  "notice table": {
+   "error_shown>error_shown": 157,
+   "error_shown>not_stated": 12,
+   "error_shown>silent": 1,
+   "not_stated>error_shown": 18,
+   "not_stated>not_stated": 101,
+   "not_stated>silent": 24,
+   "silent>error_shown": 7,
+   "silent>not_stated": 9,
+   "silent>silent": 112
+  }
+ },
+ "ours, same reports": {
+  "attempt_failed|error_shown": [
+   0.7788577504366979,
+   0.7001087429317094,
+   0.8522106229761732,
+   98,
+   128,
+   11
+  ],
+  "attempt_failed|silent": [
+   0.0875206611570248,
+   0.0353168044077135,
+   0.14820936639118457,
+   10,
+   128,
+   11
+  ],
+  "quiet_stall|error_shown": [
+   0.36013385010711213,
+   0.2783847168873907,
+   0.4435864937201836,
+   53,
+   149,
+   11
+  ],
+  "quiet_stall|silent": [
+   0.24072529520390482,
+   0.1760141596371543,
+   0.30930755964178425,
+   39,
+   149,
+   11
+  ],
+  "content|error_shown": [
+   0.14022556390977445,
+   0.07777398040555936,
+   0.20951241740715423,
+   21,
+   174,
+   11
+  ],
+  "content|silent": [
+   0.4618491415705038,
+   0.3796570302762253,
+   0.5478690040609545,
+   81,
+   174,
+   11
+  ],
+  "gap attempt_failed-content": [
+   0.6386321865269234,
+   0.5351570386020147,
+   0.7348520060481782
+  ],
+  "gap quiet_stall-content": [
+   0.21990828619733768,
+   0.11343395791749297,
+   0.3260588646741194
+  ]
+ },
+ "a: our groups, its notice": {
+  "attempt_failed|error_shown": [
+   0.7898117884242286,
+   0.7206815247485104,
+   0.8568100002071294,
+   95,
+   128,
+   11
+  ],
+  "attempt_failed|silent": [
+   0.07297520661157025,
+   0.030688705234159782,
+   0.12234159779614324,
+   10,
+   128,
+   11
+  ],
+  "quiet_stall|error_shown": [
+   0.39895109346981,
+   0.31374274121600326,
+   0.48478204059754865,
+   59,
+   149,
+   11
+  ],
+  "quiet_stall|silent": [
+   0.28971919346250896,
+   0.2121918856544525,
+   0.37034634260570093,
+   42,
+   149,
+   11
+  ],
+  "content|error_shown": [
+   0.1780862584268157,
+   0.11072467264417729,
+   0.25152654363180676,
+   28,
+   174,
+   11
+  ],
+  "content|silent": [
+   0.4836241673702974,
+   0.4002224813370324,
+   0.5691749427043544,
+   85,
+   174,
+   11
+  ],
+  "gap attempt_failed-content": [
+   0.6117255299974129,
+   0.5107236491812905,
+   0.7074114430461179
+  ],
+  "gap quiet_stall-content": [
+   0.2208648350429943,
+   0.1104986063753303,
+   0.3320090232030846
+  ]
+ },
+ "b: its groups, its notice": {
+  "attempt_failed|error_shown": [
+   0.7950949900710665,
+   0.7323455385656342,
+   0.8547254181225473,
+   94,
+   125,
+   11
+  ],
+  "attempt_failed|silent": [
+   0.09093179547725003,
+   0.045174522447249725,
+   0.14170677807041443,
+   12,
+   125,
+   11
+  ],
+  "quiet_stall|error_shown": [
+   0.4099970291146762,
+   0.3225071571328256,
+   0.5016407389402042,
+   56,
+   137,
+   11
+  ],
+  "quiet_stall|silent": [
+   0.32759142224382864,
+   0.24345459947064227,
+   0.41443580186895695,
+   43,
+   137,
+   11
+  ],
+  "content|error_shown": [
+   0.15584635952283013,
+   0.09628106098694333,
+   0.2206636500754148,
+   24,
+   166,
+   11
+  ],
+  "content|silent": [
+   0.4859172417995948,
+   0.4046639090756738,
+   0.5698026646556058,
+   83,
+   166,
+   11
+  ],
+  "gap attempt_failed-content": [
+   0.6392486305482364,
+   0.5498100892134105,
+   0.7237936686219827
+  ],
+  "gap quiet_stall-content": [
+   0.25415066959184607,
+   0.1466591390388182,
+   0.36325705637202965
+  ]
+ },
+ "group table": {
+  "attempt_failed>None": 2,
+  "attempt_failed>attempt_failed": 116,
+  "attempt_failed>content": 3,
+  "attempt_failed>other": 4,
+  "attempt_failed>quiet_stall": 3,
+  "content>None": 6,
+  "content>attempt_failed": 4,
+  "content>content": 158,
+  "content>other": 4,
+  "content>quiet_stall": 2,
+  "quiet_stall>None": 2,
+  "quiet_stall>attempt_failed": 4,
+  "quiet_stall>content": 3,
+  "quiet_stall>other": 8,
+  "quiet_stall>quiet_stall": 132
+ }
+}

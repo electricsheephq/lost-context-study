@@ -1,5 +1,6 @@
 data/*/out/who-raised.json
 data/*/out/one-per-bug.json
 data/*/out/review-checks.json
+data/*/out/vote.json
 __pycache__/
 .DS_Store

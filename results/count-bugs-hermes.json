@@ -1,0 +1,128 @@
+[
+ {
+  "rank": 4,
+  "kind": "repeated_in_store",
+  "before": true,
+  "after": true,
+  "more_before": true,
+  "calls": [
+   [
+    723,
+    150
+   ],
+   [
+    723,
+    150
+   ]
+  ],
+  "aligned": false
+ },
+ {
+  "rank": 16,
+  "kind": "repeated_in_prompt",
+  "before": true,
+  "after": false,
+  "more_before": true,
+  "calls": [
+   [
+    2,
+    2
+   ],
+   [
+    2,
+    2
+   ]
+  ],
+  "aligned": true
+ },
+ {
+  "rank": 41,
+  "kind": "repeated_in_prompt",
+  "before": false,
+  "after": false,
+  "more_before": false,
+  "calls": [
+   [
+    3,
+    0
+   ],
+   [
+    6,
+    0
+   ]
+  ],
+  "aligned": false
+ },
+ {
+  "rank": 50,
+  "kind": "missing_from_prompt",
+  "before": false,
+  "after": false,
+  "more_before": false,
+  "calls": [
+   [
+    5,
+    1
+   ],
+   [
+    6,
+    2
+   ]
+  ],
+  "aligned": false
+ },
+ {
+  "rank": 51,
+  "kind": "missing_from_store",
+  "before": true,
+  "after": true,
+  "more_before": false,
+  "calls": [
+   [
+    208,
+    12
+   ],
+   [
+    209,
+    14
+   ]
+  ],
+  "aligned": false
+ },
+ {
+  "rank": 54,
+  "kind": "missing_from_prompt",
+  "before": true,
+  "after": false,
+  "more_before": true,
+  "calls": [
+   [
+    7,
+    2
+   ],
+   [
+    11,
+    6
+   ]
+  ],
+  "aligned": false
+ },
+ {
+  "rank": 68,
+  "kind": "repeated_in_store",
+  "before": false,
+  "after": false,
+  "more_before": false,
+  "calls": [
+   [
+    23,
+    1
+   ],
+   [
+    23,
+    3
+   ]
+  ],
+  "aligned": false
+ }
+]

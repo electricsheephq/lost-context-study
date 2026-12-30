@@ -1,0 +1,3668 @@
+{
+"N0001": {
+"eligible": "yes",
+"failure": "malformed",
+"mechanism": "not_applicable",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R4",
+"source": "provider"
+},
+"N0002": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0003": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none",
+"source": "harness"
+},
+"N0004": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none",
+"source": "provider"
+},
+"N0005": {
+"eligible": "yes",
+"failure": "misaccounted",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0006": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0007": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0008": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_stated",
+"rule": "R7"
+},
+"N0009": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0010": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0011": {
+"eligible": "yes",
+"failure": "malformed",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R4"
+},
+"N0012": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0013": {
+"eligible": "yes",
+"failure": "dropped_by_summary",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_stated",
+"rule": "R6"
+},
+"N0014": {
+"eligible": "yes",
+"failure": "needless",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0015": {
+"eligible": "yes",
+"failure": "needless",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_stated",
+"rule": "R8"
+},
+"N0016": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0017": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "yes",
+"rule": "R7"
+},
+"N0018": {
+"eligible": "yes",
+"failure": "cost_wait",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0019": {
+"eligible": "yes",
+"failure": "repeated",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0020": {
+"eligible": "yes",
+"failure": "repeated",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R2"
+},
+"N0021": {
+"eligible": "yes",
+"failure": "other",
+"mechanism": "not_applicable",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none",
+"source": "harness"
+},
+"N0022": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R5",
+"source": "harness"
+},
+"N0023": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0024": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0025": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0026": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "yes",
+"rule": "R7"
+},
+"N0027": {
+"eligible": "yes",
+"failure": "needless",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0028": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0029": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "freed_too_little",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0030": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0031": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_stated",
+"rule": "R7"
+},
+"N0032": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0033": {
+"eligible": "yes",
+"failure": "malformed",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0034": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0035": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0036": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0037": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R4",
+"source": "provider"
+},
+"N0038": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0039": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0040": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0041": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_stated",
+"rule": "R7"
+},
+"N0042": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0043": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0044": {
+"eligible": "yes",
+"failure": "behaviour",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0045": {
+"eligible": "yes",
+"failure": "gone",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "no",
+"rule": "R1"
+},
+"N0046": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0047": {
+"eligible": "yes",
+"failure": "gone",
+"mechanism": "not_applicable",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_stated",
+"rule": "none",
+"source": "harness"
+},
+"N0048": {
+"eligible": "yes",
+"failure": "repeated",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0049": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "never_started",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R8",
+"source": "harness"
+},
+"N0050": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0051": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0052": {
+"eligible": "yes",
+"failure": "repeated",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0053": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0054": {
+"eligible": "yes",
+"failure": "behaviour",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0055": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "never_started",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R5",
+"source": "harness"
+},
+"N0056": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0057": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0058": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0059": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "looped",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0060": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "never_started",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0061": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0062": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0063": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0064": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R4",
+"source": "provider"
+},
+"N0065": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0066": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0067": {
+"eligible": "yes",
+"failure": "malformed",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R4"
+},
+"N0068": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0069": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_stated",
+"rule": "R3"
+},
+"N0070": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "never_started",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0071": {
+"eligible": "yes",
+"failure": "misaccounted",
+"mechanism": "not_applicable",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R8",
+"source": "provider"
+},
+"N0072": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0073": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0074": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0075": {
+"eligible": "yes",
+"failure": "behaviour",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0076": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "looped",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R5",
+"source": "harness"
+},
+"N0077": {
+"eligible": "yes",
+"failure": "misaccounted",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0078": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0079": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "freed_too_little",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0080": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0081": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0082": {
+"eligible": "yes",
+"failure": "misaccounted",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0083": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0084": {
+"eligible": "yes",
+"failure": "needless",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0085": {
+"eligible": "yes",
+"failure": "repeated",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R2"
+},
+"N0086": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "never_started",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R8",
+"source": "provider"
+},
+"N0087": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0088": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0089": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0090": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0091": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0092": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0093": {
+"eligible": "yes",
+"failure": "misaccounted",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0094": {
+"eligible": "yes",
+"failure": "behaviour",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0095": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_stated",
+"rule": "R7"
+},
+"N0096": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0097": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0098": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "never_started",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R5",
+"source": "other"
+},
+"N0099": {
+"eligible": "yes",
+"failure": "misaccounted",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0100": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0101": {
+"eligible": "yes",
+"failure": "dropped_by_summary",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "yes",
+"rule": "R3"
+},
+"N0102": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "looped",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0103": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0104": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R5",
+"source": "other"
+},
+"N0105": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0106": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0107": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "yes",
+"rule": "R7"
+},
+"N0108": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R8",
+"source": "harness"
+},
+"N0109": {
+"eligible": "yes",
+"failure": "repeated",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R2"
+},
+"N0110": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "freed_too_little",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none",
+"source": "harness"
+},
+"N0111": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R8",
+"source": "provider"
+},
+"N0112": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_stated",
+"rule": "none"
+},
+"N0113": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none",
+"source": "provider"
+},
+"N0114": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0115": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R5",
+"source": "harness"
+},
+"N0116": {
+"eligible": "yes",
+"failure": "behaviour",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0117": {
+"eligible": "yes",
+"failure": "misaccounted",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0118": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0119": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0120": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0121": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "yes",
+"rule": "R7",
+"source": "harness"
+},
+"N0122": {
+"eligible": "yes",
+"failure": "needless",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0123": {
+"eligible": "yes",
+"failure": "needless",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0124": {
+"eligible": "yes",
+"failure": "misaccounted",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0125": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0126": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0127": {
+"eligible": "yes",
+"failure": "needless",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0128": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0129": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "looped",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none",
+"source": "harness"
+},
+"N0130": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "yes",
+"rule": "R7"
+},
+"N0131": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "hung",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0132": {
+"eligible": "yes",
+"failure": "needless",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0133": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0134": {
+"eligible": "yes",
+"failure": "needless",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0135": {
+"eligible": "yes",
+"failure": "other",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0136": {
+"eligible": "yes",
+"failure": "other",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0137": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0138": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0139": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0140": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none",
+"source": "harness"
+},
+"N0141": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "never_started",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0142": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0143": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R4",
+"source": "provider"
+},
+"N0144": {
+"eligible": "yes",
+"failure": "misaccounted",
+"mechanism": "not_applicable",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R8",
+"source": "provider"
+},
+"N0145": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "never_started",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0146": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R5",
+"source": "other"
+},
+"N0147": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0148": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0149": {
+"eligible": "yes",
+"failure": "dropped_by_summary",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "yes",
+"rule": "R6"
+},
+"N0150": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0151": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "freed_too_little",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none",
+"source": "harness"
+},
+"N0152": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "freed_too_little",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0153": {
+"eligible": "yes",
+"failure": "gone",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "no",
+"rule": "R1"
+},
+"N0154": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0155": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "never_started",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R5",
+"source": "provider"
+},
+"N0156": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0157": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "yes",
+"rule": "R3"
+},
+"N0158": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "freed_too_little",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R5",
+"source": "provider"
+},
+"N0159": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "never_started",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0160": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0161": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_stated",
+"rule": "R7"
+},
+"N0162": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "never_started",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0163": {
+"eligible": "yes",
+"failure": "other",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0164": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0165": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0166": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "looped",
+"notice": "silent",
+"q": "found",
+"on_disk": "yes",
+"rule": "R5"
+},
+"N0167": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0168": {
+"eligible": "yes",
+"failure": "needless",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0169": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "looped",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0170": {
+"eligible": "yes",
+"failure": "needless",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0171": {
+"eligible": "yes",
+"failure": "needless",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0172": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "unclear",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0173": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0174": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0175": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none",
+"source": "harness"
+},
+"N0176": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "yes",
+"rule": "R7"
+},
+"N0177": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0178": {
+"eligible": "yes",
+"failure": "needless",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0179": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0180": {
+"eligible": "yes",
+"failure": "needless",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0181": {
+"eligible": "yes",
+"failure": "needless",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0182": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0183": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "yes",
+"rule": "R7",
+"source": "harness"
+},
+"N0184": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0185": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0186": {
+"eligible": "yes",
+"failure": "cost_wait",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0187": {
+"eligible": "yes",
+"failure": "gone",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "no",
+"rule": "R1"
+},
+"N0188": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0189": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0190": {
+"eligible": "yes",
+"failure": "behaviour",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0191": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0192": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0193": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none",
+"source": "harness"
+},
+"N0194": {
+"eligible": "yes",
+"failure": "misaccounted",
+"mechanism": "not_applicable",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R8",
+"source": "harness"
+},
+"N0195": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_stated",
+"rule": "R5",
+"source": "provider"
+},
+"N0196": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0197": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "looped",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none",
+"source": "other"
+},
+"N0198": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0199": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "yes",
+"rule": "R7",
+"source": "harness"
+},
+"N0200": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0201": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0202": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none",
+"source": "harness"
+},
+"N0203": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0204": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0205": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R4"
+},
+"N0206": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "never_started",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none",
+"source": "harness"
+},
+"N0207": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "yes",
+"rule": "R3"
+},
+"N0208": {
+"eligible": "yes",
+"failure": "repeated",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0209": {
+"eligible": "yes",
+"failure": "behaviour",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0210": {
+"eligible": "yes",
+"failure": "behaviour",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0211": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0212": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0213": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "never_started",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R5",
+"source": "provider"
+},
+"N0214": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "looped",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0215": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "yes",
+"rule": "R7",
+"source": "harness"
+},
+"N0216": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0217": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "never_started",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R5",
+"source": "other"
+},
+"N0218": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0219": {
+"eligible": "yes",
+"failure": "repeated",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R7"
+},
+"N0220": {
+"eligible": "yes",
+"failure": "needless",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0221": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "yes",
+"rule": "R7"
+},
+"N0222": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "hung",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0223": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0224": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0225": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "freed_too_little",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0226": {
+"eligible": "yes",
+"failure": "misaccounted",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0227": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_stated",
+"rule": "R7",
+"source": "other"
+},
+"N0228": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0229": {
+"eligible": "yes",
+"failure": "other",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0230": {
+"eligible": "yes",
+"failure": "cost_wait",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0231": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0232": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0233": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0234": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0235": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0236": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0237": {
+"eligible": "yes",
+"failure": "misaccounted",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0238": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0239": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0240": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "yes",
+"rule": "R7"
+},
+"N0241": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "freed_too_little",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0242": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0243": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0244": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0245": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0246": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "unclear",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R5",
+"source": "unclear"
+},
+"N0247": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none",
+"source": "harness"
+},
+"N0248": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0249": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0250": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0251": {
+"eligible": "yes",
+"failure": "behaviour",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0252": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0253": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0254": {
+"eligible": "yes",
+"failure": "other",
+"mechanism": "not_applicable",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none",
+"source": "harness"
+},
+"N0255": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "yes",
+"rule": "R7"
+},
+"N0256": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0257": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0258": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0259": {
+"eligible": "yes",
+"failure": "misaccounted",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0260": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R4",
+"source": "provider"
+},
+"N0261": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "looped",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0262": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0263": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0264": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R5",
+"source": "harness"
+},
+"N0265": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0266": {
+"eligible": "yes",
+"failure": "gone",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "no",
+"rule": "R1"
+},
+"N0267": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0268": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0269": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0270": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0271": {
+"eligible": "yes",
+"failure": "misaccounted",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0272": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "yes",
+"rule": "R3",
+"source": "provider"
+},
+"N0273": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0274": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0275": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0276": {
+"eligible": "yes",
+"failure": "misaccounted",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0277": {
+"eligible": "yes",
+"failure": "other",
+"mechanism": "not_applicable",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R7",
+"source": "harness"
+},
+"N0278": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "yes",
+"rule": "R3"
+},
+"N0279": {
+"eligible": "yes",
+"failure": "other",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0280": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0281": {
+"eligible": "yes",
+"failure": "needless",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0282": {
+"eligible": "yes",
+"failure": "dropped_by_summary",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "yes",
+"rule": "R3"
+},
+"N0283": {
+"eligible": "yes",
+"failure": "misaccounted",
+"mechanism": "not_applicable",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R8",
+"source": "harness"
+},
+"N0284": {
+"eligible": "yes",
+"failure": "repeated",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R2"
+},
+"N0285": {
+"eligible": "yes",
+"failure": "needless",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0286": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0287": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0288": {
+"eligible": "yes",
+"failure": "behaviour",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0289": {
+"eligible": "yes",
+"failure": "misaccounted",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0290": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0291": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0292": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "never_started",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0293": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "freed_too_little",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0294": {
+"eligible": "yes",
+"failure": "cost_wait",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0295": {
+"eligible": "yes",
+"failure": "needless",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0296": {
+"eligible": "yes",
+"failure": "gone",
+"mechanism": "not_applicable",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "no",
+"rule": "none",
+"source": "harness"
+},
+"N0297": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "never_started",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0298": {
+"eligible": "yes",
+"failure": "behaviour",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0299": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0300": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0301": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0302": {
+"eligible": "yes",
+"failure": "cost_wait",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0303": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0304": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_stated",
+"rule": "R7"
+},
+"N0305": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0306": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0307": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "never_started",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0308": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0309": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0310": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0311": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "never_started",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R8",
+"source": "harness"
+},
+"N0312": {
+"eligible": "yes",
+"failure": "repeated",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R2"
+},
+"N0313": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0314": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0315": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0316": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0317": {
+"eligible": "yes",
+"failure": "needless",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0318": {
+"eligible": "yes",
+"failure": "needless",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0319": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "never_started",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0320": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none",
+"source": "harness"
+},
+"N0321": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0322": {
+"eligible": "yes",
+"failure": "needless",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0323": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0324": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0325": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0326": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0327": {
+"eligible": "yes",
+"failure": "behaviour",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0328": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0329": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0330": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "never_started",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R5",
+"source": "harness"
+},
+"N0331": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_stated",
+"rule": "R7"
+},
+"N0332": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "looped",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0333": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0334": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0335": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0336": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "looped",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0337": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0338": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0339": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0340": {
+"eligible": "yes",
+"failure": "other",
+"mechanism": "not_applicable",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none",
+"source": "harness"
+},
+"N0341": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "looped",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0342": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_stated",
+"rule": "R6"
+},
+"N0343": {
+"eligible": "yes",
+"failure": "cost_wait",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0344": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0345": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0346": {
+"eligible": "yes",
+"failure": "dropped_by_summary",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_stated",
+"rule": "none"
+},
+"N0347": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0348": {
+"eligible": "yes",
+"failure": "misaccounted",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0349": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none",
+"source": "harness"
+},
+"N0350": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0351": {
+"eligible": "yes",
+"failure": "misaccounted",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0352": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0353": {
+"eligible": "yes",
+"failure": "misaccounted",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0354": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0355": {
+"eligible": "yes",
+"failure": "misaccounted",
+"mechanism": "not_applicable",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R8",
+"source": "harness"
+},
+"N0356": {
+"eligible": "yes",
+"failure": "repeated",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R2"
+},
+"N0357": {
+"eligible": "yes",
+"failure": "misaccounted",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0358": {
+"eligible": "yes",
+"failure": "needless",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0359": {
+"eligible": "yes",
+"failure": "dropped_by_summary",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_stated",
+"rule": "none"
+},
+"N0360": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0361": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0362": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0363": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0364": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0365": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none",
+"source": "harness"
+},
+"N0366": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "never_started",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R5",
+"source": "provider"
+},
+"N0367": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0368": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "yes",
+"rule": "R3"
+},
+"N0369": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "yes",
+"rule": "R7",
+"source": "harness"
+},
+"N0370": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0371": {
+"eligible": "yes",
+"failure": "needless",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0372": {
+"eligible": "yes",
+"failure": "dropped_by_summary",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "yes",
+"rule": "R6"
+},
+"N0373": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_stated",
+"rule": "R7",
+"source": "harness"
+},
+"N0374": {
+"eligible": "yes",
+"failure": "malformed",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R4"
+},
+"N0375": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0376": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0377": {
+"eligible": "yes",
+"failure": "misaccounted",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0378": {
+"eligible": "yes",
+"failure": "behaviour",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0379": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "yes",
+"rule": "R7",
+"source": "harness"
+},
+"N0380": {
+"eligible": "yes",
+"failure": "malformed",
+"mechanism": "not_applicable",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R4"
+},
+"N0381": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0382": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none",
+"source": "harness"
+},
+"N0383": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0384": {
+"eligible": "yes",
+"failure": "needless",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0385": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0386": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0387": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "attempt_failed",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none",
+"source": "harness"
+},
+"N0388": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "unclear",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0389": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "never_started",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "R8"
+},
+"N0390": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0391": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0392": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "freed_too_little",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none",
+"source": "harness"
+},
+"N0393": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0394": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0395": {
+"eligible": "yes",
+"failure": "cost_wait",
+"mechanism": "not_applicable",
+"notice": "silent",
+"q": "found",
+"on_disk": "not_applicable",
+"rule": "none"
+},
+"N0396": {
+"eligible": "yes",
+"failure": "no_progress",
+"mechanism": "hung",
+"notice": "not_stated",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "R5"
+},
+"N0397": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0398": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+},
+"N0399": {
+"eligible": "yes",
+"failure": "hidden",
+"mechanism": "not_applicable",
+"notice": "error_shown",
+"q": "found",
+"on_disk": "yes",
+"rule": "R7",
+"source": "harness"
+},
+"N0400": {
+"eligible": "no",
+"failure": "not_applicable",
+"mechanism": "not_applicable",
+"notice": "not_applicable",
+"q": "none",
+"on_disk": "not_applicable",
+"rule": "not_applicable"
+}
+}

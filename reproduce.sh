@@ -6,6 +6,11 @@ PY=${PYTHON:-python3}
 "$PY" -c 'import sys; sys.exit("Python 3.12 or later is needed; set PYTHON=/path/to/python3.12") if sys.version_info < (3, 12) else None'
 echo "== Main table, first sample: who was shown an error, and who raised it"
 "$PY" tools/who_raised.py data/first results
+echo "== The same by majority of three companies"
+"$PY" tools/vote.py data/first data/first/labels-gemini-carbon.json data/first/labels-openai-sol.json data/first/out/vote.json
+echo "== The same with the labels of the third company alone, first sample, then new projects"
+"$PY" tools/one_company.py data/first data/first/labels-openai-sol.json
+"$PY" tools/one_company.py data/new data/new/labels-openai-sol.json
 echo "== The same for the four new projects"
 "$PY" tools/who_raised.py data/new results/new-projects results/new-projects/error-source.json
 echo "== Other readings, first sample"
