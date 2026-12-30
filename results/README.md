@@ -5,6 +5,7 @@
 | `who-raised.json`, `error-source.json` | Main table: errors by who raised them; the label for each error | `tools/who_raised.py`; labels |
 | `review-checks.json` | The same comparison under other readings | `tools/review_checks.py` |
 | `one-per-bug.json`, `same-bug-groups.json` | The comparison with one report per bug; which reports describe the same bug | `tools/one_per_bug.py`; labels |
+| `stall-kinds.json`, `filed-by-us.json` | The comparison by kind of stall, and without the reports filed from our own account; the list of those reports | `tools/stall_kinds.py`; read from GitHub |
 | `time-trend.txt` | Change over time | `tools/time_trend.py` |
 | `told.json`, `mech.json` | Shares who were told, by kind of stall, with variants | `tools/told.py`, `tools/mech.py` |
 | `results.json`, `numbers.json` | Shares of every label, agreement between labellers; the same as used in the text | `tools/analyse.py` |

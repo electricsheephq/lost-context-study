@@ -16,10 +16,12 @@ How to read it:
 
 - First sample: 1,100 issues from eleven repositories, 729 of them about a failure of context management. The table covers 451 of these; the other 278 are other kinds of failure. Each repository has equal weight.
 - **Most of the difference between the second and third column comes from the provider's errors.** For errors the harness raises itself, the gap is 4 points and its 95% interval includes zero.
+- **The 36% comes mostly from compactions that never started:** an error was shown in 43 of those 90 reports, in 8 of 35 where too little was freed, and in 2 of 24 where the compaction hung or looped.
+- **78 of the 82 LCM-X reports and 11 of the 80 lossless-claw reports were filed from our own account.** Without these 89 the first row reads 77%, 35%, 15%.
 - Reports that do not say whether there was an error count as "no error". Among those that do say, the first row reads 89%, 60% and 22%.
 - Second sample: 400 issues from four more repositories, 222 of them about such a failure. The order was predicted beforehand and held: 70%, 42%, 17%.
 - **A model of another company (OpenAI) labelled all 1,500 issues on its own.** With its labels alone the first row reads 79%, 40%, 14% (134, 152 and 203 reports) and the gap between the last two is 26 points (95% interval 17 to 36); in the second sample 68%, 40%, 19%, a gap of 22 (5 to 38).
-- A model of a third company (Google) labelled the 451 reports of the table: 72%, 35%, 12%.
+- A model of Google (the second company in the files below; OpenAI is the third) labelled the 451 reports of the table: 72%, 35%, 12%.
 
 ## Recompute the numbers
 
@@ -27,7 +29,7 @@ How to read it:
 ./reproduce.sh
 ```
 
-Python 3.12 or later, no packages, no network, about ten seconds. The first block it prints, lines "any error", "harness raised it" and "provider raised it", is the table above.
+Python 3.12 or later, no packages, no network, about fifteen seconds. The first block it prints, lines "any error", "harness raised it" and "provider raised it", is the table above.
 
 ## What is here
 

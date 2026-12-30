@@ -1,0 +1,664 @@
+{
+ "any error": {
+  "tried and failed": {
+   "share": 77.9,
+   "ci": [
+    70.2,
+    85.4
+   ],
+   "shown": 98,
+   "reports": 128,
+   "projects": 11,
+   "gap to content": [
+    63.9,
+    53.4,
+    73.6
+   ],
+   "gap, Jeffreys": [
+    48.9,
+    67.7
+   ]
+  },
+  "never started": {
+   "share": 51.6,
+   "ci": [
+    41.4,
+    61.5
+   ],
+   "shown": 43,
+   "reports": 90,
+   "projects": 11,
+   "gap to content": [
+    37.6,
+    25.4,
+    49.4
+   ],
+   "gap, Jeffreys": [
+    21.3,
+    44.2
+   ]
+  },
+  "freed too little": {
+   "share": 20.3,
+   "ci": [
+    9.4,
+    30.9
+   ],
+   "shown": 8,
+   "reports": 35,
+   "projects": 11,
+   "gap to content": [
+    6.3,
+    -6.5,
+    18.4
+   ],
+   "gap, Jeffreys": [
+    1.5,
+    28.4
+   ]
+  },
+  "hung or looped": {
+   "share": 6.7,
+   "ci": [
+    0.0,
+    13.3
+   ],
+   "shown": 2,
+   "reports": 24,
+   "projects": 10,
+   "gap to content": [
+    -7.4,
+    -17.1,
+    2.7
+   ],
+   "gap, Jeffreys": [
+    -7.6,
+    19.0
+   ]
+  },
+  "other stalls": {
+   "share": 36.0,
+   "ci": [
+    27.8,
+    44.3
+   ],
+   "shown": 53,
+   "reports": 149,
+   "projects": 11,
+   "gap to content": [
+    22.0,
+    11.5,
+    32.3
+   ],
+   "gap, Jeffreys": [
+    10.9,
+    30.1
+   ]
+  },
+  "content": {
+   "share": 14.0,
+   "ci": [
+    8.0,
+    21.0
+   ],
+   "shown": 21,
+   "reports": 174,
+   "projects": 11,
+   "gap to content": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "gap, Jeffreys": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "harness raised it": {
+  "tried and failed": {
+   "share": 41.0,
+   "ci": [
+    31.5,
+    50.9
+   ],
+   "shown": 53,
+   "reports": 128,
+   "projects": 11,
+   "gap to content": [
+    31.1,
+    20.6,
+    42.0
+   ],
+   "gap, Jeffreys": [
+    18.9,
+    38.8
+   ]
+  },
+  "never started": {
+   "share": 15.5,
+   "ci": [
+    7.7,
+    24.3
+   ],
+   "shown": 14,
+   "reports": 90,
+   "projects": 11,
+   "gap to content": [
+    5.7,
+    -3.3,
+    15.2
+   ],
+   "gap, Jeffreys": [
+    -1.5,
+    18.7
+   ]
+  },
+  "freed too little": {
+   "share": 13.6,
+   "ci": [
+    4.5,
+    24.2
+   ],
+   "shown": 5,
+   "reports": 35,
+   "projects": 11,
+   "gap to content": [
+    3.8,
+    -6.8,
+    14.6
+   ],
+   "gap, Jeffreys": [
+    -0.4,
+    25.4
+   ]
+  },
+  "hung or looped": {
+   "share": 6.7,
+   "ci": [
+    0.0,
+    13.3
+   ],
+   "shown": 2,
+   "reports": 24,
+   "projects": 10,
+   "gap to content": [
+    -3.2,
+    -11.5,
+    5.8
+   ],
+   "gap, Jeffreys": [
+    -4.4,
+    22.6
+   ]
+  },
+  "other stalls": {
+   "share": 13.6,
+   "ci": [
+    8.1,
+    19.8
+   ],
+   "shown": 21,
+   "reports": 149,
+   "projects": 11,
+   "gap to content": [
+    3.8,
+    -3.4,
+    11.1
+   ],
+   "gap, Jeffreys": [
+    -4.3,
+    11.4
+   ]
+  },
+  "content": {
+   "share": 9.9,
+   "ci": [
+    5.8,
+    14.4
+   ],
+   "shown": 18,
+   "reports": 174,
+   "projects": 11,
+   "gap to content": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "gap, Jeffreys": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "provider raised it": {
+  "tried and failed": {
+   "share": 36.9,
+   "ci": [
+    28.8,
+    45.1
+   ],
+   "shown": 45,
+   "reports": 128,
+   "projects": 11,
+   "gap to content": [
+    32.7,
+    22.9,
+    42.2
+   ],
+   "gap, Jeffreys": [
+    22.1,
+    40.3
+   ]
+  },
+  "never started": {
+   "share": 33.2,
+   "ci": [
+    25.1,
+    41.8
+   ],
+   "shown": 27,
+   "reports": 90,
+   "projects": 11,
+   "gap to content": [
+    29.1,
+    19.2,
+    38.8
+   ],
+   "gap, Jeffreys": [
+    16.4,
+    36.8
+   ]
+  },
+  "freed too little": {
+   "share": 6.7,
+   "ci": [
+    1.8,
+    13.3
+   ],
+   "shown": 3,
+   "reports": 35,
+   "projects": 11,
+   "gap to content": [
+    2.5,
+    -5.5,
+    10.5
+   ],
+   "gap, Jeffreys": [
+    1.9,
+    26.0
+   ]
+  },
+  "hung or looped": {
+   "share": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "shown": 0,
+   "reports": 24,
+   "projects": 10,
+   "gap to content": [
+    -4.2,
+    -9.7,
+    0.0
+   ],
+   "gap, Jeffreys": [
+    -2.1,
+    22.8
+   ]
+  },
+  "other stalls": {
+   "share": 20.5,
+   "ci": [
+    13.9,
+    27.5
+   ],
+   "shown": 30,
+   "reports": 149,
+   "projects": 11,
+   "gap to content": [
+    16.3,
+    7.8,
+    24.8
+   ],
+   "gap, Jeffreys": [
+    7.6,
+    23.8
+   ]
+  },
+  "content": {
+   "share": 4.2,
+   "ci": [
+    0.0,
+    9.7
+   ],
+   "shown": 3,
+   "reports": 174,
+   "projects": 11,
+   "gap to content": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "gap, Jeffreys": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "any error, without reports filed from our own account": {
+  "tried and failed": {
+   "share": 77.3,
+   "ci": [
+    67.3,
+    86.9
+   ],
+   "shown": 85,
+   "reports": 105,
+   "projects": 11,
+   "gap to content": [
+    62.3,
+    49.8,
+    74.2
+   ],
+   "gap, Jeffreys": [
+    45.9,
+    67.0
+   ]
+  },
+  "never started": {
+   "share": 49.6,
+   "ci": [
+    40.0,
+    59.1
+   ],
+   "shown": 41,
+   "reports": 84,
+   "projects": 11,
+   "gap to content": [
+    34.5,
+    22.2,
+    46.5
+   ],
+   "gap, Jeffreys": [
+    19.3,
+    43.9
+   ]
+  },
+  "freed too little": {
+   "share": 20.3,
+   "ci": [
+    9.7,
+    30.9
+   ],
+   "shown": 8,
+   "reports": 28,
+   "projects": 11,
+   "gap to content": [
+    5.2,
+    -7.8,
+    17.9
+   ],
+   "gap, Jeffreys": [
+    0.6,
+    30.0
+   ]
+  },
+  "hung or looped": {
+   "share": 3.7,
+   "ci": [
+    0.0,
+    11.1
+   ],
+   "shown": 1,
+   "reports": 19,
+   "projects": 9,
+   "gap to content": [
+    -11.4,
+    -20.6,
+    -2.2
+   ],
+   "gap, Jeffreys": [
+    -10.4,
+    20.1
+   ]
+  },
+  "other stalls": {
+   "share": 35.0,
+   "ci": [
+    27.1,
+    43.4
+   ],
+   "shown": 50,
+   "reports": 131,
+   "projects": 11,
+   "gap to content": [
+    19.9,
+    8.8,
+    30.7
+   ],
+   "gap, Jeffreys": [
+    9.5,
+    30.6
+   ]
+  },
+  "content": {
+   "share": 15.1,
+   "ci": [
+    8.4,
+    22.7
+   ],
+   "shown": 20,
+   "reports": 151,
+   "projects": 10,
+   "gap to content": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "gap, Jeffreys": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "harness raised it, without reports filed from our own account": {
+  "tried and failed": {
+   "share": 40.8,
+   "ci": [
+    29.6,
+    52.3
+   ],
+   "shown": 41,
+   "reports": 105,
+   "projects": 11,
+   "gap to content": [
+    30.3,
+    18.1,
+    42.5
+   ],
+   "gap, Jeffreys": [
+    16.7,
+    39.1
+   ]
+  },
+  "never started": {
+   "share": 13.4,
+   "ci": [
+    6.4,
+    21.5
+   ],
+   "shown": 12,
+   "reports": 84,
+   "projects": 11,
+   "gap to content": [
+    2.9,
+    -5.7,
+    12.1
+   ],
+   "gap, Jeffreys": [
+    -3.2,
+    18.8
+   ]
+  },
+  "freed too little": {
+   "share": 13.6,
+   "ci": [
+    4.5,
+    24.2
+   ],
+   "shown": 5,
+   "reports": 28,
+   "projects": 11,
+   "gap to content": [
+    3.1,
+    -7.4,
+    14.1
+   ],
+   "gap, Jeffreys": [
+    0.4,
+    27.9
+   ]
+  },
+  "hung or looped": {
+   "share": 3.7,
+   "ci": [
+    0.0,
+    11.1
+   ],
+   "shown": 1,
+   "reports": 19,
+   "projects": 9,
+   "gap to content": [
+    -6.8,
+    -14.0,
+    1.0
+   ],
+   "gap, Jeffreys": [
+    -6.3,
+    22.8
+   ]
+  },
+  "other stalls": {
+   "share": 12.5,
+   "ci": [
+    7.1,
+    18.4
+   ],
+   "shown": 18,
+   "reports": 131,
+   "projects": 11,
+   "gap to content": [
+    2.0,
+    -5.2,
+    9.4
+   ],
+   "gap, Jeffreys": [
+    -5.6,
+    11.7
+   ]
+  },
+  "content": {
+   "share": 10.5,
+   "ci": [
+    6.1,
+    15.5
+   ],
+   "shown": 17,
+   "reports": 151,
+   "projects": 10,
+   "gap to content": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "gap, Jeffreys": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "filed from our own account": {
+  "claude-code": [
+   0,
+   56
+  ],
+  "cline": [
+   0,
+   74
+  ],
+  "codex": [
+   0,
+   66
+  ],
+  "gemini-cli": [
+   0,
+   42
+  ],
+  "goose": [
+   0,
+   60
+  ],
+  "hermes": [
+   0,
+   72
+  ],
+  "lcm-x": [
+   78,
+   82
+  ],
+  "lossless-claw": [
+   11,
+   80
+  ],
+  "openclaw": [
+   0,
+   64
+  ],
+  "opencode": [
+   0,
+   58
+  ],
+  "pi": [
+   0,
+   75
+  ]
+ },
+ "pooled, labels of labels-gemini-carbon.json": {
+  "content": [
+   16,
+   133
+  ],
+  "freed too little": [
+   3,
+   26
+  ],
+  "never started": [
+   47,
+   96
+  ],
+  "hung or looped": [
+   1,
+   23
+  ]
+ },
+ "pooled, labels of labels-openai-sol.json": {
+  "content": [
+   28,
+   203
+  ],
+  "never started": [
+   47,
+   96
+  ],
+  "freed too little": [
+   10,
+   32
+  ],
+  "hung or looped": [
+   4,
+   24
+  ]
+ }
+}

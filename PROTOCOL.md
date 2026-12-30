@@ -212,3 +212,9 @@ Any change is dated here with its reason, and says whether labels had been seen.
     refusal or other message that somebody saw) | no. Reported: both readings, and how often the two agree. Fixed before either was sent.
 24. 2026-12-30T02:53Z, after results, asked for by the last review. tools/quote_support.py repeats the main comparison counting an error only if the readers
     of change 23 accept its quote: both readers, gap 22 points (13 to 31). Exploratory; nothing was fixed beforehand.
+25. 2026-12-30T07:52Z, after results, asked for by a last review from the LCM-X project. Exploratory; the reviewer's counts were seen before this was written. tools/stall_kinds.py
+   (a) splits the stalls that were not failed attempts into never started, freed too little, and hung or looped, with the sources of change 18 and, pooled, the labels of
+   the two other companies; (b) repeats the comparison without the 89 eligible reports filed from our own GitHub account (results/filed-by-us.json, read from GitHub on
+   30 December 2026: 78 of 82 in LCM-X, 11 of 80 in lossless-claw). Before, the paper said only that at least 33 of the 82 were filed by our agents, which was true and misleading.
+   Recounted: 33 of the 78 carry an issue label for agents and 31 the agents' mark in the text, 43 one or the other. How the 36 in change 10 was counted is not recorded; the paper uses the 43.
+   Three model readers and Gemini 4 Carbon then checked the changed passages; the split of the four new projects does not follow the first sample for "freed too little", and the paper says so.

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Recomputes the main numbers from the labels in data/. Needs Python 3.12 or later, no packages, no network. About ten seconds.
+# Recomputes the main numbers from the labels in data/. Needs Python 3.12 or later, no packages, no network. About fifteen seconds.
 set -euo pipefail
 cd "$(dirname "$0")"
 PY=${PYTHON:-python3}
@@ -22,5 +22,8 @@ echo "== One report per bug, first sample, then new projects"
 "$PY" tools/one_per_bug.py data/new results/new-projects/error-source.json results/new-projects/same-bug-groups.json
 echo "== New projects: stricter interval, one project left out at a time, permutation test"
 "$PY" tools/small_tests.py
+echo "== By kind of stall, and without the reports filed from our own account, first sample, then new projects"
+"$PY" tools/stall_kinds.py data/first results/filed-by-us.json first results/error-source.json results/stall-kinds.json data/first/labels-gemini-carbon.json data/first/labels-openai-sol.json
+"$PY" tools/stall_kinds.py data/new results/filed-by-us.json new results/new-projects/error-source.json results/new-projects/stall-kinds.json data/new/labels-openai-sol.json
 echo "== Change over time, first sample"
 "$PY" tools/time_trend.py data/first
